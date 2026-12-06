@@ -88,5 +88,32 @@
     "primaryKeyword": "cómo limpiar y organizar el interior del auto",
     "description": "Aspirado de alta potencia de alfombrillas y pelos de mascota, eliminación de película grasa interior del parabrisas, cuidado de pantallas y cuero, y organizadores modulares de maletero.",
     "icon": "sparkles"
+  },
+  {
+    "slug": "tecnologia-y-conectividad-auto",
+    "name": "Tecnología, CarPlay Inalámbrico y Energía 12V",
+    "short": "Tecnología y CarPlay",
+    "isTransactional": false,
+    "primaryKeyword": "tecnologia carplay inalambrico y accesorios electronicos para auto",
+    "description": "Guías sobre adaptadores CarPlay y Android Auto inalámbricos, carga rápida USB-C PD/PPS, soportes Qi2/MagSafe, inversores 12V a 110V, HUD y cámaras de reversa.",
+    "icon": "cpu"
+  },
+  {
+    "slug": "iluminacion-y-visibilidad-led",
+    "name": "Iluminación LED, Faros y Visibilidad",
+    "short": "Iluminación LED",
+    "isTransactional": false,
+    "primaryKeyword": "como mejorar luces led faros y visibilidad del auto",
+    "description": "Guías técnicas sobre bombillas LED H11/9005/H4, decodificadores CANBUS antiparpadeo, ajuste de haz de luz, faros antiniebla 3000K y sellado hidrofóbico de cristales.",
+    "icon": "bolt"
+  },
+  {
+    "slug": "lavado-exterior-y-detailing",
+    "name": "Lavado Exterior, Espuma y Detailing",
+    "short": "Lavado y Detailing",
+    "isTransactional": false,
+    "primaryKeyword": "como lavar y proteger la pintura del auto detailing",
+    "description": "Técnicas de lavado seguro sin rayones: cañón de espuma e hidrolavadora, método de 2 cubos, barra de arcilla, sellador cerámico en spray y cuidado de rines y plásticos.",
+    "icon": "sparkles"
   }
 ]

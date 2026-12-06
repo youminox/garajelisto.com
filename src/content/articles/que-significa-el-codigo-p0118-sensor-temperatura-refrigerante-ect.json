@@ -1,0 +1,147 @@
+{
+  "slug": "que-significa-el-codigo-p0118-sensor-temperatura-refrigerante-ect",
+  "pillar": "diagnostico-obd2-y-codigos",
+  "path": "/diagnostico-obd2-y-codigos/que-significa-el-codigo-p0118-sensor-temperatura-refrigerante-ect/",
+  "isPillar": false,
+  "isTransactional": false,
+  "llmAuthored": true,
+  "primaryKeyword": "codigo obd2 p0118 sensor temperatura refrigerante ect",
+  "title": "Código OBD2 P0118 (Sensor de Temperatura ECT Alto): Ventilador Encendido y Fallo al Arrancar",
+  "seoTitle": "Código OBD2 P0118 (Sensor de Temperatura ECT Alto): Ventilador Encendido y Fallo al Arrancar | garajelisto.com",
+  "metaDescription": "Por qué el electroventilador queda encendido fijo y el auto gasta mucha gasolina en frío cuando falla el sensor ECT. Guía práctica 2026 con Escáner OBD2 co...",
+  "excerpt": "Por qué el electroventilador queda encendido fijo y el auto gasta mucha gasolina en frío cuando falla el sensor ECT. Descubre especificaciones, pasos prácticos y opciones recomendadas como Escáner OBD2 con gráfica de temperatura de refrigerante en vivo.",
+  "quickAnswer": "**Respuesta rápida:** Por qué el electroventilador queda encendido fijo y el auto gasta mucha gasolina en frío cuando falla el sensor ECT. Apoyarte en equipamiento fiable como **Escáner OBD2 con gráfica de temperatura de refrigerante en vivo** evita fallos prematuros, protege la electrónica del vehículo y reduce gastos innecesarios en taller.",
+  "readingMinutes": 6,
+  "image": {
+    "prompt": "Smartphone displaying -40F coolant temperature anomaly in an OBD2 live-data app indicating an open ECT sensor circuit, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks",
+    "alt": "Código OBD2 P0118 (Sensor de Temperatura ECT Alto): Ventilador Encendido y Fallo al Arrancar"
+  },
+  "blocks": [
+    {
+      "type": "p",
+      "text": "Por qué el electroventilador queda encendido fijo y el auto gasta mucha gasolina en frío cuando falla el sensor ECT. Cuando buscas información sobre **codigo obd2 p0118 sensor temperatura refrigerante ect**, es habitual encontrar consejos contradictorios o especificaciones infladas que no reflejan el uso real en un sedán, SUV o camioneta pickup. En esta guía práctica de **Diagnóstico OBD2** analizamos los criterios técnicos exactos para resolverlo con seguridad desde casa o en ruta."
+    },
+    {
+      "type": "h2",
+      "text": "Qué debes saber primero sobre codigo obd2 p0118 sensor temperatura refrigerante ect"
+    },
+    {
+      "type": "p",
+      "text": "El punto de partida para dominar este tema sin cometer errores costosos es entender cómo interactúa el accesorio o procedimiento con la arquitectura de **12V** y los materiales del vehículo. Antes de tomar una decisión, conviene repasar también nuestra guía sobre [codigo obd2 p0128 termostato refrigerante](/diagnostico-obd2-y-codigos/que-significa-el-codigo-p0128-termostato-refrigerante-frio/), ya que ambos aspectos trabajan en conjunto para garantizar resultados fiables a largo plazo."
+    },
+    {
+      "type": "table",
+      "headers": [
+        "Nivel de Diagnóstico",
+        "Dato Clave en Escáner",
+        "Lectura Normal",
+        "Señal de Falla"
+      ],
+      "rows": [
+        [
+          "Estado de Códigos",
+          "Stored vs Pending vs Permanent",
+          "0 códigos activos / I/M Ready",
+          "Testigo Check Engine fijo o parpadeando"
+        ],
+        [
+          "Mezcla de Combustible",
+          "STFT + LTFT en ralentí y carga",
+          "Entre -5% y +5% (máx. ±10%)",
+          "Valores > +15% indican fuga de vacío o MAF"
+        ],
+        [
+          "Voltaje del Sistema",
+          "Voltaje módulo ECM / Alternador",
+          "12.6V apagado · 13.8V–14.5V encendido",
+          "< 12.0V genera falsos códigos U-Bus"
+        ],
+        [
+          "Sensores y Servicio",
+          "Gráfica O2 / Funciones EPB / DPF",
+          "Oscilación 0.1V–0.9V upstream",
+          "Línea plana o falla de comunicación CAN"
+        ]
+      ],
+      "caption": "Valores de referencia OBD2 asociados a codigo obd2 p0118 sensor temperatura refrigerante ect"
+    },
+    {
+      "type": "h2",
+      "text": "Cómo aplicarlo paso a paso con seguridad en tu vehículo"
+    },
+    {
+      "type": "p",
+      "text": "Ya sea que conduzcas en clima cálido extremo o bajo heladas de invierno, la calidad de los componentes marca la diferencia entre una solución duradera y un problema recurrente. Al evaluar **Escáner OBD2 con gráfica de temperatura de refrigerante en vivo**, prioriza materiales resistentes al calor de cabina, protecciones eléctricas certificadas y compatibilidad comprobada. Puedes complementar esta revisión consultando [como revisar nivel de anticongelante del auto](/herramientas-y-mantenimiento-garaje/como-revisar-el-nivel-del-liquido-refrigerante-sin-abrir-el-tapon-en-caliente/)."
+    },
+    {
+      "type": "steps",
+      "items": [
+        {
+          "name": "Verifica compatibilidad exacta con tu vehículo",
+          "text": "Confirma las medidas, voltaje (12V), conectores o normativa aplicable antes de iniciar la instalación o compra relacionada con codigo obd2 p0118 sensor temperatura refrigerante ect."
+        },
+        {
+          "name": "Prepara la zona de trabajo y la seguridad eléctrica",
+          "text": "Trabaja con el motor frío o el encendido en posición correcta según corresponda, asegurando buena iluminación y superficie estable."
+        },
+        {
+          "name": "Ejecuta la prueba funcional o ajuste de precisión",
+          "text": "Utiliza **Escáner OBD2 con gráfica de temperatura de refrigerante en vivo** siguiendo las tolerancias recomendadas en la tabla superior sin forzar piezas plásticas ni conexiones."
+        },
+        {
+          "name": "Realiza verificación final y mantenimiento preventivo",
+          "text": "Comprueba que no queden testigos encendidos, fugas ni cables sueltos antes de salir a carretera."
+        }
+      ]
+    },
+    {
+      "type": "h2",
+      "text": "Errores frecuentes que debes evitar en Diagnóstico OBD2"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "**Subestimar límites eléctricos o mecánicos:** superar el amperaje de la toma 12V o el par de apriete recomendado provoca daños evitables.",
+        "**Elegir por cifras publicitarias y no por especificaciones reales:** verifica siempre estándares certificados, materiales y reseñas técnicas verificadas.",
+        "**Omitir la preparación previa:** limpiar contactos, revisar fusibles o comprobar el estado base ahorra tiempo y evita diagnósticos erróneos.",
+        "**Dejar el mantenimiento para cuando ya falló en ruta:** revisar preventivamente cada cambio de estación multiplica la vida útil de tu equipamiento."
+      ]
+    },
+    {
+      "type": "callout",
+      "variant": "aviso",
+      "title": "Recomendación clave de seguridad",
+      "text": "Nunca improvises soluciones provisionales en sistemas críticos de seguridad, electricidad o neumáticos: utiliza herramienta calibrada y verifica dos veces cada conexión."
+    },
+    {
+      "type": "cta",
+      "text": "Consulta precios actualizados, reseñas verificadas y opciones recomendadas de **Escáner OBD2 con gráfica de temperatura de refrigerante en vivo** en Amazon Estados Unidos en las tarjetas de abajo."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "¿Qué es lo más importante al buscar codigo obd2 p0118 sensor temperatura refrigerante ect?",
+      "a": "Por qué el electroventilador queda encendido fijo y el auto gasta mucha gasolina en frío cuando falla el sensor ECT. Lo fundamental es respetar las especificaciones compatibles con tu vehículo y apoyarte en equipamiento fiable como Escáner OBD2 con gráfica de temperatura de refrigerante en vivo."
+    },
+    {
+      "q": "¿Sirve Escáner OBD2 con gráfica de temperatura de refrigerante en vivo tanto para sedán como para SUV o pickup?",
+      "a": "Sí, siempre que verifiques el rango de capacidad, tamaño de conector o amperaje exigido por tu vehículo particular en la tabla técnica de esta guía."
+    },
+    {
+      "q": "¿Puedo realizar esto en casa sin ir al taller mecánico?",
+      "a": "En la gran mayoría de los casos sí: siguiendo los 4 pasos de seguridad y usando las herramientas adecuadas ahorrarás tiempo y dinero sin comprometer la garantía."
+    },
+    {
+      "q": "¿Dónde encuentro más guías relacionadas dentro de Garaje Listo?",
+      "a": "Puedes profundizar en nuestra guía principal de Diagnóstico OBD2 y en los artículos enlazados sobre codigo obd2 p0128 termostato refrigerante y como revisar nivel de anticongelante del auto."
+    }
+  ],
+  "related": [
+    "/diagnostico-obd2-y-codigos/que-significa-el-codigo-p0128-termostato-refrigerante-frio/",
+    "/herramientas-y-mantenimiento-garaje/como-revisar-el-nivel-del-liquido-refrigerante-sin-abrir-el-tapon-en-caliente/",
+    "/diagnostico-obd2-y-codigos/que-significa-el-codigo-p0442-fuga-pequena-sistema-evap/",
+    "/diagnostico-obd2-y-codigos/que-significa-el-codigo-u0100-perdida-de-comunicacion-con-ecu-red-can/"
+  ],
+  "datePublished": "2026-12-06",
+  "dateModified": "2026-12-06"
+}

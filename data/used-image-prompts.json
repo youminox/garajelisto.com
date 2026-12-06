@@ -1,0 +1,101 @@
+{
+  "description": "Registro anti-similitud de prompts de imágenes para garajelisto.com",
+  "existingAmbienteCount": 19,
+  "usedPrompts": [
+    {
+      "slug": "home-hero-garaje",
+      "scope": "ambiente",
+      "prompt": "A rugged compact portable lithium car battery jump starter with heavy-duty copper clamps next to a sleek cordless digital tire inflator and a 4K dual dash cam on a modern residential garage workbench, with a modern dark grey SUV in the background, warm garage LED and morning sunlight"
+    },
+    {
+      "slug": "og-default",
+      "scope": "ambiente",
+      "prompt": "A curated automotive flat lay on a clean dark garage workbench featuring a compact 12V lithium jump starter, a cordless digital tire inflator showing 35 PSI, a 4K dash cam and a Bluetooth OBD2 scanner, editorial studio daylight"
+    },
+    {
+      "slug": "home-arrancador-noco",
+      "scope": "ambiente",
+      "prompt": "A compact rugged matte grey and orange 12V lithium car battery jump starter connected with heavy-duty spark-proof clamps to a car battery under an open hood in a bright residential garage"
+    },
+    {
+      "slug": "home-inflador-fanttik",
+      "scope": "ambiente",
+      "prompt": "A sleek black cordless digital portable tire inflator connected to a modern alloy car wheel tire valve showing 35 PSI on its bright LED screen on a clean driveway"
+    },
+    {
+      "slug": "home-dash-cam-4k",
+      "scope": "ambiente",
+      "prompt": "A compact black 4K dash cam mounted discreetly behind the rearview mirror on a car windshield looking out at a sunny American highway, clean modern dashboard interior"
+    },
+    {
+      "slug": "home-escaner-obd2",
+      "scope": "ambiente",
+      "prompt": "A driver holding a smartphone showing a clean automotive diagnostic gauge interface next to the steering wheel while a compact Bluetooth OBD2 adapter is plugged under the dashboard"
+    },
+    {
+      "slug": "home-kit-emergencia",
+      "scope": "ambiente",
+      "prompt": "A neatly organized SUV trunk compartment with a padded storage organizer holding a portable jump starter case, cordless tire inflator, LED roadside warning beacon and torque wrench"
+    },
+    {
+      "slug": "home-aspiradora-auto",
+      "scope": "ambiente",
+      "prompt": "A sleek brushed aluminum cordless handheld car vacuum cleaning a modern car center console and leather seat stitching in bright natural daylight"
+    },
+    {
+      "slug": "home-pickup-diesel",
+      "scope": "ambiente",
+      "prompt": "A powerful heavy-duty portable lithium jump starter and a metallic 12V portable air compressor placed on the tailgate of a modern pickup truck in a sunny driveway"
+    },
+    {
+      "slug": "cat-resenas-accesorios-auto",
+      "scope": "ambiente",
+      "prompt": "A modern residential garage workbench displaying a rugged portable lithium car jump starter, a digital cordless tire inflator, a 4K dash cam and an OBD2 scanner next to a car"
+    },
+    {
+      "slug": "cat-comparativas",
+      "scope": "ambiente",
+      "prompt": "Two different compact portable lithium car jump starters and two digital tire inflators placed side by side on a clean garage workbench for technical comparison, warm daylight"
+    },
+    {
+      "slug": "cat-mejores-accesorios-auto",
+      "scope": "ambiente",
+      "prompt": "An organized modern SUV trunk equipped with a portable car jump starter case, cordless digital tire inflator, roadside emergency kit and tools in a sunlit driveway"
+    },
+    {
+      "slug": "cat-arrancadores-y-bateria-12v",
+      "scope": "ambiente",
+      "prompt": "Close-up of heavy-duty copper jumper clamps from a compact lithium jump starter connected to a clean 12V car battery terminal under an open hood in a bright garage"
+    },
+    {
+      "slug": "cat-infladores-y-neumaticos",
+      "scope": "ambiente",
+      "prompt": "A compact cordless digital tire inflator connected to an alloy car wheel tire valve showing 35 PSI on its LED display in morning sunlight"
+    },
+    {
+      "slug": "cat-camaras-dash-cam-y-seguridad",
+      "scope": "ambiente",
+      "prompt": "A sleek compact 4K dash cam mounted discreetly behind a car rearview mirror on the windshield looking out over a highway from inside a clean cabin"
+    },
+    {
+      "slug": "cat-diagnostico-obd2-y-codigos",
+      "scope": "ambiente",
+      "prompt": "A smartphone on a car dashboard mount displaying an automotive diagnostic screen next to the steering wheel with a Bluetooth OBD2 scanner connected below"
+    },
+    {
+      "slug": "cat-herramientas-y-mantenimiento-garaje",
+      "scope": "ambiente",
+      "prompt": "A clean residential garage floor with a low-profile aluminum hydraulic floor jack, jack stands and a chrome torque wrench next to a car wheel"
+    },
+    {
+      "slug": "cat-emergencias-en-carretera-y-viajes",
+      "scope": "ambiente",
+      "prompt": "An open car trunk on a scenic highway pull-out showing a roadside emergency kit with glowing amber LED warning beacons, portable jump starter and tire inflator"
+    },
+    {
+      "slug": "cat-cuidado-interior-y-organizacion",
+      "scope": "ambiente",
+      "prompt": "A spotless modern car interior being vacuumed with a sleek cordless handheld car vacuum on the center console, warm natural daylight"
+    }
+  ]
+}

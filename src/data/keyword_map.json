@@ -2078,5 +2078,1629 @@
     "isTransactional": false,
     "primaryKeyword": "orden para limpiar el interior del auto paso a paso",
     "path": "/cuidado-interior-y-organizacion/rutina-de-limpieza-interior-del-auto-en-15-minutos-de-arriba-hacia-abajo/"
+  },
+  {
+    "slug": "tecnologia-y-conectividad-auto",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": true,
+    "isTransactional": true,
+    "primaryKeyword": "tecnologia carplay inalambrico y accesorios electronicos para auto",
+    "path": "/tecnologia-y-conectividad-auto/"
+  },
+  {
+    "slug": "iluminacion-y-visibilidad-led",
+    "pillar": "iluminacion-y-visibilidad-led",
+    "isPillar": true,
+    "isTransactional": true,
+    "primaryKeyword": "como mejorar luces led faros y visibilidad del auto",
+    "path": "/iluminacion-y-visibilidad-led/"
+  },
+  {
+    "slug": "como-convertir-carplay-con-cable-en-inalambrico",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "convertir carplay con cable a inalambrico adaptador",
+    "path": "/tecnologia-y-conectividad-auto/como-convertir-carplay-con-cable-en-inalambrico/"
+  },
+  {
+    "slug": "diferencia-entre-carplay-inalambrico-y-android-auto-wireless-latencia",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "latencia carplay inalambrico vs android auto wireless",
+    "path": "/tecnologia-y-conectividad-auto/diferencia-entre-carplay-inalambrico-y-android-auto-wireless-latencia/"
+  },
+  {
+    "slug": "como-evitar-desconexiones-en-adaptador-carplay-inalambrico",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "adaptador carplay inalambrico se desconecta solucion",
+    "path": "/tecnologia-y-conectividad-auto/como-evitar-desconexiones-en-adaptador-carplay-inalambrico/"
+  },
+  {
+    "slug": "pantalla-carplay-portatil-para-autos-antiguos-vale-la-pena",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "pantalla carplay portatil para auto antiguo instalacion",
+    "path": "/tecnologia-y-conectividad-auto/pantalla-carplay-portatil-para-autos-antiguos-vale-la-pena/"
+  },
+  {
+    "slug": "carga-inalambrica-qi2-15w-vs-magsafe-en-el-auto-calor",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "cargador inalambrico qi2 vs magsafe para auto calentamiento",
+    "path": "/tecnologia-y-conectividad-auto/carga-inalambrica-qi2-15w-vs-magsafe-en-el-auto-calor/"
+  },
+  {
+    "slug": "por-que-el-puerto-usb-de-fabrica-del-auto-carga-tan-lento",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "por que el usb del auto carga lento solucion",
+    "path": "/tecnologia-y-conectividad-auto/por-que-el-puerto-usb-de-fabrica-del-auto-carga-tan-lento/"
+  },
+  {
+    "slug": "como-cargar-una-laptop-en-el-auto-usb-c-100w-vs-inversor",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como cargar laptop en el auto usb c 100w o inversor",
+    "path": "/tecnologia-y-conectividad-auto/como-cargar-una-laptop-en-el-auto-usb-c-100w-vs-inversor/"
+  },
+  {
+    "slug": "cuantos-watts-soporta-la-toma-de-encendedor-12v-sin-quemar-fusible",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "cuantos watts soporta el encendedor 12v del auto",
+    "path": "/tecnologia-y-conectividad-auto/cuantos-watts-soporta-la-toma-de-encendedor-12v-sin-quemar-fusible/"
+  },
+  {
+    "slug": "transmisor-fm-bluetooth-5-3-como-encontrar-frecuencia-sin-estatica",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como configurar transmisor fm bluetooth sin interferencia",
+    "path": "/tecnologia-y-conectividad-auto/transmisor-fm-bluetooth-5-3-como-encontrar-frecuencia-sin-estatica/"
+  },
+  {
+    "slug": "receptor-bluetooth-aux-3-5mm-vs-transmisor-fm-calidad-de-sonido",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "receptor bluetooth aux 3.5mm vs transmisor fm calidad audio",
+    "path": "/tecnologia-y-conectividad-auto/receptor-bluetooth-aux-3-5mm-vs-transmisor-fm-calidad-de-sonido/"
+  },
+  {
+    "slug": "como-instalar-camara-de-reversa-inalambrica-sin-taladrar",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "instalar camara de reversa inalambrica sin taladrar placa",
+    "path": "/tecnologia-y-conectividad-auto/como-instalar-camara-de-reversa-inalambrica-sin-taladrar/"
+  },
+  {
+    "slug": "pantalla-hud-head-up-display-obd2-vs-gps-cual-es-mas-preciso",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "hud head up display obd2 vs gps para auto",
+    "path": "/tecnologia-y-conectividad-auto/pantalla-hud-head-up-display-obd2-vs-gps-cual-es-mas-preciso/"
+  },
+  {
+    "slug": "localizador-gps-para-auto-sin-cuota-mensual-airtag-vs-tracker-4g",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "rastreador gps para auto sin mensualidad airtag vs 4g",
+    "path": "/tecnologia-y-conectividad-auto/localizador-gps-para-auto-sin-cuota-mensual-airtag-vs-tracker-4g/"
+  },
+  {
+    "slug": "como-proteger-llave-inteligente-keyless-contra-robo-por-amplificador-faraday",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "estuche faraday llave keyless evitar robo senal",
+    "path": "/tecnologia-y-conectividad-auto/como-proteger-llave-inteligente-keyless-contra-robo-por-amplificador-faraday/"
+  },
+  {
+    "slug": "nevera-portatil-12v-de-compresor-vs-termoelectrica-consumo-bateria",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "nevera portatil 12v compresor vs termoelectrica auto",
+    "path": "/tecnologia-y-conectividad-auto/nevera-portatil-12v-de-compresor-vs-termoelectrica-consumo-bateria/"
+  },
+  {
+    "slug": "estacion-de-energia-portatil-lifepo4-en-el-auto-como-cargarla-en-marcha",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "estacion de energia portatil en el auto carga 12v",
+    "path": "/tecnologia-y-conectividad-auto/estacion-de-energia-portatil-lifepo4-en-el-auto-como-cargarla-en-marcha/"
+  },
+  {
+    "slug": "que-es-un-cargador-de-auto-con-tecnologia-pps-para-samsung-y-pixel",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "cargador de auto usb c pps carga super rapida samsung",
+    "path": "/tecnologia-y-conectividad-auto/que-es-un-cargador-de-auto-con-tecnologia-pps-para-samsung-y-pixel/"
+  },
+  {
+    "slug": "como-usar-alexa-auto-o-comandos-de-voz-sin-tocar-el-telefono",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como poner alexa o asistente de voz en el auto",
+    "path": "/tecnologia-y-conectividad-auto/como-usar-alexa-auto-o-comandos-de-voz-sin-tocar-el-telefono/"
+  },
+  {
+    "slug": "sensores-de-reversa-electromagneticos-vs-ultrasonicos-cual-instalar",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "sensores de estacionamiento electromagneticos vs ultrasonicos",
+    "path": "/tecnologia-y-conectividad-auto/sensores-de-reversa-electromagneticos-vs-ultrasonicos-cual-instalar/"
+  },
+  {
+    "slug": "como-eliminar-el-zumbido-del-alternador-en-el-audio-aux-del-auto",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "eliminar ruido zumbido alternador en cable aux auto",
+    "path": "/tecnologia-y-conectividad-auto/como-eliminar-el-zumbido-del-alternador-en-el-audio-aux-del-auto/"
+  },
+  {
+    "slug": "soporte-de-celular-para-portavasos-vs-rejilla-en-pickups-y-suvs",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "soporte celular portavasos vs rejilla para pickup suv",
+    "path": "/tecnologia-y-conectividad-auto/soporte-de-celular-para-portavasos-vs-rejilla-en-pickups-y-suvs/"
+  },
+  {
+    "slug": "como-conectar-un-inversor-de-500w-o-1000w-directo-a-la-bateria-con-fusible",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como conectar inversor 12v directo a la bateria del auto",
+    "path": "/tecnologia-y-conectividad-auto/como-conectar-un-inversor-de-500w-o-1000w-directo-a-la-bateria-con-fusible/"
+  },
+  {
+    "slug": "por-que-necesitas-alcohol-isopropilico-antes-de-pegar-soportes-3m-en-el-tablero",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como limpiar tablero antes de pegar soporte 3m vhb",
+    "path": "/tecnologia-y-conectividad-auto/por-que-necesitas-alcohol-isopropilico-antes-de-pegar-soportes-3m-en-el-tablero/"
+  },
+  {
+    "slug": "monitor-tpms-externo-solar-para-autos-antiguos-sin-sensores-de-fabrica",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "monitor tpms solar externo para auto antiguo instalacion",
+    "path": "/tecnologia-y-conectividad-auto/monitor-tpms-externo-solar-para-autos-antiguos-sin-sensores-de-fabrica/"
+  },
+  {
+    "slug": "mejores-adaptadores-carplay-y-android-auto-inalambricos",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores adaptadores carplay y android auto inalambricos amazon",
+    "path": "/tecnologia-y-conectividad-auto/mejores-adaptadores-carplay-y-android-auto-inalambricos/"
+  },
+  {
+    "slug": "mejores-inversores-de-corriente-12v-a-110v-para-auto",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores inversores de corriente 12v a 110v para auto amazon",
+    "path": "/tecnologia-y-conectividad-auto/mejores-inversores-de-corriente-12v-a-110v-para-auto/"
+  },
+  {
+    "slug": "mejores-pantallas-carplay-portatiles-para-autos-antiguos",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores pantallas carplay portatiles tablero amazon",
+    "path": "/tecnologia-y-conectividad-auto/mejores-pantallas-carplay-portatiles-para-autos-antiguos/"
+  },
+  {
+    "slug": "ottocast-u2-air-pro-carplay-inalambrico-resena",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "ottocast u2 air pro carplay inalambrico resena",
+    "path": "/tecnologia-y-conectividad-auto/ottocast-u2-air-pro-carplay-inalambrico-resena/"
+  },
+  {
+    "slug": "motorola-ma1-android-auto-inalambrico-resena",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "motorola ma1 android auto inalambrico resena opiniones",
+    "path": "/tecnologia-y-conectividad-auto/motorola-ma1-android-auto-inalambrico-resena/"
+  },
+  {
+    "slug": "carlinkit-5-0-2air-vs-ottocast-u2-air-pro",
+    "pillar": "tecnologia-y-conectividad-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "carlinkit 5.0 vs ottocast u2 air pro",
+    "path": "/tecnologia-y-conectividad-auto/carlinkit-5-0-2air-vs-ottocast-u2-air-pro/"
+  },
+  {
+    "slug": "como-saber-que-tipo-de-bombilla-usa-mi-auto-h11-9005-h4-h7",
+    "pillar": "iluminacion-y-visibilidad-led",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como saber que bombilla usa mi auto h11 9005 h4",
+    "path": "/iluminacion-y-visibilidad-led/como-saber-que-tipo-de-bombilla-usa-mi-auto-h11-9005-h4-h7/"
+  },
+  {
+    "slug": "bombillas-led-en-faros-reflectores-vs-proyectores-deslumbramiento",
+    "pillar": "iluminacion-y-visibilidad-led",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "poner bombillas led en faro reflector vs proyector",
+    "path": "/iluminacion-y-visibilidad-led/bombillas-led-en-faros-reflectores-vs-proyectores-deslumbramiento/"
+  },
+  {
+    "slug": "por-que-parpadean-las-luces-led-del-auto-y-como-usar-decodificador-canbus",
+    "pillar": "iluminacion-y-visibilidad-led",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "por que parpadean luces led auto decodificador canbus",
+    "path": "/iluminacion-y-visibilidad-led/por-que-parpadean-las-luces-led-del-auto-y-como-usar-decodificador-canbus/"
+  },
+  {
+    "slug": "temperatura-de-color-led-4300k-vs-6000k-vs-6500k-bajo-lluvia",
+    "pillar": "iluminacion-y-visibilidad-led",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "luces led 4300k vs 6000k bajo lluvia y noche",
+    "path": "/iluminacion-y-visibilidad-led/temperatura-de-color-led-4300k-vs-6000k-vs-6500k-bajo-lluvia/"
+  },
+  {
+    "slug": "luces-antiniebla-amarillas-3000k-vs-blancas-6000k-cual-ilumina-mejor",
+    "pillar": "iluminacion-y-visibilidad-led",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "luces antiniebla amarillas 3000k vs blancas 6000k",
+    "path": "/iluminacion-y-visibilidad-led/luces-antiniebla-amarillas-3000k-vs-blancas-6000k-cual-ilumina-mejor/"
+  },
+  {
+    "slug": "como-alinear-y-ajustar-la-altura-de-los-faros-en-casa-paso-a-paso",
+    "pillar": "iluminacion-y-visibilidad-led",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como alinear y ajustar altura de los faros del auto",
+    "path": "/iluminacion-y-visibilidad-led/como-alinear-y-ajustar-la-altura-de-los-faros-en-casa-paso-a-paso/"
+  },
+  {
+    "slug": "lumenes-reales-vs-falsos-en-bombillas-led-como-no-caer-en-trampas",
+    "pillar": "iluminacion-y-visibilidad-led",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "lumenes reales vs falsos bombillas led auto",
+    "path": "/iluminacion-y-visibilidad-led/lumenes-reales-vs-falsos-en-bombillas-led-como-no-caer-en-trampas/"
+  },
+  {
+    "slug": "como-eliminar-la-humedad-y-condensacion-dentro-del-faro-del-auto",
+    "pillar": "iluminacion-y-visibilidad-led",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como quitar humedad y agua dentro del faro del auto",
+    "path": "/iluminacion-y-visibilidad-led/como-eliminar-la-humedad-y-condensacion-dentro-del-faro-del-auto/"
+  },
+  {
+    "slug": "como-cambiar-las-luces-interiores-y-de-maletero-a-led-t10-194",
+    "pillar": "iluminacion-y-visibilidad-led",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "cambiar luces interiores auto a led t10 194 festoon",
+    "path": "/iluminacion-y-visibilidad-led/como-cambiar-las-luces-interiores-y-de-maletero-a-led-t10-194/"
+  },
+  {
+    "slug": "recubrimiento-hidrofobico-para-parabrisas-rain-x-vs-ceramico-vidrios",
+    "pillar": "iluminacion-y-visibilidad-led",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "repelente de lluvia hidrofobico parabrisas rain x vs ceramico",
+    "path": "/iluminacion-y-visibilidad-led/recubrimiento-hidrofobico-para-parabrisas-rain-x-vs-ceramico-vidrios/"
+  },
+  {
+    "slug": "por-que-tiemblan-o-hacen-ruido-las-plumillas-al-usar-repelente-de-agua",
+    "pillar": "iluminacion-y-visibilidad-led",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "plumillas saltan tiemblan en parabrisas solucion",
+    "path": "/iluminacion-y-visibilidad-led/por-que-tiemblan-o-hacen-ruido-las-plumillas-al-usar-repelente-de-agua/"
+  },
+  {
+    "slug": "es-legal-poner-bombillas-led-en-faros-halogenos-en-estados-unidos",
+    "pillar": "iluminacion-y-visibilidad-led",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "es legal poner luces led en faros halogenos estados unidos",
+    "path": "/iluminacion-y-visibilidad-led/es-legal-poner-bombillas-led-en-faros-halogenos-en-estados-unidos/"
+  },
+  {
+    "slug": "luces-led-de-reversa-para-ver-mejor-en-la-camara-trasera-de-noche",
+    "pillar": "iluminacion-y-visibilidad-led",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "cambiar luz de reversa a led para ver mejor de noche",
+    "path": "/iluminacion-y-visibilidad-led/luces-led-de-reversa-para-ver-mejor-en-la-camara-trasera-de-noche/"
+  },
+  {
+    "slug": "como-orientar-el-collar-de-la-bombilla-led-a-las-3-y-a-las-9",
+    "pillar": "iluminacion-y-visibilidad-led",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como alinear collar bombilla led 3 y 9 en punto",
+    "path": "/iluminacion-y-visibilidad-led/como-orientar-el-collar-de-la-bombilla-led-a-las-3-y-a-las-9/"
+  },
+  {
+    "slug": "kit-lijado-vs-kit-vapor-polimero-para-restaurar-faros-amarillentos",
+    "pillar": "iluminacion-y-visibilidad-led",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "restaurar faros lijado vs vapor de polimero cual dura mas",
+    "path": "/iluminacion-y-visibilidad-led/kit-lijado-vs-kit-vapor-polimero-para-restaurar-faros-amarillentos/"
+  },
+  {
+    "slug": "por-que-se-quema-una-sola-luz-delantera-y-como-revisar-el-conector",
+    "pillar": "iluminacion-y-visibilidad-led",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "por que se quema un solo faro del auto conector derretido",
+    "path": "/iluminacion-y-visibilidad-led/por-que-se-quema-una-sola-luz-delantera-y-como-revisar-el-conector/"
+  },
+  {
+    "slug": "tiras-led-ambientales-interiores-para-auto-instalacion-oculta-sin-cables",
+    "pillar": "iluminacion-y-visibilidad-led",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "luces led ambientales interiores auto instalacion oculta",
+    "path": "/iluminacion-y-visibilidad-led/tiras-led-ambientales-interiores-para-auto-instalacion-oculta-sin-cables/"
+  },
+  {
+    "slug": "gafas-de-conduccion-nocturna-amarillas-funcionan-o-son-mito",
+    "pillar": "iluminacion-y-visibilidad-led",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "lentes amarillos para manejar de noche funcionan mito",
+    "path": "/iluminacion-y-visibilidad-led/gafas-de-conduccion-nocturna-amarillas-funcionan-o-son-mito/"
+  },
+  {
+    "slug": "como-instalar-barra-led-auxiliar-en-pickup-con-rele-y-fusible",
+    "pillar": "iluminacion-y-visibilidad-led",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como conectar barra led en camioneta con rele y fusible",
+    "path": "/iluminacion-y-visibilidad-led/como-instalar-barra-led-auxiliar-en-pickup-con-rele-y-fusible/"
+  },
+  {
+    "slug": "por-que-las-luces-led-tienen-ventilador-vs-disipador-sin-ventilador",
+    "pillar": "iluminacion-y-visibilidad-led",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "bombilla led con ventilador vs disipador pasivo cual dura mas",
+    "path": "/iluminacion-y-visibilidad-led/por-que-las-luces-led-tienen-ventilador-vs-disipador-sin-ventilador/"
+  },
+  {
+    "slug": "mejores-bombillas-led-h11-y-9005-para-auto",
+    "pillar": "iluminacion-y-visibilidad-led",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "top kits luces led automotrices h11 9005 homologadas",
+    "path": "/iluminacion-y-visibilidad-led/mejores-bombillas-led-h11-y-9005-para-auto/"
+  },
+  {
+    "slug": "mejores-kits-restauradores-de-faros-amarillentos",
+    "pillar": "iluminacion-y-visibilidad-led",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores kits para pulir y restaurar faros amazon",
+    "path": "/iluminacion-y-visibilidad-led/mejores-kits-restauradores-de-faros-amarillentos/"
+  },
+  {
+    "slug": "auxito-h11-led-bombillas-resena",
+    "pillar": "iluminacion-y-visibilidad-led",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "analisis auxito h11 mini 1 a 1 prueba faro reflector",
+    "path": "/iluminacion-y-visibilidad-led/auxito-h11-led-bombillas-resena/"
+  },
+  {
+    "slug": "sealight-s2-9005-led-resena",
+    "pillar": "iluminacion-y-visibilidad-led",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "sealight s2 9005 led resena opiniones",
+    "path": "/iluminacion-y-visibilidad-led/sealight-s2-9005-led-resena/"
+  },
+  {
+    "slug": "auxito-h11-vs-sealight-s2-led",
+    "pillar": "iluminacion-y-visibilidad-led",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "duelo iluminacion auxito frente a sealight s2 haz luz",
+    "path": "/iluminacion-y-visibilidad-led/auxito-h11-vs-sealight-s2-led/"
+  },
+  {
+    "slug": "metodo-de-los-2-cubos-con-grit-guard-para-lavar-el-auto-sin-rayarlo",
+    "pillar": "lavado-exterior-y-detailing",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "metodo de los dos cubos grit guard lavar auto",
+    "path": "/lavado-exterior-y-detailing/metodo-de-los-2-cubos-con-grit-guard-para-lavar-el-auto-sin-rayarlo/"
+  },
+  {
+    "slug": "como-usar-un-canon-de-espuma-foam-cannon-y-que-orificio-elegir",
+    "pillar": "lavado-exterior-y-detailing",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como usar canon de espuma foam cannon psi gpm",
+    "path": "/lavado-exterior-y-detailing/como-usar-un-canon-de-espuma-foam-cannon-y-que-orificio-elegir/"
+  },
+  {
+    "slug": "cuantos-psi-y-gpm-necesita-una-hidrolavadora-para-lavar-el-auto-sin-danar-pintura",
+    "pillar": "lavado-exterior-y-detailing",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "cuantos psi necesita hidrolavadora para lavar auto",
+    "path": "/lavado-exterior-y-detailing/cuantos-psi-y-gpm-necesita-una-hidrolavadora-para-lavar-el-auto-sin-danar-pintura/"
+  },
+  {
+    "slug": "como-descontaminar-la-pintura-con-barra-de-arcilla-clay-bar-paso-a-paso",
+    "pillar": "lavado-exterior-y-detailing",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como usar barra de arcilla clay bar en pintura auto",
+    "path": "/lavado-exterior-y-detailing/como-descontaminar-la-pintura-con-barra-de-arcilla-clay-bar-paso-a-paso/"
+  },
+  {
+    "slug": "sellador-ceramico-en-spray-vs-cera-carnauba-cual-protege-mas",
+    "pillar": "lavado-exterior-y-detailing",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "sellador ceramico en spray vs cera carnauba auto",
+    "path": "/lavado-exterior-y-detailing/sellador-ceramico-en-spray-vs-cera-carnauba-cual-protege-mas/"
+  },
+  {
+    "slug": "como-limpiar-los-rines-y-frenos-con-descontaminante-ferrico-sin-acidos",
+    "pillar": "lavado-exterior-y-detailing",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como limpiar rines con descontaminante ferrico polvo freno",
+    "path": "/lavado-exterior-y-detailing/como-limpiar-los-rines-y-frenos-con-descontaminante-ferrico-sin-acidos/"
+  },
+  {
+    "slug": "como-quitar-manchas-de-agua-dura-y-sarro-en-vidrios-y-pintura",
+    "pillar": "lavado-exterior-y-detailing",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como quitar manchas de agua dura sarro en pintura auto",
+    "path": "/lavado-exterior-y-detailing/como-quitar-manchas-de-agua-dura-y-sarro-en-vidrios-y-pintura/"
+  },
+  {
+    "slug": "como-secar-el-auto-sin-dejar-gotas-toalla-microfibra-gsm-twisted-loop",
+    "pillar": "lavado-exterior-y-detailing",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "mejor toalla microfibra gsm para secar auto sin rayas",
+    "path": "/lavado-exterior-y-detailing/como-secar-el-auto-sin-dejar-gotas-toalla-microfibra-gsm-twisted-loop/"
+  },
+  {
+    "slug": "como-quitar-savia-de-arbol-excremento-de-ave-e-insectos-sin-quemar-laca",
+    "pillar": "lavado-exterior-y-detailing",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como quitar savia de arbol y bichos de la pintura auto",
+    "path": "/lavado-exterior-y-detailing/como-quitar-savia-de-arbol-excremento-de-ave-e-insectos-sin-quemar-laca/"
+  },
+  {
+    "slug": "como-restaurar-plasticos-negros-exteriores-quemados-por-el-sol",
+    "pillar": "lavado-exterior-y-detailing",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "restaurar plasticos negros exteriores del auto quemados sol",
+    "path": "/lavado-exterior-y-detailing/como-restaurar-plasticos-negros-exteriores-quemados-por-el-sol/"
+  },
+  {
+    "slug": "lavado-sin-agua-rinseless-wash-como-lavar-el-auto-en-garaje-o-apartamento",
+    "pillar": "lavado-exterior-y-detailing",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "lavado sin enjuague rinseless wash en apartamento como funciona",
+    "path": "/lavado-exterior-y-detailing/lavado-sin-agua-rinseless-wash-como-lavar-el-auto-en-garaje-o-apartamento/"
+  },
+  {
+    "slug": "brillo-de-llantas-base-agua-satinado-vs-gel-silicona-que-salpica",
+    "pillar": "lavado-exterior-y-detailing",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "abrillantador de llantas base agua vs silicona cual elegir",
+    "path": "/lavado-exterior-y-detailing/brillo-de-llantas-base-agua-satinado-vs-gel-silicona-que-salpica/"
+  },
+  {
+    "slug": "como-limpiar-el-motor-del-auto-en-casa-sin-mojar-sensores-ni-alternador",
+    "pillar": "lavado-exterior-y-detailing",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como limpiar motor del auto sin danar sensores",
+    "path": "/lavado-exterior-y-detailing/como-limpiar-el-motor-del-auto-en-casa-sin-mojar-sensores-ni-alternador/"
+  },
+  {
+    "slug": "por-que-nunca-debes-lavar-el-auto-bajo-el-sol-directo-ni-con-jabon-de-platos",
+    "pillar": "lavado-exterior-y-detailing",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "se puede lavar el auto con jabon de trastes platos",
+    "path": "/lavado-exterior-y-detailing/por-que-nunca-debes-lavar-el-auto-bajo-el-sol-directo-ni-con-jabon-de-platos/"
+  },
+  {
+    "slug": "como-lavar-los-guantes-y-toallas-de-microfibra-para-que-no-pierdan-absorcion",
+    "pillar": "lavado-exterior-y-detailing",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como lavar toallas de microfibra del auto sin suavizante",
+    "path": "/lavado-exterior-y-detailing/como-lavar-los-guantes-y-toallas-de-microfibra-para-que-no-pierdan-absorcion/"
+  },
+  {
+    "slug": "como-quitar-alquitran-y-chapopote-de-las-puertas-bajas-sin-rayar",
+    "pillar": "lavado-exterior-y-detailing",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como quitar alquitran o chapopote de la pintura del auto",
+    "path": "/lavado-exterior-y-detailing/como-quitar-alquitran-y-chapopote-de-las-puertas-bajas-sin-rayar/"
+  },
+  {
+    "slug": "soplador-de-aire-electrico-para-secar-el-auto-sin-tocar-la-pintura",
+    "pillar": "lavado-exterior-y-detailing",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "soplador de aire para secar el auto sin contacto",
+    "path": "/lavado-exterior-y-detailing/soplador-de-aire-electrico-para-secar-el-auto-sin-tocar-la-pintura/"
+  },
+  {
+    "slug": "como-limpiar-capota-de-lona-convertible-e-impermeabilizarla",
+    "pillar": "lavado-exterior-y-detailing",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como limpiar e impermeabilizar capota de lona convertible",
+    "path": "/lavado-exterior-y-detailing/como-limpiar-capota-de-lona-convertible-e-impermeabilizarla/"
+  },
+  {
+    "slug": "lavado-automatico-de-rodillos-vs-sin-contacto-touchless-cual-dana-menos",
+    "pillar": "lavado-exterior-y-detailing",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "autolavado de rodillos vs touchless cual dana menos pintura",
+    "path": "/lavado-exterior-y-detailing/lavado-automatico-de-rodillos-vs-sin-contacto-touchless-cual-dana-menos/"
+  },
+  {
+    "slug": "kit-basico-de-detailing-exterior-en-casa-con-menos-de-80-dolares",
+    "pillar": "lavado-exterior-y-detailing",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "kit basico lavado y detailing auto en casa presupuesto",
+    "path": "/lavado-exterior-y-detailing/kit-basico-de-detailing-exterior-en-casa-con-menos-de-80-dolares/"
+  },
+  {
+    "slug": "mejores-canones-de-espuma-foam-cannon-para-auto",
+    "pillar": "lavado-exterior-y-detailing",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores canones de espuma foam cannon amazon",
+    "path": "/lavado-exterior-y-detailing/mejores-canones-de-espuma-foam-cannon-para-auto/"
+  },
+  {
+    "slug": "mejores-hidrolavadoras-electricas-compactas-para-lavar-autos",
+    "pillar": "lavado-exterior-y-detailing",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores hidrolavadoras electricas para lavar autos amazon",
+    "path": "/lavado-exterior-y-detailing/mejores-hidrolavadoras-electricas-compactas-para-lavar-autos/"
+  },
+  {
+    "slug": "mejores-selladores-ceramicos-en-spray-para-auto",
+    "pillar": "lavado-exterior-y-detailing",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores selladores ceramicos en spray para pintura auto",
+    "path": "/lavado-exterior-y-detailing/mejores-selladores-ceramicos-en-spray-para-auto/"
+  },
+  {
+    "slug": "sun-joe-spx3000-hidrolavadora-electrica-resena",
+    "pillar": "lavado-exterior-y-detailing",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "sun joe spx3000 hidrolavadora resena opiniones",
+    "path": "/lavado-exterior-y-detailing/sun-joe-spx3000-hidrolavadora-electrica-resena/"
+  },
+  {
+    "slug": "chemical-guys-torq-foam-cannon-vs-tool-daily",
+    "pillar": "lavado-exterior-y-detailing",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "chemical guys torq foam cannon vs tool daily",
+    "path": "/lavado-exterior-y-detailing/chemical-guys-torq-foam-cannon-vs-tool-daily/"
+  },
+  {
+    "slug": "como-arrancar-un-auto-electrico-ev-con-bateria-12v-descargada",
+    "pillar": "arrancadores-y-bateria-12v",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "arrancar auto electrico tesla bateria 12v muerta",
+    "path": "/arrancadores-y-bateria-12v/como-arrancar-un-auto-electrico-ev-con-bateria-12v-descargada/"
+  },
+  {
+    "slug": "arrancador-bateria-lifepo4-vs-litio-ion-licoo2-seguridad-termica",
+    "pillar": "arrancadores-y-bateria-12v",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "arrancador bateria lifepo4 vs litio ion seguridad",
+    "path": "/arrancadores-y-bateria-12v/arrancador-bateria-lifepo4-vs-litio-ion-licoo2-seguridad-termica/"
+  },
+  {
+    "slug": "como-medir-consumo-parasitario-de-bateria-con-multimetro-paso-a-paso",
+    "pillar": "arrancadores-y-bateria-12v",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como medir fuga parasitaria bateria auto multimetro",
+    "path": "/arrancadores-y-bateria-12v/como-medir-consumo-parasitario-de-bateria-con-multimetro-paso-a-paso/"
+  },
+  {
+    "slug": "prueba-de-caida-de-voltaje-al-arranque-cranking-volts-bateria",
+    "pillar": "arrancadores-y-bateria-12v",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "voltaje minimo de bateria al dar arranque cranking volts",
+    "path": "/arrancadores-y-bateria-12v/prueba-de-caida-de-voltaje-al-arranque-cranking-volts-bateria/"
+  },
+  {
+    "slug": "cargador-solar-de-goteo-12v-en-el-parabrisas-funciona-para-mantener-bateria",
+    "pillar": "arrancadores-y-bateria-12v",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "cargador solar 12v para mantener bateria de auto funciona",
+    "path": "/arrancadores-y-bateria-12v/cargador-solar-de-goteo-12v-en-el-parabrisas-funciona-para-mantener-bateria/"
+  },
+  {
+    "slug": "que-es-la-capacidad-de-reserva-rc-y-amperios-hora-ah-en-una-bateria",
+    "pillar": "arrancadores-y-bateria-12v",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "que es capacidad de reserva rc y ah en bateria auto",
+    "path": "/arrancadores-y-bateria-12v/que-es-la-capacidad-de-reserva-rc-y-amperios-hora-ah-en-una-bateria/"
+  },
+  {
+    "slug": "arrancador-portatil-en-moto-cuatrimoto-y-lancha-precauciones-de-amperaje",
+    "pillar": "arrancadores-y-bateria-12v",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "usar arrancador de auto en moto o cuatrimoto es seguro",
+    "path": "/arrancadores-y-bateria-12v/arrancador-portatil-en-moto-cuatrimoto-y-lancha-precauciones-de-amperaje/"
+  },
+  {
+    "slug": "bornes-de-bateria-de-desconexion-rapida-para-autos-clasicos-y-rv",
+    "pillar": "arrancadores-y-bateria-12v",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "interruptor desconexion rapida bateria auto clasico",
+    "path": "/arrancadores-y-bateria-12v/bornes-de-bateria-de-desconexion-rapida-para-autos-clasicos-y-rv/"
+  },
+  {
+    "slug": "cuantos-amperios-de-carga-elegir-en-un-cargador-2a-5a-vs-10a",
+    "pillar": "arrancadores-y-bateria-12v",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "cargador de bateria 2a vs 5a vs 10a cual elegir",
+    "path": "/arrancadores-y-bateria-12v/cuantos-amperios-de-carga-elegir-en-un-cargador-2a-5a-vs-10a/"
+  },
+  {
+    "slug": "que-es-el-modo-supply-12v-en-un-cargador-al-cambiar-la-bateria",
+    "pillar": "arrancadores-y-bateria-12v",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "modo supply 12v cargador para cambiar bateria sin perder memoria",
+    "path": "/arrancadores-y-bateria-12v/que-es-el-modo-supply-12v-en-un-cargador-al-cambiar-la-bateria/"
+  },
+  {
+    "slug": "como-interpretar-los-errores-y-luces-rojas-de-tu-arrancador-noco-o-gooloo",
+    "pillar": "arrancadores-y-bateria-12v",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "luces rojas parpadeando arrancador noco que significa",
+    "path": "/arrancadores-y-bateria-12v/como-interpretar-los-errores-y-luces-rojas-de-tu-arrancador-noco-o-gooloo/"
+  },
+  {
+    "slug": "como-saber-si-la-bateria-nueva-que-compras-es-fresca-codigo-de-fecha",
+    "pillar": "arrancadores-y-bateria-12v",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como leer fecha de fabricacion bateria de auto",
+    "path": "/arrancadores-y-bateria-12v/como-saber-si-la-bateria-nueva-que-compras-es-fresca-codigo-de-fecha/"
+  },
+  {
+    "slug": "cada-cuanto-rotar-los-neumaticos-y-en-que-patron-traccion-delantera-awd",
+    "pillar": "infladores-y-neumaticos",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "cada cuanto rotar las llantas y patron delantero awd",
+    "path": "/infladores-y-neumaticos/cada-cuanto-rotar-los-neumaticos-y-en-que-patron-traccion-delantera-awd/"
+  },
+  {
+    "slug": "como-leer-el-desgaste-de-tus-neumaticos-centro-vs-bordes-y-alineacion",
+    "pillar": "infladores-y-neumaticos",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "desgaste de llantas en el centro o bordes que significa",
+    "path": "/infladores-y-neumaticos/como-leer-el-desgaste-de-tus-neumaticos-centro-vs-bordes-y-alineacion/"
+  },
+  {
+    "slug": "como-cambiar-el-obus-nucleo-de-valvula-schrader-si-pierde-aire",
+    "pillar": "infladores-y-neumaticos",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como cambiar valvula obus schrader de llanta que fuga aire",
+    "path": "/infladores-y-neumaticos/como-cambiar-el-obus-nucleo-de-valvula-schrader-si-pierde-aire/"
+  },
+  {
+    "slug": "neumaticos-run-flat-como-funcionan-y-a-que-velocidad-conducir-pinchado",
+    "pillar": "infladores-y-neumaticos",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "neumaticos run flat cuantos kilometros puedo andar pinchado",
+    "path": "/infladores-y-neumaticos/neumaticos-run-flat-como-funcionan-y-a-que-velocidad-conducir-pinchado/"
+  },
+  {
+    "slug": "tpms-directo-con-sensor-en-valvula-vs-tpms-indirecto-por-abs",
+    "pillar": "infladores-y-neumaticos",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "diferencia tpms directo vs indirecto boton reset",
+    "path": "/infladores-y-neumaticos/tpms-directo-con-sensor-en-valvula-vs-tpms-indirecto-por-abs/"
+  },
+  {
+    "slug": "extension-de-valvula-90-grados-para-motos-y-rines-con-tapon-estrecho",
+    "pillar": "infladores-y-neumaticos",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "adaptador extensor valvula 90 grados para inflar llanta",
+    "path": "/infladores-y-neumaticos/extension-de-valvula-90-grados-para-motos-y-rines-con-tapon-estrecho/"
+  },
+  {
+    "slug": "por-que-necesitas-un-calibrador-de-presion-independiente-aunque-tengas-inflador",
+    "pillar": "infladores-y-neumaticos",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "manometro digital independiente vs manometro del inflador",
+    "path": "/infladores-y-neumaticos/por-que-necesitas-un-calibrador-de-presion-independiente-aunque-tengas-inflador/"
+  },
+  {
+    "slug": "neumaticos-todo-tiempo-all-season-vs-all-weather-3pmsf-vs-invierno",
+    "pillar": "infladores-y-neumaticos",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "llantas all season vs all weather 3pmsf vs invierno",
+    "path": "/infladores-y-neumaticos/neumaticos-todo-tiempo-all-season-vs-all-weather-3pmsf-vs-invierno/"
+  },
+  {
+    "slug": "como-almacenar-neumaticos-de-verano-o-invierno-en-el-garaje-sin-deformarlos",
+    "pillar": "infladores-y-neumaticos",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como guardar llantas de invierno en el garaje sin deformar",
+    "path": "/infladores-y-neumaticos/como-almacenar-neumaticos-de-verano-o-invierno-en-el-garaje-sin-deformarlos/"
+  },
+  {
+    "slug": "compresor-portatil-de-doble-piston-vs-piston-simple-para-4x4-y-overlanding",
+    "pillar": "infladores-y-neumaticos",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "compresor aire portatil doble piston vs simple 4x4",
+    "path": "/infladores-y-neumaticos/compresor-portatil-de-doble-piston-vs-piston-simple-para-4x4-y-overlanding/"
+  },
+  {
+    "slug": "como-usar-la-valvula-de-purga-bleeder-para-bajar-psi-con-precision",
+    "pillar": "infladores-y-neumaticos",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como bajar presion de llantas con valvula de purga bleeder",
+    "path": "/infladores-y-neumaticos/como-usar-la-valvula-de-purga-bleeder-para-bajar-psi-con-precision/"
+  },
+  {
+    "slug": "que-es-el-indice-xl-extra-load-en-neumaticos-y-su-presion-minima",
+    "pillar": "infladores-y-neumaticos",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "que significa xl extra load en llantas y presion psi",
+    "path": "/infladores-y-neumaticos/que-es-el-indice-xl-extra-load-en-neumaticos-y-su-presion-minima/"
+  },
+  {
+    "slug": "dash-cam-con-4g-lte-en-la-nube-como-funciona-y-cuanto-cuesta-el-sim",
+    "pillar": "camaras-dash-cam-y-seguridad",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "dash cam 4g lte en la nube alertas celular en vivo",
+    "path": "/camaras-dash-cam-y-seguridad/dash-cam-con-4g-lte-en-la-nube-como-funciona-y-cuanto-cuesta-el-sim/"
+  },
+  {
+    "slug": "modo-parking-en-autos-hibridos-y-electricos-cuidado-con-la-bateria-12v",
+    "pillar": "camaras-dash-cam-y-seguridad",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "modo parking dash cam en auto hibrido o electrico",
+    "path": "/camaras-dash-cam-y-seguridad/modo-parking-en-autos-hibridos-y-electricos-cuidado-con-la-bateria-12v/"
+  },
+  {
+    "slug": "como-elegir-el-fusible-correcto-con-adaptadores-add-a-circuit-sin-riesgos",
+    "pillar": "camaras-dash-cam-y-seguridad",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como usar portafusibles add a circuit en dash cam",
+    "path": "/camaras-dash-cam-y-seguridad/como-elegir-el-fusible-correcto-con-adaptadores-add-a-circuit-sin-riesgos/"
+  },
+  {
+    "slug": "por-que-fallan-las-tarjetas-sd-normales-en-dash-cam-tlc-vs-pslc",
+    "pillar": "camaras-dash-cam-y-seguridad",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "por que no usar microsd normal en dash cam endurance",
+    "path": "/camaras-dash-cam-y-seguridad/por-que-fallan-las-tarjetas-sd-normales-en-dash-cam-tlc-vs-pslc/"
+  },
+  {
+    "slug": "grabacion-en-bucle-loop-recording-1-min-vs-3-min-vs-5-min-cual-elegir",
+    "pillar": "camaras-dash-cam-y-seguridad",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "loop recording dash cam 1 minuto vs 3 minutos",
+    "path": "/camaras-dash-cam-y-seguridad/grabacion-en-bucle-loop-recording-1-min-vs-3-min-vs-5-min-cual-elegir/"
+  },
+  {
+    "slug": "como-presentar-un-video-de-dash-cam-a-la-aseguradora-despues-de-un-choque",
+    "pillar": "camaras-dash-cam-y-seguridad",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como usar video de dash cam para seguro de auto choque",
+    "path": "/camaras-dash-cam-y-seguridad/como-presentar-un-video-de-dash-cam-a-la-aseguradora-despues-de-un-choque/"
+  },
+  {
+    "slug": "parabrisas-atermicos-y-con-calefaccion-como-afectan-al-gps-de-la-dash-cam",
+    "pillar": "camaras-dash-cam-y-seguridad",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "parabrisas atermico bloquea senal gps dash cam",
+    "path": "/camaras-dash-cam-y-seguridad/parabrisas-atermicos-y-con-calefaccion-como-afectan-al-gps-de-la-dash-cam/"
+  },
+  {
+    "slug": "codec-h-265-vs-h-264-y-bitrate-alto-en-dash-cams-4k",
+    "pillar": "camaras-dash-cam-y-seguridad",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "h265 vs h264 y bitrate alto en dash cam",
+    "path": "/camaras-dash-cam-y-seguridad/codec-h-265-vs-h-264-y-bitrate-alto-en-dash-cams-4k/"
+  },
+  {
+    "slug": "como-instalar-camara-trasera-en-pickup-con-tapa-rigida-o-sin-porton",
+    "pillar": "camaras-dash-cam-y-seguridad",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como montar camara trasera exterior en camioneta pickup tapa",
+    "path": "/camaras-dash-cam-y-seguridad/como-instalar-camara-trasera-en-pickup-con-tapa-rigida-o-sin-porton/"
+  },
+  {
+    "slug": "deteccion-de-movimiento-por-radar-milimetrico-vs-deteccion-por-pixeles",
+    "pillar": "camaras-dash-cam-y-seguridad",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "modo parking radar milimetrico vs deteccion movimiento dash cam",
+    "path": "/camaras-dash-cam-y-seguridad/deteccion-de-movimiento-por-radar-milimetrico-vs-deteccion-por-pixeles/"
+  },
+  {
+    "slug": "como-desactivar-el-microfono-o-proteger-tu-privacidad-en-dash-cams-de-uber",
+    "pillar": "camaras-dash-cam-y-seguridad",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "privacidad audio dash cam uber lyft pasajeros",
+    "path": "/camaras-dash-cam-y-seguridad/como-desactivar-el-microfono-o-proteger-tu-privacidad-en-dash-cams-de-uber/"
+  },
+  {
+    "slug": "por-que-se-despega-la-ventosa-de-la-dash-cam-con-el-calor-y-como-pasarla-a-3m",
+    "pillar": "camaras-dash-cam-y-seguridad",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "se despega ventosa dash cam calor solucion adhesivo 3m",
+    "path": "/camaras-dash-cam-y-seguridad/por-que-se-despega-la-ventosa-de-la-dash-cam-con-el-calor-y-como-pasarla-a-3m/"
+  },
+  {
+    "slug": "que-significa-el-codigo-p0442-fuga-pequena-sistema-evap",
+    "pillar": "diagnostico-obd2-y-codigos",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "codigo obd2 p0442 fuga pequena evap solucion",
+    "path": "/diagnostico-obd2-y-codigos/que-significa-el-codigo-p0442-fuga-pequena-sistema-evap/"
+  },
+  {
+    "slug": "que-significa-el-codigo-p0340-sensor-de-posicion-del-arbol-de-levas",
+    "pillar": "diagnostico-obd2-y-codigos",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "codigo obd2 p0340 sensor arbol de levas sintomas",
+    "path": "/diagnostico-obd2-y-codigos/que-significa-el-codigo-p0340-sensor-de-posicion-del-arbol-de-levas/"
+  },
+  {
+    "slug": "que-significa-el-codigo-p0335-sensor-de-ciguenal-ckp-el-auto-se-apaga",
+    "pillar": "diagnostico-obd2-y-codigos",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "codigo obd2 p0335 sensor de ciguenal ckp sintomas",
+    "path": "/diagnostico-obd2-y-codigos/que-significa-el-codigo-p0335-sensor-de-ciguenal-ckp-el-auto-se-apaga/"
+  },
+  {
+    "slug": "que-significa-el-codigo-u0100-perdida-de-comunicacion-con-ecu-red-can",
+    "pillar": "diagnostico-obd2-y-codigos",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "codigo obd2 u0100 perdida comunicacion ecm pcm",
+    "path": "/diagnostico-obd2-y-codigos/que-significa-el-codigo-u0100-perdida-de-comunicacion-con-ecu-red-can/"
+  },
+  {
+    "slug": "que-significa-el-codigo-p0118-sensor-temperatura-refrigerante-ect",
+    "pillar": "diagnostico-obd2-y-codigos",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "codigo obd2 p0118 sensor temperatura refrigerante ect",
+    "path": "/diagnostico-obd2-y-codigos/que-significa-el-codigo-p0118-sensor-temperatura-refrigerante-ect/"
+  },
+  {
+    "slug": "que-significa-el-codigo-p0113-sensor-temperatura-aire-admision-iat",
+    "pillar": "diagnostico-obd2-y-codigos",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "codigo obd2 p0113 sensor temperatura aire admision iat",
+    "path": "/diagnostico-obd2-y-codigos/que-significa-el-codigo-p0113-sensor-temperatura-aire-admision-iat/"
+  },
+  {
+    "slug": "que-significa-el-codigo-p2135-sensor-tps-cuerpo-de-aceleracion-modo-limp",
+    "pillar": "diagnostico-obd2-y-codigos",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "codigo obd2 p2135 cuerpo aceleracion modo proteccion",
+    "path": "/diagnostico-obd2-y-codigos/que-significa-el-codigo-p2135-sensor-tps-cuerpo-de-aceleracion-modo-limp/"
+  },
+  {
+    "slug": "como-leer-graficos-de-sensores-de-oxigeno-o2-banco-1-y-banco-2-en-obd2",
+    "pillar": "diagnostico-obd2-y-codigos",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como probar sensor de oxigeno con escaner obd2 graficos",
+    "path": "/diagnostico-obd2-y-codigos/como-leer-graficos-de-sensores-de-oxigeno-o2-banco-1-y-banco-2-en-obd2/"
+  },
+  {
+    "slug": "reset-de-freno-de-estacionamiento-electronico-epb-por-obd2",
+    "pillar": "diagnostico-obd2-y-codigos",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "modo servicio freno electronico epb con escaner obd2",
+    "path": "/diagnostico-obd2-y-codigos/reset-de-freno-de-estacionamiento-electronico-epb-por-obd2/"
+  },
+  {
+    "slug": "regeneracion-forzada-de-filtro-dpf-en-motores-diesel-con-escaner-obd2",
+    "pillar": "diagnostico-obd2-y-codigos",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "regeneracion forzada dpf con escaner obd2 diesel",
+    "path": "/diagnostico-obd2-y-codigos/regeneracion-forzada-de-filtro-dpf-en-motores-diesel-con-escaner-obd2/"
+  },
+  {
+    "slug": "como-diagnosticar-fugas-de-vacio-con-fuel-trim-obd2-y-spray",
+    "pillar": "diagnostico-obd2-y-codigos",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como encontrar fuga de vacio con obd2 fuel trim",
+    "path": "/diagnostico-obd2-y-codigos/como-diagnosticar-fugas-de-vacio-con-fuel-trim-obd2-y-spray/"
+  },
+  {
+    "slug": "que-es-el-protocolo-can-fd-y-doip-en-autos-nuevos-2023-2026",
+    "pillar": "diagnostico-obd2-y-codigos",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "escaner obd2 compatible con can fd y doip autos nuevos",
+    "path": "/diagnostico-obd2-y-codigos/que-es-el-protocolo-can-fd-y-doip-en-autos-nuevos-2023-2026/"
+  },
+  {
+    "slug": "como-medir-el-desgaste-de-las-pastillas-de-freno-en-milimetros-sin-sacar-la-rueda",
+    "pillar": "herramientas-y-mantenimiento-garaje",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como revisar grosor pastillas de freno sin quitar llanta",
+    "path": "/herramientas-y-mantenimiento-garaje/como-medir-el-desgaste-de-las-pastillas-de-freno-en-milimetros-sin-sacar-la-rueda/"
+  },
+  {
+    "slug": "como-comprimir-el-piston-del-caliper-de-freno-sin-danar-el-guardapolvo",
+    "pillar": "herramientas-y-mantenimiento-garaje",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como comprimir piston de freno caliper herramienta",
+    "path": "/herramientas-y-mantenimiento-garaje/como-comprimir-el-piston-del-caliper-de-freno-sin-danar-el-guardapolvo/"
+  },
+  {
+    "slug": "como-medir-la-humedad-del-liquido-de-frenos-dot3-dot4-con-probador-led",
+    "pillar": "herramientas-y-mantenimiento-garaje",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "probador de humedad liquido de frenos dot3 dot4 cuando cambiar",
+    "path": "/herramientas-y-mantenimiento-garaje/como-medir-la-humedad-del-liquido-de-frenos-dot3-dot4-con-probador-led/"
+  },
+  {
+    "slug": "llave-de-impacto-inalambrica-para-ruedas-cuanto-torque-necesita",
+    "pillar": "herramientas-y-mantenimiento-garaje",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "llave de impacto para quitar tuercas de llantas torque",
+    "path": "/herramientas-y-mantenimiento-garaje/llave-de-impacto-inalambrica-para-ruedas-cuanto-torque-necesita/"
+  },
+  {
+    "slug": "bomba-extractora-de-aceite-por-la-varilla-vs-drenaje-por-el-carter",
+    "pillar": "herramientas-y-mantenimiento-garaje",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "bomba extractora de aceite por varilla vale la pena",
+    "path": "/herramientas-y-mantenimiento-garaje/bomba-extractora-de-aceite-por-la-varilla-vs-drenaje-por-el-carter/"
+  },
+  {
+    "slug": "extractor-de-filtro-de-aceite-taza-arana-o-cinta-cual-no-resbala",
+    "pillar": "herramientas-y-mantenimiento-garaje",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "mejor llave extractora de filtro de aceite cual comprar",
+    "path": "/herramientas-y-mantenimiento-garaje/extractor-de-filtro-de-aceite-taza-arana-o-cinta-cual-no-resbala/"
+  },
+  {
+    "slug": "como-comprobar-el-anticongelante-con-refractometro-o-tiras-de-ph",
+    "pillar": "herramientas-y-mantenimiento-garaje",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como medir punto congelacion y ph del anticongelante",
+    "path": "/herramientas-y-mantenimiento-garaje/como-comprobar-el-anticongelante-con-refractometro-o-tiras-de-ph/"
+  },
+  {
+    "slug": "como-calibrar-e-instalar-bujias-con-galga-de-espesores-y-dado-magnetico",
+    "pillar": "herramientas-y-mantenimiento-garaje",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como calibrar e instalar bujias con llave dinamometrica",
+    "path": "/herramientas-y-mantenimiento-garaje/como-calibrar-e-instalar-bujias-con-galga-de-espesores-y-dado-magnetico/"
+  },
+  {
+    "slug": "como-limpiar-el-cuerpo-de-aceleracion-electronico-sin-descalibrarlo",
+    "pillar": "herramientas-y-mantenimiento-garaje",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como limpiar cuerpo de aceleracion electronico sin descalibrar",
+    "path": "/herramientas-y-mantenimiento-garaje/como-limpiar-el-cuerpo-de-aceleracion-electronico-sin-descalibrarlo/"
+  },
+  {
+    "slug": "como-purgar-el-liquido-de-frenos-una-sola-persona-con-bomba-de-vacio",
+    "pillar": "herramientas-y-mantenimiento-garaje",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como purgar frenos solo con bomba de vacio manual",
+    "path": "/herramientas-y-mantenimiento-garaje/como-purgar-el-liquido-de-frenos-una-sola-persona-con-bomba-de-vacio/"
+  },
+  {
+    "slug": "como-detectar-junta-de-culata-danada-en-casa-probador-quimico-de-co2",
+    "pillar": "herramientas-y-mantenimiento-garaje",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "probador quimico junta de culata liquido azul a amarillo",
+    "path": "/herramientas-y-mantenimiento-garaje/como-detectar-junta-de-culata-danada-en-casa-probador-quimico-de-co2/"
+  },
+  {
+    "slug": "como-revisar-amortiguadores-y-bujes-de-suspension-en-tu-garaje",
+    "pillar": "herramientas-y-mantenimiento-garaje",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como saber si amortiguadores estan danados prueba rebote",
+    "path": "/herramientas-y-mantenimiento-garaje/como-revisar-amortiguadores-y-bujes-de-suspension-en-tu-garaje/"
+  },
+  {
+    "slug": "cadenas-de-nieve-metalicas-vs-cables-vs-fundas-textiles-autosock",
+    "pillar": "emergencias-en-carretera-y-viajes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "diferencia cadenas metalicas cables y fundas textiles nieve",
+    "path": "/emergencias-en-carretera-y-viajes/cadenas-de-nieve-metalicas-vs-cables-vs-fundas-textiles-autosock/"
+  },
+  {
+    "slug": "rescate-con-cuerda-cinetica-y-grilletes-blandos-vs-eslinga-rigida",
+    "pillar": "emergencias-en-carretera-y-viajes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "cuerda cinetica de rescate vs eslinga de remolque",
+    "path": "/emergencias-en-carretera-y-viajes/rescate-con-cuerda-cinetica-y-grilletes-blandos-vs-eslinga-rigida/"
+  },
+  {
+    "slug": "kit-de-emergencia-para-viajar-por-desierto-y-calor-extremo-45-grados",
+    "pillar": "emergencias-en-carretera-y-viajes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "kit de emergencia auto para desierto y calor extremo",
+    "path": "/emergencias-en-carretera-y-viajes/kit-de-emergencia-para-viajar-por-desierto-y-calor-extremo-45-grados/"
+  },
+  {
+    "slug": "limites-de-carga-en-cofre-de-techo-y-barras-transversales-dinamico-vs-estatico",
+    "pillar": "emergencias-en-carretera-y-viajes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "cuanto peso soporta el techo del auto cofre portaequipaje",
+    "path": "/emergencias-en-carretera-y-viajes/limites-de-carga-en-cofre-de-techo-y-barras-transversales-dinamico-vs-estatico/"
+  },
+  {
+    "slug": "como-revisar-y-adaptar-luces-de-remolque-conector-4-pin-vs-7-pin",
+    "pillar": "emergencias-en-carretera-y-viajes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "conector luces remolque 4 pines vs 7 pines probador",
+    "path": "/emergencias-en-carretera-y-viajes/como-revisar-y-adaptar-luces-de-remolque-conector-4-pin-vs-7-pin/"
+  },
+  {
+    "slug": "que-hacer-si-se-queda-pegado-el-acelerador-o-fallan-los-frenos-en-bajada",
+    "pillar": "emergencias-en-carretera-y-viajes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "que hacer si fallan los frenos en bajada o acelerador pegado",
+    "path": "/emergencias-en-carretera-y-viajes/que-hacer-si-se-queda-pegado-el-acelerador-o-fallan-los-frenos-en-bajada/"
+  },
+  {
+    "slug": "como-viajar-con-perros-de-forma-segura-en-el-auto-arnes-vs-transportin",
+    "pillar": "emergencias-en-carretera-y-viajes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como llevar perro seguro en el auto arnes crash tested",
+    "path": "/emergencias-en-carretera-y-viajes/como-viajar-con-perros-de-forma-segura-en-el-auto-arnes-vs-transportin/"
+  },
+  {
+    "slug": "kit-de-emergencia-especifico-para-autos-electricos-sin-llanta-de-repuesto",
+    "pillar": "emergencias-en-carretera-y-viajes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "kit emergencia para auto electrico sin llanta de repuesto",
+    "path": "/emergencias-en-carretera-y-viajes/kit-de-emergencia-especifico-para-autos-electricos-sin-llanta-de-repuesto/"
+  },
+  {
+    "slug": "protocolo-ante-animales-en-carretera-nocturna-frenar-firme-vs-volantazo",
+    "pillar": "emergencias-en-carretera-y-viajes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como evitar choque con ciervo o animal en carretera noche",
+    "path": "/emergencias-en-carretera-y-viajes/protocolo-ante-animales-en-carretera-nocturna-frenar-firme-vs-volantazo/"
+  },
+  {
+    "slug": "como-evitar-que-te-clonen-o-roben-en-areas-de-descanso-y-estacionamientos",
+    "pillar": "emergencias-en-carretera-y-viajes",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "consejos seguridad en paradas de viaje largo auto",
+    "path": "/emergencias-en-carretera-y-viajes/como-evitar-que-te-clonen-o-roben-en-areas-de-descanso-y-estacionamientos/"
+  },
+  {
+    "slug": "como-usar-un-generador-de-ozono-en-el-auto-para-quitar-olor-a-cigarro",
+    "pillar": "cuidado-interior-y-organizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "generador de ozono para quitar olor a cigarro auto",
+    "path": "/cuidado-interior-y-organizacion/como-usar-un-generador-de-ozono-en-el-auto-para-quitar-olor-a-cigarro/"
+  },
+  {
+    "slug": "extractora-de-tapiceria-vs-limpiador-a-vapor-para-asientos-de-tela",
+    "pillar": "cuidado-interior-y-organizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "extractora de tapiceria vs limpiador a vapor para auto",
+    "path": "/cuidado-interior-y-organizacion/extractora-de-tapiceria-vs-limpiador-a-vapor-para-asientos-de-tela/"
+  },
+  {
+    "slug": "como-limpiar-un-volante-de-cuero-brillante-o-alcantara-sin-danarlo",
+    "pillar": "cuidado-interior-y-organizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como limpiar volante de cuero brillante o alcantara auto",
+    "path": "/cuidado-interior-y-organizacion/como-limpiar-un-volante-de-cuero-brillante-o-alcantara-sin-danarlo/"
+  },
+  {
+    "slug": "como-limpiar-el-techo-interior-del-auto-headliner-sin-que-se-despegue",
+    "pillar": "cuidado-interior-y-organizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como limpiar techo interior del auto sin despegar tela",
+    "path": "/cuidado-interior-y-organizacion/como-limpiar-el-techo-interior-del-auto-headliner-sin-que-se-despegue/"
+  },
+  {
+    "slug": "como-quitar-manchas-blancas-de-sal-de-invierno-en-alfombrillas-y-moqueta",
+    "pillar": "cuidado-interior-y-organizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como quitar sal de invierno de las alfombras del auto",
+    "path": "/cuidado-interior-y-organizacion/como-quitar-manchas-blancas-de-sal-de-invierno-en-alfombrillas-y-moqueta/"
+  },
+  {
+    "slug": "como-limpiar-cinturones-de-seguridad-manchados-o-que-no-se-recogen-bien",
+    "pillar": "cuidado-interior-y-organizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como limpiar cinturones de seguridad para que enrollen bien",
+    "path": "/cuidado-interior-y-organizacion/como-limpiar-cinturones-de-seguridad-manchados-o-que-no-se-recogen-bien/"
+  },
+  {
+    "slug": "como-eliminar-moho-interior-tras-una-filtracion-de-agua-en-el-auto",
+    "pillar": "cuidado-interior-y-organizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "como quitar moho y olor a humedad del piso del auto",
+    "path": "/cuidado-interior-y-organizacion/como-eliminar-moho-interior-tras-una-filtracion-de-agua-en-el-auto/"
+  },
+  {
+    "slug": "cajas-de-seguridad-ocultas-para-auto-bajo-asiento-o-consola-central",
+    "pillar": "cuidado-interior-y-organizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "caja fuerte portatil para auto bajo el asiento cable acero",
+    "path": "/cuidado-interior-y-organizacion/cajas-de-seguridad-ocultas-para-auto-bajo-asiento-o-consola-central/"
+  },
+  {
+    "slug": "por-que-los-ambientadores-liquidos-en-rejilla-derriten-el-plastico-del-tablero",
+    "pillar": "cuidado-interior-y-organizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "ambientador liquido derrite plastico tablero auto solucion",
+    "path": "/cuidado-interior-y-organizacion/por-que-los-ambientadores-liquidos-en-rejilla-derriten-el-plastico-del-tablero/"
+  },
+  {
+    "slug": "protectores-de-respaldo-kick-mats-y-espejo-para-vigilar-al-bebe-atras",
+    "pillar": "cuidado-interior-y-organizacion",
+    "isPillar": false,
+    "isTransactional": false,
+    "primaryKeyword": "protector respaldo asiento auto ninos y espejo bebe",
+    "path": "/cuidado-interior-y-organizacion/protectores-de-respaldo-kick-mats-y-espejo-para-vigilar-al-bebe-atras/"
+  },
+  {
+    "slug": "noco-genius10-cargador-bateria-10a-resena",
+    "pillar": "resenas-accesorios-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "noco genius10 cargador bateria 10a resena opiniones",
+    "path": "/resenas-accesorios-auto/noco-genius10-cargador-bateria-10a-resena/"
+  },
+  {
+    "slug": "gooloo-gt4000s-arrancador-100w-usb-c-resena",
+    "pillar": "resenas-accesorios-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "gooloo gt4000s 4000a arrancador 100w usb c resena",
+    "path": "/resenas-accesorios-auto/gooloo-gt4000s-arrancador-100w-usb-c-resena/"
+  },
+  {
+    "slug": "fanttik-x9-pro-inflador-portatil-resena",
+    "pillar": "resenas-accesorios-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "fanttik x9 pro inflador portatil resena opiniones",
+    "path": "/resenas-accesorios-auto/fanttik-x9-pro-inflador-portatil-resena/"
+  },
+  {
+    "slug": "viair-400p-automatic-compresor-4x4-resena",
+    "pillar": "resenas-accesorios-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "viair 400p automatic compresor 4x4 resena",
+    "path": "/resenas-accesorios-auto/viair-400p-automatic-compresor-4x4-resena/"
+  },
+  {
+    "slug": "wolfbox-g900-espejo-dash-cam-4k-resena",
+    "pillar": "resenas-accesorios-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "wolfbox g900 analisis pantalla 12 pulgadas vision nocturna",
+    "path": "/resenas-accesorios-auto/wolfbox-g900-espejo-dash-cam-4k-resena/"
+  },
+  {
+    "slug": "viofo-a229-pro-3-canales-4k-starvis-2-resena",
+    "pillar": "resenas-accesorios-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "viofo a229 pro 3ch 4k starvis 2 resena",
+    "path": "/resenas-accesorios-auto/viofo-a229-pro-3-canales-4k-starvis-2-resena/"
+  },
+  {
+    "slug": "thinkware-u3000-4k-radar-modo-parking-resena",
+    "pillar": "resenas-accesorios-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "thinkware u3000 dash cam 4k radar resena",
+    "path": "/resenas-accesorios-auto/thinkware-u3000-4k-radar-modo-parking-resena/"
+  },
+  {
+    "slug": "topdon-topscan-escaner-obd2-bidireccional-resena",
+    "pillar": "resenas-accesorios-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "topdon topscan escaner obd2 bluetooth resena",
+    "path": "/resenas-accesorios-auto/topdon-topscan-escaner-obd2-bidireccional-resena/"
+  },
+  {
+    "slug": "ancel-fx2000-escaner-obd2-abs-srs-transmision-resena",
+    "pillar": "resenas-accesorios-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "ancel fx2000 escaner obd2 abs airbag transmision resena",
+    "path": "/resenas-accesorios-auto/ancel-fx2000-escaner-obd2-abs-srs-transmision-resena/"
+  },
+  {
+    "slug": "tekton-llave-dinamometrica-1-2-pulgada-resena",
+    "pillar": "resenas-accesorios-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "tekton llave dinamometrica 1 2 pulgada resena",
+    "path": "/resenas-accesorios-auto/tekton-llave-dinamometrica-1-2-pulgada-resena/"
+  },
+  {
+    "slug": "astroai-manometro-digital-150-psi-resena",
+    "pillar": "resenas-accesorios-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "astroai manometro digital 150 psi resena",
+    "path": "/resenas-accesorios-auto/astroai-manometro-digital-150-psi-resena/"
+  },
+  {
+    "slug": "bissell-little-green-proheat-extractora-tapiceria-auto-resena",
+    "pillar": "resenas-accesorios-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "bissell little green extractora tapiceria auto resena",
+    "path": "/resenas-accesorios-auto/bissell-little-green-proheat-extractora-tapiceria-auto-resena/"
+  },
+  {
+    "slug": "fanttik-slim-v8-apex-aspiradora-auto-resena",
+    "pillar": "resenas-accesorios-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "fanttik slim v8 apex aspiradora auto resena",
+    "path": "/resenas-accesorios-auto/fanttik-slim-v8-apex-aspiradora-auto-resena/"
+  },
+  {
+    "slug": "bestek-inversor-corriente-300w-12v-110v-resena",
+    "pillar": "resenas-accesorios-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "bestek 300w inversor corriente auto resena",
+    "path": "/resenas-accesorios-auto/bestek-inversor-corriente-300w-12v-110v-resena/"
+  },
+  {
+    "slug": "dewalt-dcf891-llave-de-impacto-20v-ruedas-resena",
+    "pillar": "resenas-accesorios-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "dewalt dcf891 llave de impacto 20v resena",
+    "path": "/resenas-accesorios-auto/dewalt-dcf891-llave-de-impacto-20v-ruedas-resena/"
+  },
+  {
+    "slug": "noco-genius5-vs-noco-genius10",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "noco genius5 vs noco genius10 diferencia",
+    "path": "/comparativas/noco-genius5-vs-noco-genius10/"
+  },
+  {
+    "slug": "gooloo-gp4000-vs-gooloo-gt4000s",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "gooloo gp4000 vs gooloo gt4000s",
+    "path": "/comparativas/gooloo-gp4000-vs-gooloo-gt4000s/"
+  },
+  {
+    "slug": "fanttik-x8-apex-vs-fanttik-x9-pro",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "fanttik x8 apex vs fanttik x9 pro",
+    "path": "/comparativas/fanttik-x8-apex-vs-fanttik-x9-pro/"
+  },
+  {
+    "slug": "viair-88p-vs-viair-400p",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "comparativa bombas inflado viair 88p frente a 400p 4x4",
+    "path": "/comparativas/viair-88p-vs-viair-400p/"
+  },
+  {
+    "slug": "viofo-a229-plus-vs-viofo-a229-pro",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "diferencias viofo a229 plus 2k frente a a229 pro 4k",
+    "path": "/comparativas/viofo-a229-plus-vs-viofo-a229-pro/"
+  },
+  {
+    "slug": "wolfbox-g900-vs-viofo-a229-plus",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "wolfbox g900 vs viofo a229 plus",
+    "path": "/comparativas/wolfbox-g900-vs-viofo-a229-plus/"
+  },
+  {
+    "slug": "bluedriver-obd2-vs-topdon-topscan",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "bluedriver vs topdon topscan obd2",
+    "path": "/comparativas/bluedriver-obd2-vs-topdon-topscan/"
+  },
+  {
+    "slug": "bissell-little-green-vs-hoover-cleanSlate",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "bissell little green vs hoover cleanslate auto",
+    "path": "/comparativas/bissell-little-green-vs-hoover-cleanSlate/"
+  },
+  {
+    "slug": "cerakote-restaurador-faros-vs-3m-ultra",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "cerakote vs 3m restaurador de faros",
+    "path": "/comparativas/cerakote-restaurador-faros-vs-3m-ultra/"
+  },
+  {
+    "slug": "sun-joe-spx3000-vs-ryobi-1800-psi",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "sun joe spx3000 vs ryobi 1800 psi hidrolavadora",
+    "path": "/comparativas/sun-joe-spx3000-vs-ryobi-1800-psi/"
+  },
+  {
+    "slug": "llave-dinamometrica-mecanica-vs-digital-electronica",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "llave dinamometrica de clic vs digital electronica",
+    "path": "/comparativas/llave-dinamometrica-mecanica-vs-digital-electronica/"
+  },
+  {
+    "slug": "fanttik-v8-apex-vs-baseus-a3-aspiradora",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "fanttik v8 apex vs baseus a3 aspiradora auto",
+    "path": "/comparativas/fanttik-v8-apex-vs-baseus-a3-aspiradora/"
+  },
+  {
+    "slug": "turtle-wax-hybrid-ceramic-vs-griots-3-in-1-ceramic",
+    "pillar": "comparativas",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "turtle wax ceramic spray vs griots 3 in 1 ceramic",
+    "path": "/comparativas/turtle-wax-hybrid-ceramic-vs-griots-3-in-1-ceramic/"
+  },
+  {
+    "slug": "mejores-escaneres-obd2-bidireccionales-para-taller-y-garaje",
+    "pillar": "mejores-accesorios-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores escaneres obd2 bidireccionales amazon",
+    "path": "/mejores-accesorios-auto/mejores-escaneres-obd2-bidireccionales-para-taller-y-garaje/"
+  },
+  {
+    "slug": "mejores-tapetes-alfombrillas-goma-tpe-a-medida-para-auto-y-suv",
+    "pillar": "mejores-accesorios-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "guia compra tapetes 3d moldeados tpe weathertech husky lasfit",
+    "path": "/mejores-accesorios-auto/mejores-tapetes-alfombrillas-goma-tpe-a-medida-para-auto-y-suv/"
+  },
+  {
+    "slug": "mejores-camaras-dash-cam-espejo-retrovisor-4k",
+    "pillar": "mejores-accesorios-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "ranking camaras retrovisor digital pantalla tactil 4k",
+    "path": "/mejores-accesorios-auto/mejores-camaras-dash-cam-espejo-retrovisor-4k/"
+  },
+  {
+    "slug": "mejores-llaves-de-impacto-inalambricas-para-ruedas-de-auto",
+    "pillar": "mejores-accesorios-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores llaves de impacto inalambricas para llantas amazon",
+    "path": "/mejores-accesorios-auto/mejores-llaves-de-impacto-inalambricas-para-ruedas-de-auto/"
+  },
+  {
+    "slug": "mejores-extractoras-de-tapiceria-portatiles-para-auto",
+    "pillar": "mejores-accesorios-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores extractoras de tapiceria para auto amazon",
+    "path": "/mejores-accesorios-auto/mejores-extractoras-de-tapiceria-portatiles-para-auto/"
+  },
+  {
+    "slug": "mejores-manometros-digitales-de-presion-de-neumaticos",
+    "pillar": "mejores-accesorios-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores manometros digitales presion llantas amazon",
+    "path": "/mejores-accesorios-auto/mejores-manometros-digitales-de-presion-de-neumaticos/"
+  },
+  {
+    "slug": "mejores-parasoles-plegables-de-parabrisas-contra-calor",
+    "pillar": "mejores-accesorios-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores parasoles para parabrisas de auto amazon",
+    "path": "/mejores-accesorios-auto/mejores-parasoles-plegables-de-parabrisas-contra-calor/"
+  },
+  {
+    "slug": "mejores-multimetros-digitales-para-diagnostico-automotriz",
+    "pillar": "mejores-accesorios-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores multimetros digitales para mecanica automotriz amazon",
+    "path": "/mejores-accesorios-auto/mejores-multimetros-digitales-para-diagnostico-automotriz/"
+  },
+  {
+    "slug": "mejores-cadenas-y-fundas-textiles-para-nieve",
+    "pillar": "mejores-accesorios-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "guia compra traccion invernal homologada autosock cadenas",
+    "path": "/mejores-accesorios-auto/mejores-cadenas-y-fundas-textiles-para-nieve/"
+  },
+  {
+    "slug": "mejores-fundas-protectoras-impermeables-para-asientos-y-perros",
+    "pillar": "mejores-accesorios-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores protectores de asientos de auto para perros amazon",
+    "path": "/mejores-accesorios-auto/mejores-fundas-protectoras-impermeables-para-asientos-y-perros/"
+  },
+  {
+    "slug": "mejores-luces-led-magneticas-de-trabajo-para-mecanica-y-emergencias",
+    "pillar": "mejores-accesorios-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores lamparas led magneticas de trabajo taller auto amazon",
+    "path": "/mejores-accesorios-auto/mejores-luces-led-magneticas-de-trabajo-para-mecanica-y-emergencias/"
+  },
+  {
+    "slug": "mejores-herramientas-de-rescate-rompevidrios-y-cortacinturon",
+    "pillar": "mejores-accesorios-auto",
+    "isPillar": false,
+    "isTransactional": true,
+    "primaryKeyword": "mejores martillos rompevidrios y cortacinturon para auto amazon",
+    "path": "/mejores-accesorios-auto/mejores-herramientas-de-rescate-rompevidrios-y-cortacinturon/"
+  },
+  {
+    "slug": "lavado-exterior-y-detailing",
+    "pillar": "lavado-exterior-y-detailing",
+    "isPillar": true,
+    "isTransactional": true,
+    "primaryKeyword": "como lavar y proteger la pintura del auto detailing",
+    "path": "/lavado-exterior-y-detailing/"
   }
 ]

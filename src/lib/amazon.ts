@@ -440,6 +440,262 @@ export const CATALOG: Record<string, AmazonProductRecommendation> = {
     queryES: "Fanttik Slim V8 Apex Aspiradora Coche Potente 19000Pa",
     ctaLabel: "Ver Aspiradora Fanttik Slim V8 Apex en Amazon",
   },
+  OTTOCAST_U2_AIR_PRO: {
+    id: "ottocast-u2-air-pro",
+    badge: "📱 CarPlay Inalámbrico Ultrarrápido · Wi-Fi 5.8 GHz",
+    title: "OTTOCAST U2-Air Pro — Adaptador Inalámbrico Apple CarPlay de Baja Latencia",
+    subtitle: "Convierte el Apple CarPlay con cable de fábrica en inalámbrico automático en menos de 10 segundos con botón de desconexión rápida.",
+    features: [
+      "Conexión automática al encender el auto mediante Bluetooth 5.0 y Wi-Fi 5.8 GHz estable",
+      "Botón inteligente integrado para cambiar entre teléfonos o reiniciar sin desconectar el cable",
+      "Compatible con más de 800 modelos de vehículos con CarPlay cableado de fábrica (2016–2026)",
+    ],
+    categoryType: "obd2-scanner",
+    specs: { power: "USB-A / USB-C 5V", compatibility: "iPhone iOS 10+ · CarPlay OEM", protection: "Actualizaciones OTA", portability: "Ultra compacto" },
+    queryUS: "OTTOCAST U2-Air Pro Wireless CarPlay Adapter",
+    queryES: "OTTOCAST U2-Air Pro Adaptador CarPlay Inalambrico",
+    ctaLabel: "Ver OTTOCAST U2-Air Pro en Amazon",
+  },
+  MOTOROLA_MA1: {
+    id: "motorola-ma1",
+    badge: "🤖 Oficial Licenciado Google · Android Auto Inalámbrico",
+    title: "Motorola MA1 — Adaptador USB Inalámbrico para Android Auto (Wi-Fi 5 GHz)",
+    subtitle: "El adaptador con licencia oficial de Google más fiable para conectar Android Auto sin cables con transmisión directa Wi-Fi 5 GHz.",
+    features: [
+      "Certificado oficialmente por Google para máxima estabilidad sin cortes de mapas ni audio",
+      "Configuración Plug & Play en 30 segundos sobre cualquier puerto USB con Android Auto de fábrica",
+      "Incluye almohadilla de gel adhesivo para fijarlo discretamente en la consola",
+    ],
+    categoryType: "obd2-scanner",
+    specs: { power: "USB-A 5V", compatibility: "Android 11+ · Android Auto OEM", protection: "Licencia Oficial Google", portability: "Cable corto integrado" },
+    queryUS: "Motorola MA1 Wireless Android Auto Car Adapter",
+    queryES: "Motorola MA1 Adaptador Android Auto Inalambrico",
+    ctaLabel: "Ver Motorola MA1 en Amazon",
+  },
+  CARLINKIT_5_2AIR: {
+    id: "carlinkit-5-2air",
+    badge: "🔄 2-en-1 Dual · CarPlay y Android Auto Inalámbricos",
+    title: "Carlinkit 5.0 (2air) — Adaptador Dual Inalámbrico para Apple CarPlay y Android Auto",
+    subtitle: "Ideal para familias que comparten el auto entre iPhone y Android: protocolo nativo sin emulación y puerto USB-C passthrough.",
+    features: [
+      "Soporta Apple CarPlay inalámbrico y Android Auto inalámbrico en un solo dispositivo",
+      "Conexión Wi-Fi 5.8 GHz de baja latencia con soporte de botones del volante y Siri/Assistant",
+      "Permite actualizaciones de firmware y ajuste de DPI desde el navegador del celular",
+    ],
+    categoryType: "obd2-scanner",
+    specs: { power: "USB-C / USB-A", compatibility: "iPhone & Android Auto OEM", protection: "Control Térmico", portability: "Compacto 7.6 cm" },
+    queryUS: "Carlinkit 5.0 2air Wireless CarPlay Android Auto Adapter",
+    queryES: "Carlinkit 5.0 2air Adaptador CarPlay Android Auto",
+    ctaLabel: "Ver Carlinkit 5.0 en Amazon",
+  },
+  BESTEK_300W_INVERTER: {
+    id: "bestek-300w-inverter",
+    badge: "⚡ #1 Inversor Compacto 12V a 110V · 2 Tomas AC",
+    title: "BESTEK 300W Power Inverter — Convertidor de Corriente 12V DC a 110V AC con Doble USB",
+    subtitle: "Alimenta laptops, cámaras, drones y pequeños cargadores en carretera desde la toma de 12V o con protección de fusible reemplazable.",
+    features: [
+      "300W continuos (700W pico) con 2 enchufes americanos 110V AC y puertos USB de carga rápida",
+      "Carcasa de aleación de aluminio con ventilador silencioso inteligente y fusible externo de 40A",
+      "Protección múltiple contra sobrecarga, cortocircuito, subtensión y sobrecalentamiento",
+    ],
+    categoryType: "battery-charger",
+    specs: { power: "300W Continuos / 700W Pico", compatibility: "12V Encendedor · 110V AC", protection: "Fusible 40A + Aluminio", portability: "Tamaño palma de mano" },
+    queryUS: "BESTEK 300W Power Inverter DC 12V to 110V AC Car",
+    queryES: "BESTEK 300W Inversor Corriente Coche 12V a 220V",
+    ctaLabel: "Ver Inversor BESTEK 300W en Amazon",
+  },
+  AUXITO_H11_LED: {
+    id: "auxito-h11-led",
+    badge: "💡 Diseño 1:1 Halógeno · Sin Deslumbrar",
+    title: "AUXITO H11 / H8 / H9 LED — Kit de Bombillas Mini 6500K Plug & Play CANBUS",
+    subtitle: "Tamaño idéntico a la bombilla halógena original para caber bajo cualquier tapa guardapolvo con patrón de corte nítido.",
+    features: [
+      "Chips CSP alineados 1:1 al filamento halógeno para evitar deslumbrar al tráfico contrario",
+      "Diseño sin ventilador con cuerpo de aluminio de aviación (silencioso y sin fallos mecánicos)",
+      "Compatible con el 99% de sistemas CANBUS sin parpadeos ni errores en el tablero",
+    ],
+    categoryType: "garage-tool",
+    specs: { power: "60W Par · 6500K Blanco", compatibility: "H11 / H8 / H9", protection: "IP67 Impermeable", portability: "Instalación 5 min" },
+    queryUS: "AUXITO H11 LED Headlight Bulbs Mini Size Wireless",
+    queryES: "AUXITO H11 Bombillas LED Coche Mini 6500K",
+    ctaLabel: "Ver Bombillas AUXITO H11 en Amazon",
+  },
+  SEALIGHT_S2_9005: {
+    id: "sealight-s2-9005",
+    badge: "🔦 #1 Superventas Amazon · Luz Larga 9005/HB3",
+    title: "SEALIGHT S2 9005 (HB3) LED — Bombillas de Largo Alcance con Tubo de Cobre",
+    subtitle: "Iluminación de largo alcance hasta 1600 pies con disipación térmica por tubo de cobre y anillo ajustable 360°.",
+    features: [
+      "Anillo de bloqueo ajustable 360° para orientar los chips a las 3 y 9 en punto con facilidad",
+      "Disipador de cobre + ventilador silencioso de 12,000 RPM para >50,000 horas de vida útil",
+      "Encendido instantáneo de 0.1 segundos ideal para luces altas y carretera nocturna",
+    ],
+    categoryType: "garage-tool",
+    specs: { power: "6500K Blanco Frío", compatibility: "9005 / HB3", protection: "IP68 + CANBUS Ready", portability: "Plug & Play" },
+    queryUS: "SEALIGHT S2 9005 HB3 LED Headlight Bulbs",
+    queryES: "SEALIGHT 9005 HB3 Bombillas LED Coche",
+    ctaLabel: "Ver SEALIGHT S2 9005 en Amazon",
+  },
+  CERAKOTE_HEADLIGHT_KIT: {
+    id: "cerakote-headlight-kit",
+    badge: "✨ #1 Restaurador de Faros · Sellador Cerámico UV",
+    title: "CERAKOTE Ceramic Headlight Restoration Kit — Restaurador de Faros sin Taladro",
+    subtitle: "Elimina lo opaco y amarillento en 30 minutos y sella el policarbonato con recubrimiento cerámico UV garantizado de por vida.",
+    features: [
+      "No requiere taladro ni herramientas eléctricas: todo incluido en 3 pasos manuales",
+      "Toallitas cerámicas verdaderas que protegen contra los rayos UV para que no vuelvan a ponerse amarillos",
+      "Mejora drásticamente la proyección de luz nocturna y la estética frontal del auto",
+    ],
+    categoryType: "garage-tool",
+    specs: { power: "3 Pasos Manuales", compatibility: "2 Faros Completos", protection: "Capa Cerámica UV Permanente", portability: "Kit compacto" },
+    queryUS: "CERAKOTE Ceramic Headlight Restoration Kit",
+    queryES: "CERAKOTE Kit Restaurador Faros Ceramico",
+    ctaLabel: "Ver Kit CERAKOTE en Amazon",
+  },
+  SUN_JOE_SPX3000: {
+    id: "sun-joe-spx3000",
+    badge: "💦 Hidrolavadora #1 Hogar · 2030 PSI / 1.76 GPM",
+    title: "Sun Joe SPX3000 — Hidrolavadora Eléctrica Compacta para Lavar Autos y Detailing",
+    subtitle: "Equilibrio seguro entre caudal (1.76 GPM) y presión para generar espuma densa con Foam Cannon sin dañar la pintura.",
+    features: [
+      "Motor de 1800W con sistema TSS (Total Stop System) que apaga la bomba al soltar el gatillo",
+      "Incluye 5 boquillas de conexión rápida (40° blanca segura para pintura de auto)",
+      "Compatible directo con cañones de espuma M22 estándar de detailing",
+    ],
+    categoryType: "garage-tool",
+    specs: { power: "2030 PSI Máx · 1.76 GPM", compatibility: "Boquilla 40° + M22", protection: "Apagado Automático TSS", portability: "Ruedas + Manguera 20 ft" },
+    queryUS: "Sun Joe SPX3000 Electric Pressure Washer",
+    queryES: "Hidrolavadora Electrica Coche 1800W 140 Bar",
+    ctaLabel: "Ver Sun Joe SPX3000 en Amazon",
+  },
+  CHEMICAL_GUYS_TORQ_FOAM: {
+    id: "chemical-guys-torq-foam",
+    badge: "🫧 Espuma Densa Sin Rayones · Boquilla Latón",
+    title: "Chemical Guys TORQ Snow Foam Cannon — Cañón de Espuma Profesional con Botella 32 oz",
+    subtitle: "Cubre tu auto con una capa gruesa de espuma lubricante para desprender tierra y arena antes de tocar la pintura.",
+    features: [
+      "Cuerpo de latón macizo resistente a químicos con regulador superior de mezcla aire/jabón",
+      "Boquilla ajustable de abanico horizontal o vertical para cubrir SUVs y techos en segundos",
+      "Acople rápido estándar de 1/4 pulgada compatible con la mayoría de hidrolavadoras",
+    ],
+    categoryType: "garage-tool",
+    specs: { power: "1000–3000 PSI", compatibility: "Quick Connect 1/4\"", protection: "Latón Anticorrosivo", portability: "Botella 32 oz (1L)" },
+    queryUS: "Chemical Guys TORQ Snow Foam Cannon",
+    queryES: "Canon de Espuma Foam Cannon Hidrolavadora",
+    ctaLabel: "Ver Foam Cannon TORQ en Amazon",
+  },
+  TURTLE_WAX_CERAMIC_SPRAY: {
+    id: "turtle-wax-ceramic-spray",
+    badge: "🛡️ Protección SiO2 6 Meses · Brillo Hidrofóbico",
+    title: "Turtle Wax Hybrid Solutions Ceramic Spray Coating — Sellador Cerámico en Spray 16 oz",
+    subtitle: "Fórmula con polímeros cerámicos SiO2 que crea un escudo hidrofóbico contra agua, savia y excremento de aves en 15 minutos.",
+    features: [
+      "Aplicación rápida en spray y microfibra: protege pintura, faros, rines y molduras",
+      "Repelencia extrema al agua (beading) que facilita el secado tras cada lavado",
+      "Duración comprobada de 4 a 6 meses con dos capas curadas",
+    ],
+    categoryType: "garage-tool",
+    specs: { power: "Polímero SiO2", compatibility: "Pintura, Vidrios y Rines", protection: "UV + Químicos 6 Meses", portability: "Atomizador 16 oz" },
+    queryUS: "Turtle Wax Hybrid Solutions Ceramic Spray Coating",
+    queryES: "Turtle Wax Hybrid Solutions Ceramic Spray Coating",
+    ctaLabel: "Ver Sellador Cerámico Turtle Wax en Amazon",
+  },
+  NOCO_GENIUS10: {
+    id: "noco-genius10",
+    badge: "🔌 10A Profesional + Modo Supply 13.6V",
+    title: "NOCO GENIUS10 — Cargador, Desulfatador y Fuente 13.6V para Baterías Grandes 12V/6V",
+    subtitle: "El doble de rápido que el GENIUS5: ideal para pickups, AGM grandes y para mantener memoria al cambiar la batería en modo Supply.",
+    features: [
+      "10 Amperios de carga inteligente para baterías de hasta 230 Ah (Plomo, AGM, Gel y Litio LiFePO4)",
+      "Incluye modo Force (baterías a 0V) y modo 12V Supply para alimentar el auto al cambiar batería",
+      "Sensor térmico integrado y modo Repair por pulsos para recuperar baterías sulfatadas",
+    ],
+    categoryType: "battery-charger",
+    specs: { power: "10 Amperios (Hasta 230 Ah)", compatibility: "12V / 6V + Supply 13.6V", protection: "IP65 + Sensor Térmico", portability: "Pinzas + Ojal M10" },
+    queryUS: "NOCO GENIUS10 10A Smart Car Battery Charger",
+    queryES: "NOCO GENIUS10 Cargador Bateria 10A 12V",
+    ctaLabel: "Ver NOCO GENIUS10 en Amazon",
+  },
+  WOLFBOX_G900: {
+    id: "wolfbox-g900",
+    badge: "🪞 Espejo Retrovisor Táctil 12” · 4K + 2.5K",
+    title: "WOLFBOX G900 — Dash Cam Espejo Retrovisor Táctil 4K con Cámara Trasera 2.5K y GPS",
+    subtitle: "Elimina los puntos ciegos traseros en SUVs y pickups cargadas convirtiendo tu espejo en una pantalla panorámica 4K.",
+    features: [
+      "Pantalla táctil antirreflejo de 12 pulgadas con ángulo de visión trasera ultra amplio",
+      "Grabación frontal 4K UHD y trasera 2.5K con asistencia de líneas guía de estacionamiento",
+      "Supercondensador interno de alta resistencia al calor y GPS externo incluido",
+    ],
+    categoryType: "dash-cam",
+    specs: { power: "4K Frontal + 2.5K Trasera", compatibility: "SUV, Van y Pickup", protection: "Supercondensador", portability: "Montaje sobre espejo" },
+    queryUS: "WOLFBOX G900 4K Mirror Dash Cam 12 Inch",
+    queryES: "WOLFBOX G900 Camara Espejo Retrovisor 4K",
+    ctaLabel: "Ver WOLFBOX G900 en Amazon",
+  },
+  TOPDON_TOPSCAN: {
+    id: "topdon-topscan",
+    badge: "🛠️ Escáner Bidireccional de Bolsillo · 8 Resets",
+    title: "TOPDON TopScan — Escáner OBD2 Bluetooth Bidireccional con Pruebas Activas y Resets",
+    subtitle: "Controla actuadores, abre el freno eléctrico EPB, purga el ABS y resetea el BMS de la batería desde tu iPhone o Android.",
+    features: [
+      "Pruebas bidireccionales activas (electroventilador, inyectores, bomba de gasolina, ventanas)",
+      "8 funciones de mantenimiento: EPB, Oil Reset, BMS, DPF, SAS, Throttle, ABS Bleed y TPMS",
+      "Diagnóstico completo de todos los módulos del vehículo (Motor, Transmisión, ABS, Airbag SRS)",
+    ],
+    categoryType: "obd2-scanner",
+    specs: { power: "Bluetooth 5.0 OBD2", compatibility: "iOS & Android · Todos Módulos", protection: "CAN / Protocolos OEM", portability: "Tamaño bolsillo" },
+    queryUS: "TOPDON TopScan OBD2 Scanner Bluetooth Bidirectional",
+    queryES: "TOPDON TopScan Escaner OBD2 Bidireccional",
+    ctaLabel: "Ver TOPDON TopScan en Amazon",
+  },
+  BISSELL_LITTLE_GREEN: {
+    id: "bissell-little-green",
+    badge: "🧼 #1 Extractora de Tapicería · Manchas Difíciles",
+    title: "Bissell Little Green ProHeat — Limpiadora Extractora Portátil para Asientos y Alfombras",
+    subtitle: "Inyecta solución limpiadora tibia y succiona manchas profundas de café, grasa o mascotas en la tapicería de tela.",
+    features: [
+      "Tecnología HeatWave integrada para mantener constante la temperatura del agua al limpiar",
+      "Manguera flexible de 4 pies y boquilla de manchas difíciles de 3 pulgadas ideal para cabinas",
+      "Tanques separados de agua limpia y sucia fáciles de vaciar en segundos",
+    ],
+    categoryType: "garage-tool",
+    specs: { power: "Succión Profunda + HeatWave", compatibility: "Asientos Tela y Alfombras", protection: "Doble Tanque 48 oz", portability: "Compacta con asa" },
+    queryUS: "Bissell Little Green Multi-Purpose Portable Carpet Cleaner",
+    queryES: "Bissell SpotClean ProHeat Limpiador Tapiceria",
+    ctaLabel: "Ver Bissell Little Green en Amazon",
+  },
+  TEKTON_TORQUE_WRENCH: {
+    id: "tekton-torque-wrench",
+    badge: "🔧 Precisión ±4% · Rango 10–150 lb-ft",
+    title: "TEKTON 1/2” Drive Click Torque Wrench — Llave Dinamométrica para Tuercas de Rueda",
+    subtitle: "Aprieta tus ruedas exactamente al par del fabricante (80–140 lb-ft) para no doblar discos de freno ni partir birlos.",
+    features: [
+      "Calibración de fábrica ±4% en sentido horario con escala grabada de alto contraste fácil de leer",
+      "Cabeza de trinquete reversible de 24 dientes totalmente de acero endurecido (sin plástico)",
+      "Incluye estuche rígido de almacenamiento para guardarla siempre en su ajuste mínimo",
+    ],
+    categoryType: "garage-tool",
+    specs: { power: "10–150 lb-ft (13.6–203.5 Nm)", compatibility: "Cuadradillo 1/2\"", protection: "Acero Cromo-Vanadio", portability: "Estuche rígido incluido" },
+    queryUS: "TEKTON 1/2 Inch Drive Click Torque Wrench 10-150 ft-lb",
+    queryES: "TEKTON Llave Dinamometrica 1/2 Pulgada Ruedas",
+    ctaLabel: "Ver Llave TEKTON 1/2” en Amazon",
+  },
+  DEWALT_DCF891: {
+    id: "dewalt-dcf891",
+    badge: "💪 800 lb-ft Despegue · Llave de Impacto 1/2”",
+    title: "DEWALT 20V MAX XR DCF891 — Llave de Impacto Inalámbrica 1/2” para Ruedas y Chasis",
+    subtitle: "Afloja al instante tuercas oxidadas de sedanes, SUVs y pickups con 800 lb-ft de par de despegue y modo Precision Wrench.",
+    features: [
+      "Hasta 600 lb-ft de apriete y 800 lb-ft de torque de ruptura para birlos pegados",
+      "Control Precision Wrench de 4 modos para evitar sobreapretar o dañar roscas",
+      "Anillo de retención Hog Ring de 1/2” para cambiar dados de impacto en segundos",
+    ],
+    categoryType: "garage-tool",
+    specs: { power: "800 lb-ft Breakaway · 20V XR", compatibility: "Dados Impacto 1/2\"", protection: "Motor Brushless + LED", portability: "Compacta 1.6 kg" },
+    queryUS: "DEWALT 20V MAX XR Impact Wrench 1/2 Inch DCF891",
+    queryES: "DEWALT DCF891 Llave Impacto Bateria 1/2",
+    ctaLabel: "Ver DEWALT DCF891 en Amazon",
+  },
 };
 
 export interface ContextualAmazonBundle {
@@ -658,7 +914,122 @@ export function getContextualAmazonProducts(
     };
   }
 
-  // 11. Limpieza Interior, Aspiradoras y Organización
+  // 11. Tecnología, CarPlay Inalámbrico, Soportes e Inversores
+  if (
+    category === "tecnologia-y-conectividad-auto" ||
+    text.includes("carplay") ||
+    text.includes("android auto") ||
+    text.includes("ottocast") ||
+    text.includes("carlinkit") ||
+    text.includes("motorola ma1") ||
+    text.includes("inversor") ||
+    text.includes("bestek") ||
+    text.includes("qi2") ||
+    text.includes("magsafe") ||
+    text.includes("usb-c")
+  ) {
+    return {
+      sectionTitle: "Tecnología y Conectividad Top en Amazon para tu Auto (CarPlay + Energía 12V)",
+      sectionSubtitle:
+        "Adaptadores inalámbricos de baja latencia e inversores de corriente 12V a 110V más fiables en Amazon EE. UU.",
+      products: [
+        text.includes("motorola") ? CATALOG.MOTOROLA_MA1 : text.includes("carlinkit") ? CATALOG.CARLINKIT_5_2AIR : CATALOG.OTTOCAST_U2_AIR_PRO,
+        text.includes("inversor") || text.includes("bestek") ? CATALOG.BESTEK_300W_INVERTER : CATALOG.CARLINKIT_5_2AIR,
+        CATALOG.BESTEK_300W_INVERTER,
+      ],
+      vsCompetitor: CATALOG.CARLINKIT_5_2AIR,
+    };
+  }
+
+  // 12. Iluminación LED, Faros y Visibilidad
+  if (
+    category === "iluminacion-y-visibilidad-led" ||
+    text.includes("h11") ||
+    text.includes("9005") ||
+    text.includes("auxito") ||
+    text.includes("sealight") ||
+    text.includes("faros") ||
+    text.includes("antiniebla") ||
+    text.includes("canbus") ||
+    text.includes("cerakote")
+  ) {
+    return {
+      sectionTitle: "Iluminación LED Homologada y Restauración de Faros en Amazon",
+      sectionSubtitle:
+        "Bombillas LED con patrón de haz 1:1 sin deslumbrar y sellador cerámico UV para máxima visibilidad nocturna.",
+      products: [
+        text.includes("sealight") ? CATALOG.SEALIGHT_S2_9005 : CATALOG.AUXITO_H11_LED,
+        text.includes("sealight") ? CATALOG.AUXITO_H11_LED : CATALOG.SEALIGHT_S2_9005,
+        CATALOG.CERAKOTE_HEADLIGHT_KIT,
+      ],
+      vsCompetitor: CATALOG.SEALIGHT_S2_9005,
+    };
+  }
+
+  // 13. Lavado Exterior, Foam Cannon y Detailing
+  if (
+    category === "lavado-exterior-y-detailing" ||
+    text.includes("espuma") ||
+    text.includes("foam") ||
+    text.includes("hidrolavadora") ||
+    text.includes("sun joe") ||
+    text.includes("ceramico") ||
+    text.includes("cerámico") ||
+    text.includes("turtle wax") ||
+    text.includes("detailing") ||
+    text.includes("arcilla")
+  ) {
+    return {
+      sectionTitle: "Equipamiento de Lavado Exterior y Protección Cerámica en Amazon",
+      sectionSubtitle:
+        "Hidrolavadora segura, cañón de espuma sin rayones y sellador cerámico SiO2 de 6 meses de duración.",
+      products: [
+        text.includes("sun-joe") || text.includes("hidrolavadora") ? CATALOG.SUN_JOE_SPX3000 : CATALOG.CHEMICAL_GUYS_TORQ_FOAM,
+        text.includes("sun-joe") || text.includes("hidrolavadora") ? CATALOG.CHEMICAL_GUYS_TORQ_FOAM : CATALOG.SUN_JOE_SPX3000,
+        CATALOG.TURTLE_WAX_CERAMIC_SPRAY,
+      ],
+      vsCompetitor: CATALOG.CHEMICAL_GUYS_TORQ_FOAM,
+    };
+  }
+
+  // 14. Herramientas específicas nuevas (Tekton / DEWALT / Bissell / Topdon / Wolfbox / Genius10)
+  if (text.includes("topdon") || text.includes("bidireccional") || text.includes("epb") || text.includes("dpf")) {
+    return {
+      sectionTitle: "Escáneres OBD2 Bidireccionales y de Diagnóstico Avanzado en Amazon",
+      sectionSubtitle: "Pruebas activas, reset EPB, purga de ABS y análisis de módulos desde tu smartphone.",
+      products: [CATALOG.TOPDON_TOPSCAN, CATALOG.BLUEDRIVER_OBD2, CATALOG.ANCEL_AD310],
+      vsCompetitor: CATALOG.BLUEDRIVER_OBD2,
+    };
+  }
+
+  if (text.includes("wolfbox") || text.includes("espejo")) {
+    return {
+      sectionTitle: "Cámaras Dash Cam Espejo Retrovisor 4K y STARVIS 2 en Amazon",
+      sectionSubtitle: "Pantallas táctiles de 12 pulgadas y visión nocturna HDR sin puntos ciegos.",
+      products: [CATALOG.WOLFBOX_G900, CATALOG.VIOFO_A229_PLUS, CATALOG.REDTIGER_F7NP],
+      vsCompetitor: CATALOG.VIOFO_A229_PLUS,
+    };
+  }
+
+  if (text.includes("bissell") || text.includes("extractora") || text.includes("ozono")) {
+    return {
+      sectionTitle: "Limpieza Profunda de Tapicería y Asientos en Amazon",
+      sectionSubtitle: "Extractoras de inyección-succión y aspiradoras brushless para dejar el interior como nuevo.",
+      products: [CATALOG.BISSELL_LITTLE_GREEN, CATALOG.FANTTIK_V8_APEX_VACUUM, CATALOG.TURTLE_WAX_CERAMIC_SPRAY],
+      vsCompetitor: CATALOG.FANTTIK_V8_APEX_VACUUM,
+    };
+  }
+
+  if (text.includes("tekton") || text.includes("dinamometrica") || text.includes("impacto") || text.includes("dewalt dcf891")) {
+    return {
+      sectionTitle: "Herramientas de Torque e Impacto para Ruedas y Garaje en Amazon",
+      sectionSubtitle: "Afloja birlos oxidados sin esfuerzo y aprieta siempre al par exacto del fabricante.",
+      products: [CATALOG.TEKTON_TORQUE_WRENCH, CATALOG.DEWALT_DCF891, CATALOG.FANTTIK_X8_APEX],
+      vsCompetitor: CATALOG.DEWALT_DCF891,
+    };
+  }
+
+  // 15. Limpieza Interior, Aspiradoras y Organización
   if (
     category === "cuidado-interior-y-organizacion" ||
     text.includes("aspiradora") ||
@@ -673,14 +1044,14 @@ export function getContextualAmazonProducts(
         "Aspiradora brushless de 19.000 Pa + los dos accesorios esenciales que nunca deben faltar en tu organizador.",
       products: [
         CATALOG.FANTTIK_V8_APEX_VACUUM,
+        CATALOG.BISSELL_LITTLE_GREEN,
         CATALOG.FANTTIK_X8_APEX,
-        CATALOG.NOCO_GB40,
       ],
-      vsCompetitor: CATALOG.FANTTIK_X8_APEX,
+      vsCompetitor: CATALOG.BISSELL_LITTLE_GREEN,
     };
   }
 
-  // 12. Default / Home / Emergencias / Herramientas / Arrancadores: La Trilogía Esencial del Conductor
+  // 16. Default / Home / Emergencias / Herramientas / Arrancadores: La Trilogía Esencial del Conductor
   return {
     sectionTitle: "El Kit Esencial Garaje Listo en Amazon: Arrancador 12V + Inflador 150 PSI + Dash Cam",
     sectionSubtitle:
