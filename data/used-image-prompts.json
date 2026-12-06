@@ -96,6 +96,1037 @@
       "slug": "cat-cuidado-interior-y-organizacion",
       "scope": "ambiente",
       "prompt": "A spotless modern car interior being vacuumed with a sleek cordless handheld car vacuum on the center console, warm natural daylight"
+    },
+    {
+      "slug": "cat-tecnologia-y-conectividad-auto",
+      "scope": "ambiente",
+      "prompt": "Modern car center console and cockpit interior in morning sunlight showing a compact matte black wireless CarPlay USB dongle, flush aluminum USB-C fast charger and magnetic Qi2 mount cleanly installed, photorealistic editorial photography, zero text, zero logos"
+    },
+    {
+      "slug": "cat-iluminacion-y-visibilidad-led",
+      "scope": "ambiente",
+      "prompt": "Modern dark grey SUV parked in a clean garage at twilight with crisp aligned white LED headlights illuminating a sharp cutoff line and selective yellow fog lights below, automotive editorial photography, zero text, zero logos"
+    },
+    {
+      "slug": "cat-lavado-exterior-y-detailing",
+      "scope": "ambiente",
+      "prompt": "Dark metallic SUV covered in thick snow foam inside a shaded residential driveway with a brass foam cannon, two wash buckets with grit guards and plush microfiber towels nearby, automotive detailing photography, zero text, zero logos"
+    },
+    {
+      "slug": "tecnologia-y-conectividad-auto",
+      "scope": "pillar",
+      "prompt": "Modern car center console and cockpit interior in morning sunlight showing a wireless CarPlay adapter, compact aluminum USB-C fast charger and magnetic Qi2 mount cleanly installed, photorealistic editorial photography, zero text, zero logos"
+    },
+    {
+      "slug": "iluminacion-y-visibilidad-led",
+      "scope": "pillar",
+      "prompt": "Modern SUV in a clean garage at twilight with crisp aligned white LED headlights illuminating a smooth cutoff line and selective yellow fog lights below, photorealistic automotive photography, zero text, zero logos"
+    },
+    {
+      "slug": "lavado-exterior-y-detailing",
+      "scope": "pillar",
+      "prompt": "Dark metallic SUV covered in thick snow foam inside a shaded residential driveway with a foam cannon, two wash buckets with grit guards and plush microfiber towels nearby, photorealistic detailing photography, zero text, zero logos"
+    },
+    {
+      "slug": "como-convertir-carplay-con-cable-en-inalambrico",
+      "scope": "article",
+      "prompt": "Close-up of a sleek matte black wireless CarPlay USB dongle plugged into a modern car center console port with CarPlay map glowing on the infotainment screen, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "diferencia-entre-carplay-inalambrico-y-android-auto-wireless-latencia",
+      "scope": "article",
+      "prompt": "Split-focus cabin shot showing an iPhone and Android smartphone resting on a center console pad wirelessly connected to a car dashboard navigation display, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-evitar-desconexiones-en-adaptador-carplay-inalambrico",
+      "scope": "article",
+      "prompt": "Driver adjusting a smartphone Bluetooth and Wi-Fi settings menu beside a car infotainment screen showing a wireless CarPlay connection status, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "pantalla-carplay-portatil-para-autos-antiguos-vale-la-pena",
+      "scope": "article",
+      "prompt": "A 9-inch portable wireless CarPlay touchscreen mounted cleanly on the dashboard of a classic 2010 sedan displaying GPS navigation in daylight, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "carga-inalambrica-qi2-15w-vs-magsafe-en-el-auto-calor",
+      "scope": "article",
+      "prompt": "Macro shot of an iPhone snapped onto a brushed aluminum Qi2 magnetic vent mount with subtle cooling fins inside a modern dark car interior, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "por-que-el-puerto-usb-de-fabrica-del-auto-carga-tan-lento",
+      "scope": "article",
+      "prompt": "Comparison close-up of a factory dashboard USB-A data port next to a flush aluminum dual USB-C PD fast charger plugged into the 12V socket, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-cargar-una-laptop-en-el-auto-usb-c-100w-vs-inversor",
+      "scope": "article",
+      "prompt": "A laptop resting on a passenger seat charging via a braided USB-C cable connected to a 100W 12V car charger in the center console, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "cuantos-watts-soporta-la-toma-de-encendedor-12v-sin-quemar-fusible",
+      "scope": "article",
+      "prompt": "Close-up of a 12V cigarette lighter power socket with a digital voltage display adapter showing 14.2V inside a car console, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "transmisor-fm-bluetooth-5-3-como-encontrar-frecuencia-sin-estatica",
+      "scope": "article",
+      "prompt": "A compact Bluetooth FM transmitter displaying 88.1 MHz on an amber LED screen plugged into an older sedan center console, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "receptor-bluetooth-aux-3-5mm-vs-transmisor-fm-calidad-de-sonido",
+      "scope": "article",
+      "prompt": "Close-up of a miniature Bluetooth 3.5mm AUX receiver plugged into a car armrest auxiliary jack with a smartphone playing music nearby, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-instalar-camara-de-reversa-inalambrica-sin-taladrar",
+      "scope": "article",
+      "prompt": "Hands mounting a slim license plate frame backup camera with integrated LEDs on the rear tailgate of a hatchback in a residential driveway, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "pantalla-hud-head-up-display-obd2-vs-gps-cual-es-mas-preciso",
+      "scope": "article",
+      "prompt": "Night driving interior perspective showing crisp green digital speed and RPM projected on the lower windshield above the steering wheel, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "localizador-gps-para-auto-sin-cuota-mensual-airtag-vs-tracker-4g",
+      "scope": "article",
+      "prompt": "Person placing a discreet matte black waterproof tracker case inside a hidden compartment of a car trunk for anti-theft security, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-proteger-llave-inteligente-keyless-contra-robo-por-amplificador-faraday",
+      "scope": "article",
+      "prompt": "Modern car smart key fob sliding into a textured carbon-fiber Faraday signal-blocking pouch on a home entryway table, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "nevera-portatil-12v-de-compresor-vs-termoelectrica-consumo-bateria",
+      "scope": "article",
+      "prompt": "Compact 12V compressor portable car fridge plugged into the rear trunk 12V outlet of an SUV packed for a road trip, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "estacion-de-energia-portatil-lifepo4-en-el-auto-como-cargarla-en-marcha",
+      "scope": "article",
+      "prompt": "Portable LiFePO4 power station strapped safely inside an SUV cargo area showing 98W DC charging input while driving, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "que-es-un-cargador-de-auto-con-tecnologia-pps-para-samsung-y-pixel",
+      "scope": "article",
+      "prompt": "Android smartphone screen showing Super Fast Charging notification connected to a compact dual-port USB-C PPS 12V car adapter, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-usar-alexa-auto-o-comandos-de-voz-sin-tocar-el-telefono",
+      "scope": "article",
+      "prompt": "Minimalist voice-assistant microphone bar clipped to a car air vent with a glowing cyan LED ring while driver keeps hands on steering wheel, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "sensores-de-reversa-electromagneticos-vs-ultrasonicos-cual-instalar",
+      "scope": "article",
+      "prompt": "Rear bumper of a dark sedan showing four flush-mounted parking sensors during an outdoor driveway installation, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-eliminar-el-zumbido-del-alternador-en-el-audio-aux-del-auto",
+      "scope": "article",
+      "prompt": "Close-up of a compact cylindrical 3.5mm ground loop noise isolator connected inline between a car AUX port and audio cable, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "soporte-de-celular-para-portavasos-vs-rejilla-en-pickups-y-suvs",
+      "scope": "article",
+      "prompt": "Heavy-duty expandable cup-holder smartphone mount holding a large phone securely inside a pickup truck center console, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-conectar-un-inversor-de-500w-o-1000w-directo-a-la-bateria-con-fusible",
+      "scope": "article",
+      "prompt": "A pure sine wave 500W power inverter wired with thick red and black AWG cables and an inline fuse holder next to a 12V battery, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "por-que-necesitas-alcohol-isopropilico-antes-de-pegar-soportes-3m-en-el-tablero",
+      "scope": "article",
+      "prompt": "Hands wiping a textured car dashboard spot with an isopropyl alcohol prep pad before mounting a 3M VHB adhesive base, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "monitor-tpms-externo-solar-para-autos-antiguos-sin-sensores-de-fabrica",
+      "scope": "article",
+      "prompt": "Compact solar-powered TPMS digital monitor sitting on the corner of a car dashboard displaying 35 PSI for all four tires, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "mejores-adaptadores-carplay-y-android-auto-inalambricos",
+      "scope": "article",
+      "prompt": "Flat lay of four compact wireless CarPlay and Android Auto USB dongles with braided USB-C cables on a modern automotive desk, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "mejores-inversores-de-corriente-12v-a-110v-para-auto",
+      "scope": "article",
+      "prompt": "Compact 300W and 500W 12V-to-110V car power inverters with AC outlets and USB-C ports arranged on a clean workshop bench, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "mejores-pantallas-carplay-portatiles-para-autos-antiguos",
+      "scope": "article",
+      "prompt": "Two sleek portable wireless CarPlay dashboard screens displaying navigation maps side by side on a studio table, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "ottocast-u2-air-pro-carplay-inalambrico-resena",
+      "scope": "article",
+      "prompt": "Close-up of the glossy dark Ottocast U2-Air Pro wireless CarPlay adapter next to its braided USB-C and USB-A cables, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "motorola-ma1-android-auto-inalambrico-resena",
+      "scope": "article",
+      "prompt": "Matte black Motorola MA1 wireless Android Auto dongle plugged into a car center console beside an Android phone, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "carlinkit-5-0-2air-vs-ottocast-u2-air-pro",
+      "scope": "article",
+      "prompt": "Side-by-side comparison of Carlinkit 5.0 2air and Ottocast U2-Air Pro wireless adapters on a modern dark car armrest, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-saber-que-tipo-de-bombilla-usa-mi-auto-h11-9005-h4-h7",
+      "scope": "article",
+      "prompt": "Close-up of three labeled automotive LED headlight bulbs (H11, 9005, H4) showing their distinct connector bases on a garage workbench, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "bombillas-led-en-faros-reflectores-vs-proyectores-deslumbramiento",
+      "scope": "article",
+      "prompt": "Car headlights shining against a clean garage wall at dusk showing a sharp horizontal cutoff beam line, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "por-que-parpadean-las-luces-led-del-auto-y-como-usar-decodificador-canbus",
+      "scope": "article",
+      "prompt": "Mechanic holding a plug-and-play LED CANBUS anti-flicker decoder harness next to an open car headlight assembly, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "temperatura-de-color-led-4300k-vs-6000k-vs-6500k-bajo-lluvia",
+      "scope": "article",
+      "prompt": "Two cars side by side on wet asphalt at night comparing warm-white 4300K headlights against crisp cool-white 6000K LED beams, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "luces-antiniebla-amarillas-3000k-vs-blancas-6000k-cual-ilumina-mejor",
+      "scope": "article",
+      "prompt": "Close-up of a car lower bumper glowing with selective yellow 3000K LED fog lights cutting through evening mist, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-alinear-y-ajustar-la-altura-de-los-faros-en-casa-paso-a-paso",
+      "scope": "article",
+      "prompt": "Sedan parked 25 feet from a garage wall with masking tape alignment marks while adjusting the headlight aim screw, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "lumenes-reales-vs-falsos-en-bombillas-led-como-no-caer-en-trampas",
+      "scope": "article",
+      "prompt": "Macro view of an automotive LED bulb stem showing tiny precision CSP chips mounted on a copper heat pipe, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-eliminar-la-humedad-y-condensacion-dentro-del-faro-del-auto",
+      "scope": "article",
+      "prompt": "Close-up of a fogged car headlight housing with condensation droplets being inspected with a dry microfiber cloth and rubber seal, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-cambiar-las-luces-interiores-y-de-maletero-a-led-t10-194",
+      "scope": "article",
+      "prompt": "Bright crisp 6000K LED dome light illuminating a clean modern car interior cabin while installing with a nylon trim pry tool, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "recubrimiento-hidrofobico-para-parabrisas-rain-x-vs-ceramico-vidrios",
+      "scope": "article",
+      "prompt": "Water beading cleanly in tight spherical droplets across a hydrophobic-treated car windshield during a rain shower, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "por-que-tiemblan-o-hacen-ruido-las-plumillas-al-usar-repelente-de-agua",
+      "scope": "article",
+      "prompt": "Close-up of a wiper blade gliding smoothly over a clean crystal-clear windshield with zero streaks, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "es-legal-poner-bombillas-led-en-faros-halogenos-en-estados-unidos",
+      "scope": "article",
+      "prompt": "Pickup truck driving on a two-lane American highway at twilight with properly aimed low-beam headlights, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "luces-led-de-reversa-para-ver-mejor-en-la-camara-trasera-de-noche",
+      "scope": "article",
+      "prompt": "Rear of an SUV backing into a dark residential driveway brightly illuminated by crisp white 921 LED reverse bulbs, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-orientar-el-collar-de-la-bombilla-led-a-las-3-y-a-las-9",
+      "scope": "article",
+      "prompt": "Close-up of a hand rotating the adjustable collar ring of an H11 LED bulb to align chips horizontally at 3 and 9 o'clock, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "kit-lijado-vs-kit-vapor-polimero-para-restaurar-faros-amarillentos",
+      "scope": "article",
+      "prompt": "Before-and-after split shot of a car headlight lens showing crystal-clear restored polycarbonate on the right half, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "por-que-se-quema-una-sola-luz-delantera-y-como-revisar-el-conector",
+      "scope": "article",
+      "prompt": "Close-up of a mechanic inspecting a car headlight wiring socket and applying dielectric grease to prevent corrosion, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "tiras-led-ambientales-interiores-para-auto-instalacion-oculta-sin-cables",
+      "scope": "article",
+      "prompt": "Night interior view of a modern car cabin with subtle warm amber ambient LED strip tucked cleanly along the dashboard trim, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "gafas-de-conduccion-nocturna-amarillas-funcionan-o-son-mito",
+      "scope": "article",
+      "prompt": "Driver interior perspective at night with a crystal-clear windshield showing oncoming traffic headlights with minimal glare, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-instalar-barra-led-auxiliar-en-pickup-con-rele-y-fusible",
+      "scope": "article",
+      "prompt": "Close-up of a rugged off-road LED light bar mounted cleanly behind the front grille of a pickup truck at dusk, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "por-que-las-luces-led-tienen-ventilador-vs-disipador-sin-ventilador",
+      "scope": "article",
+      "prompt": "Two H11 automotive LED bulbs side by side on a dark mat: one with an anodized finned passive heatsink and one with a compact cooling fan, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "mejores-bombillas-led-h11-y-9005-para-auto",
+      "scope": "article",
+      "prompt": "Collection of top-rated H11 and 9005 automotive LED headlight bulb pairs neatly arranged on a clean workshop mat, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "mejores-kits-restauradores-de-faros-amarillentos",
+      "scope": "article",
+      "prompt": "Three complete headlight restoration kits with sanding pads, polish bottles and ceramic UV wipes on a garage table, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "auxito-h11-led-bombillas-resena",
+      "scope": "article",
+      "prompt": "Pair of compact matte silver Auxito H11 LED headlight bulbs next to a standard halogen bulb for 1:1 size comparison, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "sealight-s2-9005-led-resena",
+      "scope": "article",
+      "prompt": "Close-up of SEALIGHT S2 9005 LED bulbs with copper heat-pipe stems resting beside an open SUV headlight dust cap, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "auxito-h11-vs-sealight-s2-led",
+      "scope": "article",
+      "prompt": "Side-by-side comparison of Auxito and SEALIGHT automotive LED bulbs illuminated softly on a black test bench, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "metodo-de-los-2-cubos-con-grit-guard-para-lavar-el-auto-sin-rayarlo",
+      "scope": "article",
+      "prompt": "Two 5-gallon wash and rinse buckets fitted with grit guard inserts and a plush chenille microfiber wash mitt on a sunny driveway, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-usar-un-canon-de-espuma-foam-cannon-y-que-orificio-elegir",
+      "scope": "article",
+      "prompt": "Thick snow foam covering the hood and side of a dark metallic SUV sprayed from a brass-neck foam cannon in a driveway, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "cuantos-psi-y-gpm-necesita-una-hidrolavadora-para-lavar-el-auto-sin-danar-pintura",
+      "scope": "article",
+      "prompt": "Compact electric pressure washer spraying a wide 40-degree fan mist onto a soapy car door panel from a safe two-foot distance, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-descontaminar-la-pintura-con-barra-de-arcilla-clay-bar-paso-a-paso",
+      "scope": "article",
+      "prompt": "Detailer hand gliding a blue clay bar smoothly over a lubricated wet car fender reflecting the morning sky, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "sellador-ceramico-en-spray-vs-cera-carnauba-cual-protege-mas",
+      "scope": "article",
+      "prompt": "Water droplets beading tightly on a glossy deep-blue car hood coated with a ceramic spray sealant beside a microfiber applicator, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-limpiar-los-rines-y-frenos-con-descontaminante-ferrico-sin-acidos",
+      "scope": "article",
+      "prompt": "Alloy car wheel showing purple-reacting iron remover foam being agitated gently with a soft long-handled wheel woolie brush, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-quitar-manchas-de-agua-dura-y-sarro-en-vidrios-y-pintura",
+      "scope": "article",
+      "prompt": "Close-up of a car window half-cleaned showing mineral water spots removed cleanly with a water spot gel and microfiber towel, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-secar-el-auto-sin-dejar-gotas-toalla-microfibra-gsm-twisted-loop",
+      "scope": "article",
+      "prompt": "Large grey twisted-loop 1200 GSM microfiber drying towel gliding effortlessly across a wet glossy car roof, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-quitar-savia-de-arbol-excremento-de-ave-e-insectos-sin-quemar-laca",
+      "scope": "article",
+      "prompt": "Detailer gently wiping softened tree sap off a white car hood using a folded plush microfiber towel and spray lubricant, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-restaurar-plasticos-negros-exteriores-quemados-por-el-sol",
+      "scope": "article",
+      "prompt": "Split comparison on a black SUV wheel arch trim showing faded chalky grey plastic on left and rich satin black restored finish on right, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "lavado-sin-agua-rinseless-wash-como-lavar-el-auto-en-garaje-o-apartamento",
+      "scope": "article",
+      "prompt": "Indoor residential garage scene showing a single bucket with rinseless wash solution and a spotless dark sedan beside it, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "brillo-de-llantas-base-agua-satinado-vs-gel-silicona-que-salpica",
+      "scope": "article",
+      "prompt": "Curved foam tire dressing applicator spreading a clean satin-matte water-based protectant onto a clean tire sidewall, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-limpiar-el-motor-del-auto-en-casa-sin-mojar-sensores-ni-alternador",
+      "scope": "article",
+      "prompt": "Clean modern car engine bay with alternator wrapped safely in protective film while brushing plastic engine covers, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "por-que-nunca-debes-lavar-el-auto-bajo-el-sol-directo-ni-con-jabon-de-platos",
+      "scope": "article",
+      "prompt": "Pouring rich pink pH-neutral car wash shampoo from a measuring cap into a clean foam bucket in shaded morning light, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-lavar-los-guantes-y-toallas-de-microfibra-para-que-no-pierdan-absorcion",
+      "scope": "article",
+      "prompt": "Stack of freshly laundered plush yellow and grey automotive microfiber towels folded neatly on a clean laundry shelf, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-quitar-alquitran-y-chapopote-de-las-puertas-bajas-sin-rayar",
+      "scope": "article",
+      "prompt": "Lower rocker panel of a silver car with tiny black tar specks being dissolved safely with a citrus tar remover spray, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "soplador-de-aire-electrico-para-secar-el-auto-sin-tocar-la-pintura",
+      "scope": "article",
+      "prompt": "Detailer using a compact handheld high-velocity car dryer blower to blow water droplets out of a car side mirror housing, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-limpiar-capota-de-lona-convertible-e-impermeabilizarla",
+      "scope": "article",
+      "prompt": "Soft horsehair brush gently foaming fabric cleaner onto a black convertible car soft top in a shaded driveway, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "lavado-automatico-de-rodillos-vs-sin-contacto-touchless-cual-dana-menos",
+      "scope": "article",
+      "prompt": "Close-up reflection on a dark car fender comparing swirl-free glossy clear coat against fine circular car-wash swirl marks, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "kit-basico-de-detailing-exterior-en-casa-con-menos-de-80-dolares",
+      "scope": "article",
+      "prompt": "Minimalist 5-item exterior car wash kit neatly arranged on a garage floor: neutral shampoo, wash mitt, drying towel, wheel brush and ceramic spray, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "mejores-canones-de-espuma-foam-cannon-para-auto",
+      "scope": "article",
+      "prompt": "Three different snow foam cannons with brass quick-connect fittings and wide-neck bottles lined up on a clean workbench, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "mejores-hidrolavadoras-electricas-compactas-para-lavar-autos",
+      "scope": "article",
+      "prompt": "Compact electric pressure washer resting on a clean driveway next to a coiled high-pressure hose and spray gun, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "mejores-selladores-ceramicos-en-spray-para-auto",
+      "scope": "article",
+      "prompt": "Three top-rated hybrid ceramic SiO2 spray coating bottles arranged beside folded edgeless microfiber buffing towels, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "sun-joe-spx3000-hidrolavadora-electrica-resena",
+      "scope": "article",
+      "prompt": "Green and black Sun Joe SPX3000 electric pressure washer standing on a residential concrete driveway beside a foam cannon attachment, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "chemical-guys-torq-foam-cannon-vs-tool-daily",
+      "scope": "article",
+      "prompt": "Side-by-side comparison of Chemical Guys TORQ foam cannon and Tool Daily brass foam cannon on a clean garage table, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-arrancar-un-auto-electrico-ev-con-bateria-12v-descargada",
+      "scope": "article",
+      "prompt": "Compact lithium jump starter connected to the auxiliary 12V jump post inside the frunk of a modern electric sedan, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "arrancador-bateria-lifepo4-vs-litio-ion-licoo2-seguridad-termica",
+      "scope": "article",
+      "prompt": "Modern rugged jump starter resting on a sunlit workbench beside a technical safety spec card highlighting LiFePO4 thermal stability, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-medir-consumo-parasitario-de-bateria-con-multimetro-paso-a-paso",
+      "scope": "article",
+      "prompt": "Digital multimeter connected in series between the negative battery cable and negative terminal showing 0.03A parasitic draw, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "prueba-de-caida-de-voltaje-al-arranque-cranking-volts-bateria",
+      "scope": "article",
+      "prompt": "Digital 12V battery load tester clamped to a car battery displaying cranking voltage curve during engine start, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "cargador-solar-de-goteo-12v-en-el-parabrisas-funciona-para-mantener-bateria",
+      "scope": "article",
+      "prompt": "Compact monocrystalline solar trickle charger panel resting on a pickup dashboard connected via OBD2/12V plug under sunlight, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "que-es-la-capacidad-de-reserva-rc-y-amperios-hora-ah-en-una-bateria",
+      "scope": "article",
+      "prompt": "Top label of an automotive 12V AGM battery showing CCA, RC and Ah ratings clearly in a bright residential garage, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "arrancador-portatil-en-moto-cuatrimoto-y-lancha-precauciones-de-amperaje",
+      "scope": "article",
+      "prompt": "Compact lithium jump starter clamped carefully onto a motorcycle 12V battery beside an open garage tool chest, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "bornes-de-bateria-de-desconexion-rapida-para-autos-clasicos-y-rv",
+      "scope": "article",
+      "prompt": "Heavy-duty brass quick-disconnect knife switch installed on the negative terminal of a stored classic car battery, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "cuantos-amperios-de-carga-elegir-en-un-cargador-2a-5a-vs-10a",
+      "scope": "article",
+      "prompt": "Smart 12V battery charger plugged into a wall outlet showing 5A AGM charging mode indicator connected to a sedan battery, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "que-es-el-modo-supply-12v-en-un-cargador-al-cambiar-la-bateria",
+      "scope": "article",
+      "prompt": "OBD2 memory saver cable plugged into a portable 12V jump starter keeping car electronics powered during a battery swap, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-interpretar-los-errores-y-luces-rojas-de-tu-arrancador-noco-o-gooloo",
+      "scope": "article",
+      "prompt": "Close-up of a portable lithium jump starter top panel showing illuminated status and error LEDs next to battery clamps, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-saber-si-la-bateria-nueva-que-compras-es-fresca-codigo-de-fecha",
+      "scope": "article",
+      "prompt": "Close-up finger pointing to a small circular month-year manufacturing date sticker on the side of a brand-new 12V car battery, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "cada-cuanto-rotar-los-neumaticos-y-en-que-patron-traccion-delantera-awd",
+      "scope": "article",
+      "prompt": "SUV on four jack stands inside a home garage with wheels being rotated in a forward-cross pattern, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-leer-el-desgaste-de-tus-neumaticos-centro-vs-bordes-y-alineacion",
+      "scope": "article",
+      "prompt": "Close-up of a car tire tread being checked with a digital tread depth gauge showing uneven shoulder wear, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-cambiar-el-obus-nucleo-de-valvula-schrader-si-pierde-aire",
+      "scope": "article",
+      "prompt": "Close-up of a 4-way Schrader valve core tool removing a tiny brass valve core from a car alloy wheel stem, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "neumaticos-run-flat-como-funcionan-y-a-que-velocidad-conducir-pinchado",
+      "scope": "article",
+      "prompt": "Sidewall close-up of a modern luxury sedan Run-Flat tire showing reinforced shoulder markings on a clean road, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "tpms-directo-con-sensor-en-valvula-vs-tpms-indirecto-por-abs",
+      "scope": "article",
+      "prompt": "Hand holding an orange TPMS sensor activation tool next to a rubber tire valve stem on a crossover wheel, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "extension-de-valvula-90-grados-para-motos-y-rines-con-tapon-estrecho",
+      "scope": "article",
+      "prompt": "Brass 90-degree tire valve extension screwed onto a tight motorcycle rear wheel valve connected to a portable tire inflator, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "por-que-necesitas-un-calibrador-de-presion-independiente-aunque-tengas-inflador",
+      "scope": "article",
+      "prompt": "Compact backlit digital tire pressure gauge with angled brass chuck pressed onto a car tire valve showing 35.0 PSI, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "neumaticos-todo-tiempo-all-season-vs-all-weather-3pmsf-vs-invierno",
+      "scope": "article",
+      "prompt": "Macro shot of an all-weather tire sidewall displaying the 3-Peak Mountain Snowflake (3PMSF) winter traction symbol, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-almacenar-neumaticos-de-verano-o-invierno-en-el-garaje-sin-deformarlos",
+      "scope": "article",
+      "prompt": "Set of four clean winter tires stacked inside zipped heavy-duty black tire tote covers in a tidy residential garage corner, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "compresor-portatil-de-doble-piston-vs-piston-simple-para-4x4-y-overlanding",
+      "scope": "article",
+      "prompt": "Twin-cylinder heavy-duty 12V air compressor with braided steel leader hose connected to a 35-inch off-road truck tire on a trail, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-usar-la-valvula-de-purga-bleeder-para-bajar-psi-con-precision",
+      "scope": "article",
+      "prompt": "Thumb pressing the brass side air-bleeder valve button on an analog-dial tire gauge to drop pressure from 38 to 35 PSI, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "que-es-el-indice-xl-extra-load-en-neumaticos-y-su-presion-minima",
+      "scope": "article",
+      "prompt": "Close-up of a performance SUV tire sidewall clearly embossed with EXTRA LOAD markings next to a digital inflator nozzle, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "dash-cam-con-4g-lte-en-la-nube-como-funciona-y-cuanto-cuesta-el-sim",
+      "scope": "article",
+      "prompt": "Smartphone held outside a parked car showing a real-time LTE cloud alert notification with a live dash cam thumbnail, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "modo-parking-en-autos-hibridos-y-electricos-cuidado-con-la-bateria-12v",
+      "scope": "article",
+      "prompt": "Modern hybrid crossover parked in a garage with a discreet dash cam recording indicator LED and power cable routed cleanly, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-elegir-el-fusible-correcto-con-adaptadores-add-a-circuit-sin-riesgos",
+      "scope": "article",
+      "prompt": "Close-up of a car interior fuse box with two neatly crimped Add-a-Circuit fuse taps installed correctly, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "por-que-fallan-las-tarjetas-sd-normales-en-dash-cam-tlc-vs-pslc",
+      "scope": "article",
+      "prompt": "Macro shot of a High Endurance white-and-grey MicroSD card held beside a compact dash cam memory slot, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "grabacion-en-bucle-loop-recording-1-min-vs-3-min-vs-5-min-cual-elegir",
+      "scope": "article",
+      "prompt": "Close-up of a dash cam LCD menu displaying Loop Recording options (1 min, 3 min, 5 min) inside a parked vehicle, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-presentar-un-video-de-dash-cam-a-la-aseguradora-despues-de-un-choque",
+      "scope": "article",
+      "prompt": "Driver holding a smartphone displaying a clean dash cam accident clip alongside a small USB-C MicroSD card reader, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "parabrisas-atermicos-y-con-calefaccion-como-afectan-al-gps-de-la-dash-cam",
+      "scope": "article",
+      "prompt": "Interior view of the black dotted frit area behind a car rearview mirror where a compact GPS dash cam mount sits cleanly, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "codec-h-265-vs-h-264-y-bitrate-alto-en-dash-cams-4k",
+      "scope": "article",
+      "prompt": "Laptop screen showing a crisp side-by-side frame comparison of a moving license plate captured at high bitrate vs low bitrate, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-instalar-camara-trasera-en-pickup-con-tapa-rigida-o-sin-porton",
+      "scope": "article",
+      "prompt": "Rear cab sliding window and bed of a modern pickup truck showing a compact waterproof rear dash cam neatly routed, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "deteccion-de-movimiento-por-radar-milimetrico-vs-deteccion-por-pixeles",
+      "scope": "article",
+      "prompt": "Sleek front dash cam accompanied by a tiny windshield radar sensor module overlooking a residential parking lot, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-desactivar-el-microfono-o-proteger-tu-privacidad-en-dash-cams-de-uber",
+      "scope": "article",
+      "prompt": "Rideshare driver tapping the physical mute microphone button on a 3-channel dash cam mounted cleanly below the mirror, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "por-que-se-despega-la-ventosa-de-la-dash-cam-con-el-calor-y-como-pasarla-a-3m",
+      "scope": "article",
+      "prompt": "Comparison of a dropped suction-cup mount next to a rock-solid 3M VHB windshield mount on an electrostatic clear film, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "que-significa-el-codigo-p0442-fuga-pequena-sistema-evap",
+      "scope": "article",
+      "prompt": "Mechanic inspecting an EVAP purge solenoid valve under the hood while holding a Bluetooth OBD2 scanner smartphone app, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "que-significa-el-codigo-p0340-sensor-de-posicion-del-arbol-de-levas",
+      "scope": "article",
+      "prompt": "Technician testing a camshaft position sensor connector harness with multimeter probes next to an engine cylinder head, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "que-significa-el-codigo-p0335-sensor-de-ciguenal-ckp-el-auto-se-apaga",
+      "scope": "article",
+      "prompt": "Smartphone OBD2 live data screen showing 0 RPM while cranking, diagnosing a faulty crankshaft position sensor, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "que-significa-el-codigo-u0100-perdida-de-comunicacion-con-ecu-red-can",
+      "scope": "article",
+      "prompt": "Multimeter checking resistance across pins 6 and 14 of an OBD2 port to verify CAN-Bus 60-ohm network integrity, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "que-significa-el-codigo-p0118-sensor-temperatura-refrigerante-ect",
+      "scope": "article",
+      "prompt": "Smartphone displaying -40F coolant temperature anomaly in an OBD2 live-data app indicating an open ECT sensor circuit, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "que-significa-el-codigo-p0113-sensor-temperatura-aire-admision-iat",
+      "scope": "article",
+      "prompt": "Hand reconnecting a 2-pin intake air temperature sensor plug on an air filter box tube inside an engine bay, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "que-significa-el-codigo-p2135-sensor-tps-cuerpo-de-aceleracion-modo-limp",
+      "scope": "article",
+      "prompt": "Close-up of an electronic throttle body connector being inspected with an OBD2 scanner displaying dual TPS percentages, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-leer-graficos-de-sensores-de-oxigeno-o2-banco-1-y-banco-2-en-obd2",
+      "scope": "article",
+      "prompt": "Tablet screen showing live oscillating upstream O2 sensor waveform vs steady downstream catalytic converter graph, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "reset-de-freno-de-estacionamiento-electronico-epb-por-obd2",
+      "scope": "article",
+      "prompt": "Compact touchscreen OBD2 diagnostic tablet showing EPB Brake Pad Replacement Service Mode next to a rear brake caliper, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "regeneracion-forzada-de-filtro-dpf-en-motores-diesel-con-escaner-obd2",
+      "scope": "article",
+      "prompt": "Diesel pickup truck parked outdoors in an open driveway with a diagnostic scanner running a DPF soot-level check, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-diagnosticar-fugas-de-vacio-con-fuel-trim-obd2-y-spray",
+      "scope": "article",
+      "prompt": "Mechanic watching live STFT percentage drop on a phone OBD2 screen while inspecting rubber vacuum hoses under a hood, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "que-es-el-protocolo-can-fd-y-doip-en-autos-nuevos-2023-2026",
+      "scope": "article",
+      "prompt": "Modern 2025 dashboard connected to a sleek next-generation OBD2 dongle labeled CAN-FD compatible, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-medir-el-desgaste-de-las-pastillas-de-freno-en-milimetros-sin-sacar-la-rueda",
+      "scope": "article",
+      "prompt": "Hand sliding a color-coded metal brake pad thickness gauge through an alloy wheel spoke against a disc brake pad, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-comprimir-el-piston-del-caliper-de-freno-sin-danar-el-guardapolvo",
+      "scope": "article",
+      "prompt": "Blue brake caliper wind-back compression tool retracting a rear disc brake piston safely on a garage axle, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-medir-la-humedad-del-liquido-de-frenos-dot3-dot4-con-probador-led",
+      "scope": "article",
+      "prompt": "Pen-style brake fluid moisture tester dipped into a master cylinder reservoir showing green 0% LED indicator, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "llave-de-impacto-inalambrica-para-ruedas-cuanto-torque-necesita",
+      "scope": "article",
+      "prompt": "Cordless 1/2-inch impact wrench fitted with a protective nylon-sleeved lug socket beside a car wheel, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "bomba-extractora-de-aceite-por-la-varilla-vs-drenaje-por-el-carter",
+      "scope": "article",
+      "prompt": "Clean translucent 6-liter manual fluid extractor pump drawing dark motor oil through the engine dipstick tube, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "extractor-de-filtro-de-aceite-taza-arana-o-cinta-cual-no-resbala",
+      "scope": "article",
+      "prompt": "Three-jaw adjustable oil filter wrench gripping a spin-on oil filter cleanly inside an engine compartment, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-comprobar-el-anticongelante-con-refractometro-o-tiras-de-ph",
+      "scope": "article",
+      "prompt": "Mechanic placing a drop of green coolant onto an optical refractometer prism in a bright residential garage, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-calibrar-e-instalar-bujias-con-galga-de-espesores-y-dado-magnetico",
+      "scope": "article",
+      "prompt": "Magnetic swivel spark plug socket on a torque wrench lowering an iridium spark plug carefully into a clean cylinder head well, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-limpiar-el-cuerpo-de-aceleracion-electronico-sin-descalibrarlo",
+      "scope": "article",
+      "prompt": "Clean aluminum electronic throttle body butterfly valve wiped carefully with a lint-free shop towel and spray cleaner, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-purgar-el-liquido-de-frenos-una-sola-persona-con-bomba-de-vacio",
+      "scope": "article",
+      "prompt": "Handheld vacuum brake bleeder pump with clear tubing connected to a brake caliper bleeder screw and catch reservoir, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-detectar-junta-de-culata-danada-en-casa-probador-quimico-de-co2",
+      "scope": "article",
+      "prompt": "Clear cylinder block combustion leak tester sitting over an open radiator neck showing bright blue test fluid, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-revisar-amortiguadores-y-bujes-de-suspension-en-tu-garaje",
+      "scope": "article",
+      "prompt": "Mechanic shining an articulated magnetic LED work light behind a raised car wheel arch to inspect a dry shock absorber and CV boot, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "cadenas-de-nieve-metalicas-vs-cables-vs-fundas-textiles-autosock",
+      "scope": "article",
+      "prompt": "Car tire fitted with a heavy-duty textile snow sock traction cover parked cleanly on packed winter road snow, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "rescate-con-cuerda-cinetica-y-grilletes-blandos-vs-eslinga-rigida",
+      "scope": "article",
+      "prompt": "Braided orange kinetic recovery rope looped through a synthetic soft shackle attached to a pickup truck recovery hook, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "kit-de-emergencia-para-viajar-por-desierto-y-calor-extremo-45-grados",
+      "scope": "article",
+      "prompt": "Open SUV trunk at a sunlit desert highway pull-out holding insulated water jugs, reflective sunshade, jump starter and tire inflator, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "limites-de-carga-en-cofre-de-techo-y-barras-transversales-dinamico-vs-estatico",
+      "scope": "article",
+      "prompt": "Modern crossover SUV fitted with sleek black crossbars and an aerodynamic rooftop cargo box on a mountain road, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-revisar-y-adaptar-luces-de-remolque-conector-4-pin-vs-7-pin",
+      "scope": "article",
+      "prompt": "Close-up of a 7-pin to 4-pin trailer wiring adapter with glowing green LED circuit test lights at the rear hitch of a pickup, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "que-hacer-si-se-queda-pegado-el-acelerador-o-fallan-los-frenos-en-bajada",
+      "scope": "article",
+      "prompt": "Interior view of a driver hand shifting an automatic gear selector toward Neutral (N) on a steep mountain highway descent, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-viajar-con-perros-de-forma-segura-en-el-auto-arnes-vs-transportin",
+      "scope": "article",
+      "prompt": "Golden retriever resting calmly on a quilted rear-seat dog hammock secured with a padded crash-tested car harness, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "kit-de-emergencia-especifico-para-autos-electricos-sin-llanta-de-repuesto",
+      "scope": "article",
+      "prompt": "Neat organizer bag inside an electric vehicle front trunk (frunk) holding a tire plug kit, cordless inflator and NACS charging adapter, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "protocolo-ante-animales-en-carretera-nocturna-frenar-firme-vs-volantazo",
+      "scope": "article",
+      "prompt": "Night highway perspective from inside a car cabin showing bright low/high beams illuminating a rural forest shoulder, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-evitar-que-te-clonen-o-roben-en-areas-de-descanso-y-estacionamientos",
+      "scope": "article",
+      "prompt": "SUV parked under a bright LED streetlight at a highway rest area with cargo completely hidden under a retractable trunk cover, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-usar-un-generador-de-ozono-en-el-auto-para-quitar-olor-a-cigarro",
+      "scope": "article",
+      "prompt": "Compact stainless steel ozone generator placed safely on a car center armrest inside an empty parked vehicle with windows closed, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "extractora-de-tapiceria-vs-limpiador-a-vapor-para-asientos-de-tela",
+      "scope": "article",
+      "prompt": "Clear upholstery extractor nozzle lifting dirty brown water out of a stained fabric car seat cushion, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-limpiar-un-volante-de-cuero-brillante-o-alcantara-sin-danarlo",
+      "scope": "article",
+      "prompt": "Close-up of a half-cleaned steering wheel showing rich matte OEM leather on the left half vs greasy worn shine on the right, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-limpiar-el-techo-interior-del-auto-headliner-sin-que-se-despegue",
+      "scope": "article",
+      "prompt": "Hand gently dabbing a light beige car headliner spot with a microfiber towel lightly misted with foam fabric cleaner, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-quitar-manchas-blancas-de-sal-de-invierno-en-alfombrillas-y-moqueta",
+      "scope": "article",
+      "prompt": "Close-up of crusty white winter road salt stains on dark car floor carpet being brushed away next to a clean black TPE floor liner, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-limpiar-cinturones-de-seguridad-manchados-o-que-no-se-recogen-bien",
+      "scope": "article",
+      "prompt": "Seatbelt webbing clipped extended over a clean car door sill being scrubbed gently with mild sudsy water and a soft brush, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "como-eliminar-moho-interior-tras-una-filtracion-de-agua-en-el-auto",
+      "scope": "article",
+      "prompt": "Clean car cabin with reusable moisture absorber dehumidifier bags resting on dry floor mats under natural daylight, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "cajas-de-seguridad-ocultas-para-auto-bajo-asiento-o-consola-central",
+      "scope": "article",
+      "prompt": "Matte black compact steel lockbox tethered with a braided security cable around a car seat metal rail under the front seat, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "por-que-los-ambientadores-liquidos-en-rejilla-derriten-el-plastico-del-tablero",
+      "scope": "article",
+      "prompt": "Clean matte dashboard air vent beside a natural linen bamboo-charcoal odor absorber pouch resting in a door pocket, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "protectores-de-respaldo-kick-mats-y-espejo-para-vigilar-al-bebe-atras",
+      "scope": "article",
+      "prompt": "Clean SUV rear passenger seat showing waterproof kick-mat organizers on the front seatbacks and a shatterproof baby mirror on the headrest, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "noco-genius10-cargador-bateria-10a-resena",
+      "scope": "article",
+      "prompt": "Rugged grey and black NOCO GENIUS10 10A smart charger connected to an SUV battery on a residential garage bench, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "gooloo-gt4000s-arrancador-100w-usb-c-resena",
+      "scope": "article",
+      "prompt": "Yellow and black GOOLOO GT4000S jump starter displaying 100% on its crisp LED screen beside heavy-duty jumper clamps, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "fanttik-x9-pro-inflador-portatil-resena",
+      "scope": "article",
+      "prompt": "Compact black Fanttik X9 Pro cordless air pump resting beside an alloy sedan wheel with braided air hose attached, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "viair-400p-automatic-compresor-4x4-resena",
+      "scope": "article",
+      "prompt": "Silver and black VIAIR 400P heavy-duty air compressor sitting on gravel next to a lifted 4x4 pickup tire, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "wolfbox-g900-espejo-dash-cam-4k-resena",
+      "scope": "article",
+      "prompt": "Wide 12-inch Wolfbox G900 digital mirror dash cam displaying crisp rear camera view mounted over a clean car interior mirror, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "viofo-a229-pro-3-canales-4k-starvis-2-resena",
+      "scope": "article",
+      "prompt": "VIOFO A229 Pro 3-channel dash cam set showing wedge front unit, compact rear camera and infrared interior lens on a dark mat, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "thinkware-u3000-4k-radar-modo-parking-resena",
+      "scope": "article",
+      "prompt": "Sleek dark grey Thinkware U3000 4K dash cam mounted discreetly behind a windshield rearview mirror overlooking a parked street, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "topdon-topscan-escaner-obd2-bidireccional-resena",
+      "scope": "article",
+      "prompt": "Ultra-compact black and green TOPDON TopScan OBD2 dongle beside a smartphone showing bidirectional active test controls, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "ancel-fx2000-escaner-obd2-abs-srs-transmision-resena",
+      "scope": "article",
+      "prompt": "Rugged handheld ANCEL FX2000 diagnostic scanner screen showing ABS and SRS system scan results with coiled OBD2 cable, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "tekton-llave-dinamometrica-1-2-pulgada-resena",
+      "scope": "article",
+      "prompt": "Chrome TEKTON 1/2-inch drive micrometer torque wrench resting inside its red molded storage case beside a wheel lug socket, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "astroai-manometro-digital-150-psi-resena",
+      "scope": "article",
+      "prompt": "Ergonomic black and red AstroAI digital tire gauge showing 35.0 PSI on a bright blue backlit LCD screen, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "bissell-little-green-proheat-extractora-tapiceria-auto-resena",
+      "scope": "article",
+      "prompt": "Compact green and black Bissell Little Green portable upholstery cleaner sitting beside an open car door cleaning a fabric seat, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "fanttik-slim-v8-apex-aspiradora-auto-resena",
+      "scope": "article",
+      "prompt": "Sleek matte black Fanttik V8 Apex cordless handheld car vacuum arranged with its crevice nozzle, brush and blower attachments, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "bestek-inversor-corriente-300w-12v-110v-resena",
+      "scope": "article",
+      "prompt": "Compact metallic red BESTEK 300W car power inverter with dual AC outlets plugged into a vehicle 12V center console, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "dewalt-dcf891-llave-de-impacto-20v-ruedas-resena",
+      "scope": "article",
+      "prompt": "Yellow and black DEWALT DCF891 cordless 1/2-inch impact wrench resting next to a set of impact lug nut sockets on a garage bench, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "noco-genius5-vs-noco-genius10",
+      "scope": "article",
+      "prompt": "NOCO GENIUS5 and GENIUS10 smart battery chargers placed side by side on a clean grey garage workbench, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "gooloo-gp4000-vs-gooloo-gt4000s",
+      "scope": "article",
+      "prompt": "GOOLOO GP4000 and GOOLOO GT4000S portable jump starters side by side showing clamp ports and LED display differences, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "fanttik-x8-apex-vs-fanttik-x9-pro",
+      "scope": "article",
+      "prompt": "Fanttik X8 Apex and smaller Fanttik X9 Pro cordless tire inflators standing upright beside a car tire, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "viair-88p-vs-viair-400p",
+      "scope": "article",
+      "prompt": "VIAIR 88P and larger VIAIR 400P 12V compressors laid out side by side with coiled hoses and battery clamps, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "viofo-a229-plus-vs-viofo-a229-pro",
+      "scope": "article",
+      "prompt": "VIOFO A229 Plus and VIOFO A229 Pro dash cams mounted side by side on a windshield test rig, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "wolfbox-g900-vs-viofo-a229-plus",
+      "scope": "article",
+      "prompt": "Wolfbox G900 mirror dash cam next to a compact wedge VIOFO A229 Plus camera on a clean studio table, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "bluedriver-obd2-vs-topdon-topscan",
+      "scope": "article",
+      "prompt": "BlueDriver Bluetooth OBD2 adapter and TOPDON TopScan dongle side by side on a desk beside a smartphone, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "bissell-little-green-vs-hoover-cleanSlate",
+      "scope": "article",
+      "prompt": "Bissell Little Green and Hoover CleanSlate portable spot carpet cleaners standing side by side next to a car interior, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "cerakote-restaurador-faros-vs-3m-ultra",
+      "scope": "article",
+      "prompt": "Cerakote ceramic headlight restoration box and 3M Ultra drill-kit box arranged side by side on a garage bench, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "sun-joe-spx3000-vs-ryobi-1800-psi",
+      "scope": "article",
+      "prompt": "Sun Joe SPX3000 and compact Ryobi 1800 PSI electric pressure washers parked side by side on a residential driveway, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "llave-dinamometrica-mecanica-vs-digital-electronica",
+      "scope": "article",
+      "prompt": "Mechanical click-type torque wrench alongside a backlit digital torque wrench on a stainless garage bench, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "fanttik-v8-apex-vs-baseus-a3-aspiradora",
+      "scope": "article",
+      "prompt": "Fanttik Slim V8 Apex and Baseus A3 cordless handheld car vacuums resting side by side on a clean center console, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "turtle-wax-hybrid-ceramic-vs-griots-3-in-1-ceramic",
+      "scope": "article",
+      "prompt": "Green Turtle Wax Hybrid Ceramic bottle and Griot's Garage Ceramic 3-in-1 bottle next to two plush microfiber towels, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "mejores-escaneres-obd2-bidireccionales-para-taller-y-garaje",
+      "scope": "article",
+      "prompt": "Three rugged touchscreen bidirectional OBD2 diagnostic tablets arranged on an automotive shop bench, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "mejores-tapetes-alfombrillas-goma-tpe-a-medida-para-auto-y-suv",
+      "scope": "article",
+      "prompt": "Custom-fit laser-measured black 3D TPE all-weather floor liner installed cleanly in a modern SUV driver footwell, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "mejores-camaras-dash-cam-espejo-retrovisor-4k",
+      "scope": "article",
+      "prompt": "Wide digital mirror dash cam mounted cleanly on a vehicle windshield displaying dual front and rear split views, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "mejores-llaves-de-impacto-inalambricas-para-ruedas-de-auto",
+      "scope": "article",
+      "prompt": "Lineup of cordless 1/2-inch automotive impact wrenches with deep lug sockets on a residential workbench, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "mejores-extractoras-de-tapiceria-portatiles-para-auto",
+      "scope": "article",
+      "prompt": "Compact portable carpet and car upholstery extractor machine with transparent suction nozzle on a garage floor, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "mejores-manometros-digitales-de-presion-de-neumaticos",
+      "scope": "article",
+      "prompt": "Collection of precision digital and braided-hose analog tire pressure gauges resting on a clean workbench, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "mejores-parasoles-plegables-de-parabrisas-contra-calor",
+      "scope": "article",
+      "prompt": "Thick silver reflective accordion car windshield sunshade fitted tightly behind a sedan windshield under bright sun, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "mejores-multimetros-digitales-para-diagnostico-automotriz",
+      "scope": "article",
+      "prompt": "Three compact digital multimeters with red and black test probes and alligator clips arranged on a clean workshop mat, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "mejores-cadenas-y-fundas-textiles-para-nieve",
+      "scope": "article",
+      "prompt": "Snow traction chains and textile AutoSock covers stored in neat carrying cases beside a winter SUV tire, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "mejores-fundas-protectoras-impermeables-para-asientos-y-perros",
+      "scope": "article",
+      "prompt": "Quilted waterproof heavy-duty dog seat cover hammock installed neatly across the rear bench of a family SUV, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "mejores-luces-led-magneticas-de-trabajo-para-mecanica-y-emergencias",
+      "scope": "article",
+      "prompt": "Articulated rechargeable COB LED inspection work light stuck magnetically to the underside of an open car hood, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
+    },
+    {
+      "slug": "mejores-herramientas-de-rescate-rompevidrios-y-cortacinturon",
+      "scope": "article",
+      "prompt": "Compact orange spring-loaded car window breaker and seatbelt cutter keychain tool resting beside a car center console, photorealistic natural lighting, crisp authentic automotive details, zero text, zero letters, zero logos, zero watermarks"
     }
-  ]
+  ],
+  "totalPrompts": 225
 }

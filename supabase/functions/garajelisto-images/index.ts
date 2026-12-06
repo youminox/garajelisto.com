@@ -42,8 +42,8 @@ Deno.serve(async (req: Request) => {
     }
 
     const { slug, prompt, size } = await req.json();
-    if (!slug || !prompt || !/^[a-z0-9-]+$/.test(slug)) {
-      throw new Error("slug (a-z0-9-) and prompt are required");
+    if (!slug || !prompt || !/^[a-zA-Z0-9-]+$/.test(slug)) {
+      throw new Error("slug (a-zA-Z0-9-) and prompt are required");
     }
     const fullPrompt = `${prompt}. ${STYLE}`;
     const imgSize = size === "square" ? "1024x1024" : "1536x1024";
@@ -51,7 +51,7 @@ Deno.serve(async (req: Request) => {
     let bytes: Uint8Array | null = null;
     let modelUsed = "";
     const errors: string[] = [];
-    for (const model of ["gpt-image-1", "gpt-image-1-mini"]) {
+    for (const model of ["gpt-image-2.5-flare"]) {
       const r = await fetch("https://api.openai.com/v1/images/generations", {
         method: "POST",
         headers: {
