@@ -1039,11 +1039,11 @@ export default function Home() {
                   Nuestra metodología técnica
                 </Link>
                 <Link
-                  href="/sobre-nosotros/"
+                  href="/carlos-eden-lingan-borja/"
                   className="btn btn-ghost"
                   data-magnetic
                 >
-                  Sobre Carlos Lingan Borja
+                  Sobre Carlos Eden Lingan Borja
                 </Link>
               </div>
             </div>

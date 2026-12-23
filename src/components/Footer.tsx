@@ -2,7 +2,6 @@ import Link from "next/link";
 import {
   getCategories,
   getArticlesIn,
-  LEGAL_OWNER,
   LEGAL_LOCATION,
   LEGAL_EMAIL,
   GARAGE_DISCLAIMER,
@@ -44,13 +43,19 @@ export default function Footer() {
               Ver Top Amazon US
             </Link>
           </div>
-          <div className="mt-6 rounded-2xl border border-white/10 bg-white/[0.04] p-4 text-xs text-white/70">
-            <p className="font-bold text-white">Titular y Contacto Oficial:</p>
-            <p className="mt-1">
-              <strong>{LEGAL_OWNER}</strong> · Domiciliado en {LEGAL_LOCATION}
+          <div className="mt-6 rounded-2xl border border-white/10 bg-white/[0.04] p-4 text-xs text-white/75 leading-relaxed">
+            <p>
+              Esta web es Propiedad de{" "}
+              <Link
+                href="/carlos-eden-lingan-borja/"
+                className="font-bold text-fxlime underline underline-offset-2 hover:text-white"
+              >
+                CARLOS EDEN LINGAN BORJA
+              </Link>
+              . ({LEGAL_LOCATION})
             </p>
-            <p className="mt-0.5">
-              Email:{" "}
+            <p className="mt-1.5">
+              Contacto oficial:{" "}
               <a
                 href={`mailto:${LEGAL_EMAIL}`}
                 className="text-fxlime hover:underline"
@@ -91,10 +96,6 @@ export default function Footer() {
       <div className="wrap relative">
         <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-5 text-xs leading-relaxed text-white/65">
           <p>
-            <strong className="text-white/90">
-              Titular legal: {LEGAL_OWNER}, domiciliado en {LEGAL_LOCATION} ·
-              Contacto: {LEGAL_EMAIL}.
-            </strong>{" "}
             GarajeListo.com es un portal editorial independiente de análisis
             técnico de accesorios y herramientas automotrices. En este sitio{" "}
             {GARAGE_DISCLAIMER}.
@@ -115,7 +116,7 @@ export default function Footer() {
       <div className="mt-8 border-t border-white/10">
         <div className="wrap flex flex-col gap-3 py-6 text-xs text-white/55 md:flex-row md:items-center md:justify-between">
           <p>
-            © 2026 garajelisto.com · {LEGAL_OWNER} ({LEGAL_LOCATION}) ·{" "}
+            © 2026 garajelisto.com · Todos los derechos reservados ·{" "}
             {LEGAL_EMAIL}
           </p>
           <nav className="flex flex-wrap gap-x-5 gap-y-2" aria-label="Legal">

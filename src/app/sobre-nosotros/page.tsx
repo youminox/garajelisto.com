@@ -16,7 +16,7 @@ export const metadata: Metadata = {
 export default function Page() {
   return (
     <SimplePage
-      title="Sobre Garaje Listo y Carlos Lingan Borja"
+      title="Sobre Garaje Listo y Carlos Eden Lingan Borja"
       crumb="Sobre nosotros"
       href="/sobre-nosotros/"
       intro="La guía en español creada para que cualquier conductor elija el accesorio exacto para su auto en Amazon Estados Unidos y España."
