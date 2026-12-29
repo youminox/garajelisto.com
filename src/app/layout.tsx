@@ -12,6 +12,7 @@ import {
 import GarajeChatWidget from "@/components/GarajeChatWidget";
 import SmoothScroll from "@/components/SmoothScroll";
 import { JsonLd } from "@/components/Breadcrumbs";
+import AmazonClickTracker from "./AmazonClickTracker";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -110,6 +111,7 @@ export default function RootLayout({
         {children}
         <GarajeChatWidget />
         <SmoothScroll />
+              <AmazonClickTracker />
       </body>
     </html>
   );
