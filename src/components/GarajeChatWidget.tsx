@@ -40,6 +40,15 @@ export interface ChatAmazonProductCard {
   subtitle: string;
   urlUS: string;
   urlES: string;
+  asin?: string | null;
+  image?: string | null;
+  price_display?: string | null;
+  list_price_display?: string | null;
+  savings_percentage?: number | null;
+  in_stock?: boolean;
+  is_out_of_stock?: boolean;
+  fetched_at?: string | null;
+  live?: boolean;
 }
 
 interface ChatMessage {
@@ -74,6 +83,7 @@ export default function GarajeChatWidget() {
   const [input, setInput] = useState("");
   const [isLoading, setIsLoading] = useState(false);
   const [region, setRegion] = useState<AmazonStoreRegion>("US");
+  const [failedImages, setFailedImages] = useState<Record<string, boolean>>({});
 
   const messagesEndRef = useRef<HTMLDivElement>(null);
   const pendingPromptRef = useRef<string | null>(null);
@@ -134,6 +144,15 @@ export default function GarajeChatWidget() {
       }, 80);
     }
   }, [messages, isOpen, isLoading]);
+
+  const changeRegion = (next: AmazonStoreRegion) => {
+    setRegion(next);
+    try {
+      localStorage.setItem("gl_amazon_region", next);
+    } catch {
+      // ignore
+    }
+  };
 
   const persistMessages = useCallback(
     (nextMessages: ChatMessage[], nextSessionId?: string | null) => {
@@ -385,21 +404,25 @@ export default function GarajeChatWidget() {
             </div>
 
             <div className="flex items-center gap-1">
-              <div className="hidden sm:flex items-center rounded-full bg-white/10 p-0.5 text-[10px] font-bold mr-1">
+              <div className="flex items-center rounded-full bg-white/10 p-0.5 text-[10px] font-bold mr-1">
                 <button
                   type="button"
-                  onClick={() => setRegion("US")}
+                  onClick={() => changeRegion("US")}
                   className={`px-1.5 py-0.5 rounded-full cursor-pointer ${
-                    region === "US" ? "bg-amber-400 text-slate-950" : "text-white/80"
+                    region === "US"
+                      ? "bg-amber-400 text-slate-950"
+                      : "text-white/80"
                   }`}
                 >
                   🇺🇸 US
                 </button>
                 <button
                   type="button"
-                  onClick={() => setRegion("ES")}
+                  onClick={() => changeRegion("ES")}
                   className={`px-1.5 py-0.5 rounded-full cursor-pointer ${
-                    region === "ES" ? "bg-amber-400 text-slate-950" : "text-white/80"
+                    region === "ES"
+                      ? "bg-amber-400 text-slate-950"
+                      : "text-white/80"
                   }`}
                 >
                   🇪🇸 ES
@@ -469,29 +492,94 @@ export default function GarajeChatWidget() {
                   </div>
                 </div>
 
-                {/* Tarjetas de Productos Amazon recomendados por la IA */}
+                {/* Tarjetas visuales de Productos Amazon recomendados por la IA */}
                 {m.role === "assistant" &&
                   m.recommendedProducts &&
                   m.recommendedProducts.length > 0 && (
                     <div className="space-y-2 pl-1">
                       {m.recommendedProducts.map((prod) => {
-                        const prodUrl = region === "ES" ? prod.urlES : prod.urlUS;
+                        const prodUrl =
+                          region === "ES" ? prod.urlES : prod.urlUS;
+                        const showLiveES =
+                          region === "ES" && Boolean(prod.live);
+                        const hasImage =
+                          Boolean(prod.image) &&
+                          !failedImages[prod.image as string];
+                        const showSavings =
+                          showLiveES &&
+                          typeof prod.savings_percentage === "number" &&
+                          prod.savings_percentage > 0;
+
                         return (
                           <div
-                            key={prod.id}
+                            key={prod.id + (prod.asin || "")}
                             className="rounded-2xl border-2 border-amber-400/80 bg-gradient-to-br from-[#fffdf7] to-[#fef5dc] p-3 shadow-sm"
                           >
-                            <div className="flex items-center justify-between gap-2">
-                              <span className="rounded-full bg-amber-400/30 px-2 py-0.5 text-[10px] font-extrabold text-amber-950">
-                                {prod.badge}
-                              </span>
+                            <div className="flex items-start gap-2.5">
+                              {hasImage && (
+                                <div className="h-16 w-16 shrink-0 overflow-hidden rounded-xl border border-amber-200 bg-white p-1 flex items-center justify-center">
+                                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                                  <img
+                                    src={prod.image!}
+                                    alt={prod.title}
+                                    loading="lazy"
+                                    decoding="async"
+                                    onError={() =>
+                                      setFailedImages((prev) => ({
+                                        ...prev,
+                                        [prod.image!]: true,
+                                      }))
+                                    }
+                                    className="h-full w-full object-contain"
+                                  />
+                                </div>
+                              )}
+                              <div className="min-w-0 flex-1">
+                                <span className="inline-block rounded-full bg-amber-400/30 px-2 py-0.5 text-[10px] font-extrabold text-amber-950">
+                                  {prod.badge}
+                                </span>
+                                <p className="mt-1 font-display text-xs font-extrabold text-slate-900 leading-snug line-clamp-2">
+                                  {prod.title}
+                                </p>
+                                {showLiveES && (
+                                  <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
+                                    {prod.is_out_of_stock ? (
+                                      <span className="rounded-full bg-amber-200/80 px-2 py-0.5 text-[10px] font-extrabold text-amber-950">
+                                        ⚠️ Temporalmente sin stock
+                                      </span>
+                                    ) : (
+                                      <>
+                                        {prod.price_display && (
+                                          <span className="font-display text-sm font-extrabold text-slate-950">
+                                            {prod.price_display}
+                                          </span>
+                                        )}
+                                        {prod.list_price_display &&
+                                          prod.list_price_display !==
+                                            prod.price_display && (
+                                            <span className="text-[10px] text-slate-500 line-through">
+                                              {prod.list_price_display}
+                                            </span>
+                                          )}
+                                        {showSavings && (
+                                          <span className="rounded-full bg-emerald-600 px-1.5 py-0.5 text-[10px] font-extrabold text-white">
+                                            -{prod.savings_percentage}%
+                                          </span>
+                                        )}
+                                        {prod.in_stock && (
+                                          <span className="text-[10px] font-bold text-emerald-700">
+                                            ✓ En stock
+                                          </span>
+                                        )}
+                                      </>
+                                    )}
+                                  </div>
+                                )}
+                                <p className="mt-1 text-[11px] text-slate-600 line-clamp-2">
+                                  {prod.subtitle}
+                                </p>
+                              </div>
                             </div>
-                            <p className="mt-1 font-display text-xs font-extrabold text-slate-900 leading-snug">
-                              {prod.title}
-                            </p>
-                            <p className="mt-0.5 text-[11px] text-slate-600 line-clamp-2">
-                              {prod.subtitle}
-                            </p>
                             <a
                               href={prodUrl}
                               target="_blank"
@@ -499,15 +587,20 @@ export default function GarajeChatWidget() {
                               onClick={() =>
                                 trackClick("chat-product-card", {
                                   session_id: sessionId,
-                                  article_slug: prod.id,
+                                  article_slug: prod.asin || prod.id,
                                   article_title: prod.title,
                                   category: "amazon",
                                   target_url: prodUrl,
                                 })
                               }
-                              className="mt-2 flex w-full items-center justify-center gap-1.5 rounded-xl bg-amber-500 px-3 py-2 text-xs font-extrabold text-slate-950 hover:bg-amber-400 transition"
+                              className="mt-2.5 flex w-full items-center justify-center gap-1.5 rounded-xl bg-amber-500 px-3 py-2 text-xs font-extrabold text-slate-950 hover:bg-amber-400 transition"
                             >
-                              <span>🛒 Ver oferta hoy en {storeName}</span>
+                              <span>
+                                🛒{" "}
+                                {showLiveES && prod.price_display
+                                  ? `Ver en ${storeName} (${prod.price_display})`
+                                  : `Ver oferta hoy en ${storeName}`}
+                              </span>
                               <span>↗</span>
                             </a>
                           </div>
@@ -612,7 +705,8 @@ export default function GarajeChatWidget() {
             </button>
           </form>
           <p className="shrink-0 bg-white px-4 pb-2 text-center text-[10px] text-slate-500">
-            Asesor Mecánico IA de GarajeListo.com (modelo mini) · Recomendador Amazon US & ES.
+            Asesor Mecánico IA de GarajeListo.com (modelo mini) · Recomendador
+            Amazon US & ES.
           </p>
         </div>
       )}
@@ -630,7 +724,8 @@ export default function GarajeChatWidget() {
             🚗 ¿Qué accesorio necesita tu auto?
           </span>
           <span className="mt-0.5 block text-slate-600">
-            Dime qué vehículo conduces y te recomiendo el arrancador, inflador o Dash Cam ideal en Amazon.
+            Dime qué vehículo conduces y te recomiendo el arrancador, inflador o
+            Dash Cam ideal en Amazon.
           </span>
         </button>
       )}
@@ -641,7 +736,9 @@ export default function GarajeChatWidget() {
           setIsOpen((o) => !o);
           setShowTeaser(false);
         }}
-        aria-label={isOpen ? "Cerrar asesor mecánico IA" : "Abrir asesor mecánico IA"}
+        aria-label={
+          isOpen ? "Cerrar asesor mecánico IA" : "Abrir asesor mecánico IA"
+        }
         className="group relative flex h-14 items-center gap-2.5 rounded-full bg-gradient-to-r from-[#0b0f17] via-[#1e293b] to-[#ea580c] px-5 text-white shadow-[0_18px_40px_-12px_rgba(234,88,12,0.85)] transition hover:scale-105 cursor-pointer"
       >
         <span className="text-xl" aria-hidden>

@@ -19,6 +19,7 @@ const SITE = "https://garajelisto.com";
 const ALLOWED_MODELS = ["gpt-4o-mini", "gpt-4o"];
 const AMAZON_TAG_US = "garajelisto-20";
 const AMAZON_TAG_ES = "garajelisto-21";
+const AMAZON_PRODUCTS_TIMEOUT_MS = 2200;
 
 export interface ArticleRow {
   slug: string;
@@ -47,118 +48,182 @@ export interface AmazonProductCard {
   badge: string;
   title: string;
   subtitle: string;
-  rating: string;
-  reviewsCount: string;
+  rating?: string;
+  reviewsCount?: string;
   urlUS: string;
   urlES: string;
+  asin?: string | null;
+  image?: string | null;
+  price_display?: string | null;
+  list_price_display?: string | null;
+  savings_percentage?: number | null;
+  in_stock?: boolean;
+  is_out_of_stock?: boolean;
+  fetched_at?: string | null;
+  live?: boolean;
 }
 
-const AMAZON_PRODUCTS: Record<string, AmazonProductCard> = {
+interface CatalogProductEntry extends AmazonProductCard {
+  queryES: string;
+  asinES?: string;
+}
+
+interface CachedAmazonItem {
+  asin?: string;
+  title?: string | null;
+  detail_page_url?: string | null;
+  image_large_url?: string | null;
+  image_medium_url?: string | null;
+  price_display?: string | null;
+  list_price_display?: string | null;
+  savings_percentage?: number | null;
+  availability_type?: string | null;
+  in_stock?: boolean;
+  is_out_of_stock?: boolean;
+  fetched_at?: string | null;
+}
+
+const AMAZON_PRODUCTS: Record<string, CatalogProductEntry> = {
   "noco-boost-plus-gb40": {
     id: "noco-boost-plus-gb40",
-    badge: "🏆 #1 Más Vendido Amazon US · 1000A UltraSafe",
-    title: "NOCO Boost Plus GB40 — Arrancador de Batería de Litio Portátil 1000A 12V (Gasolina 6.0L / Diésel 3.0L)",
+    badge: "🏆 #1 Más Vendido Amazon · 1000A UltraSafe",
+    title:
+      "NOCO Boost Plus GB40 — Arrancador de Batería de Litio Portátil 1000A 12V (Gasolina 6.0L / Diésel 3.0L)",
     subtitle:
-      "El estándar de oro en Amazon EE. UU.: 1000 amperios pico, tecnología UltraSafe anti-chispas y contra polaridad inversa, carcasa IP65 y linterna LED de 100 lúmenes.",
+      "El estándar de oro en Amazon: 1000 amperios pico, tecnología UltraSafe anti-chispas y contra polaridad inversa, carcasa IP65 y linterna LED de 100 lúmenes.",
+    queryES: "NOCO Boost Plus GB40 Arrancador de Bateria 1000A 12V",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("NOCO Boost Plus GB40 1000A UltraSafe Car Battery Jump Starter")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("NOCO Boost Plus GB40 Arrancador de Bateria 1000A 12V")}&tag=${AMAZON_TAG_ES}`,
   },
   "noco-boost-hd-gb70": {
     id: "noco-boost-hd-gb70",
     badge: "🛻 Mejor para SUV, Pickup y Diésel · 2000A",
-    title: "NOCO Boost HD GB70 — Arrancador de Batería Heavy-Duty 2000A 12V (Gasolina 8.0L / Diésel 6.0L)",
+    title:
+      "NOCO Boost HD GB70 — Arrancador de Batería Heavy-Duty 2000A 12V (Gasolina 8.0L / Diésel 6.0L)",
     subtitle:
       "Potencia industrial de 2000A para camionetas Pickup (F-150, Silverado, RAM), SUVs V8 y motores diésel de hasta 6.0 litros con salida 12V para infladores.",
+    queryES: "NOCO Boost HD GB70 Arrancador 2000A 12V",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("NOCO Boost HD GB70 2000A UltraSafe Jump Starter")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("NOCO Boost HD GB70 Arrancador 2000A 12V")}&tag=${AMAZON_TAG_ES}`,
   },
   "noco-boost-x-gbx45": {
     id: "noco-boost-x-gbx45",
     badge: "⚡ Carga Rápida USB-C 60W · 1250A Extreme",
-    title: "NOCO Boost X GBX45 — Arrancador de Batería 1250A con Carga Rápida USB-C Power Delivery 60W",
+    title:
+      "NOCO Boost X GBX45 — Arrancador de Batería 1250A con Carga Rápida USB-C Power Delivery 60W",
     subtitle:
       "La nueva generación Extreme de NOCO: 1250A de arranque para motores de hasta 6.5L gasolina / 4.0L diésel y recarga en solo 48 minutos por USB-C PD.",
+    queryES: "NOCO Boost X GBX45 1250A Arrancador Bateria USB-C",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("NOCO Boost X GBX45 1250A USB-C Jump Starter")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("NOCO Boost X GBX45 1250A Arrancador Bateria USB-C")}&tag=${AMAZON_TAG_ES}`,
   },
   "gooloo-gp4000": {
     id: "gooloo-gp4000",
     badge: "💰 Mejor Calidad-Precio 4000A · Todo Tipo de Motor",
-    title: "GOOLOO GP4000 — Arrancador Portátil SuperSafe 4000A Pico (Todos los Gasolina y Diésel hasta 10.0L)",
+    title:
+      "GOOLOO GP4000 — Arrancador Portátil SuperSafe 4000A Pico (Todos los Gasolina y Diésel hasta 10.0L)",
     subtitle:
-      "Relación amperios-precio imbatible en Amazon Estados Unidos: 4000A pico, botón BOOST para baterías a 0V, doble USB y entrada/salida USB-C.",
+      "Relación amperios-precio imbatible en Amazon: 4000A pico, botón BOOST para baterías a 0V, doble USB y entrada/salida USB-C.",
+    queryES: "GOOLOO GP4000 Arrancador de Coches 4000A",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("GOOLOO GP4000 Jump Starter 4000A Peak Car Battery")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("GOOLOO GP4000 Arrancador de Coches 4000A")}&tag=${AMAZON_TAG_ES}`,
   },
   "fanttik-x8-apex": {
     id: "fanttik-x8-apex",
     badge: "🛞 #1 Inflador Portátil Inalámbrico · 150 PSI Auto-Stop",
-    title: "Fanttik X8 Apex Tire Inflator — Compresor de Aire Portátil Inalámbrico 150 PSI con Pantalla LCD Dual",
+    title:
+      "Fanttik X8 Apex Tire Inflator — Compresor de Aire Portátil Inalámbrico 150 PSI con Pantalla LCD Dual",
     subtitle:
       "Infla un neumático de auto de 28 a 33 PSI en 56 segundos con parada automática exacta (±1 PSI), manguera con acople rápido sin pérdida de aire y batería de larga duración.",
+    queryES: "Fanttik X8 Apex Inflador de Neumaticos Portatil 150 PSI",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("Fanttik X8 Apex Tire Inflator Portable Air Compressor")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("Fanttik X8 Apex Inflador de Neumaticos Portatil 150 PSI")}&tag=${AMAZON_TAG_ES}`,
   },
   "viair-88p": {
     id: "viair-88p",
     badge: "🏔️ Mejor Compresor Heavy-Duty SUV & 4x4 · Pinzas 12V",
-    title: "VIAIR 88P Portable Compressor — Compresor Metálico 12V de Alto Caudal para Camionetas, SUVs y Neumáticos 33”",
+    title:
+      "VIAIR 88P Portable Compressor — Compresor Metálico 12V de Alto Caudal para Camionetas, SUVs y Neumáticos 33”",
     subtitle:
       "Se conecta directo a los bornes de la batería 12V con pinzas caimán para entregar 1.47 CFM sin quemar el fusible del encendedor. Ideal para pickups y overland.",
+    queryES: "VIAIR 88P Compresor Portatil 12V",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("VIAIR 88P Portable Air Compressor 12V Heavy Duty")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("VIAIR 88P Compresor Portatil 12V")}&tag=${AMAZON_TAG_ES}`,
   },
   "astroai-tire-inflator": {
     id: "astroai-tire-inflator",
-    badge: "💵 Mejor Inflador Económico < $45 · 12V / Dual Power",
-    title: "AstroAI Portable Tire Inflator — Compresor Digital 150 PSI con Apagado Automático y Luz LED",
+    badge: "💵 Mejor Inflador Económico · 12V Digital",
+    title:
+      "AstroAI Portable Tire Inflator — Compresor Digital 150 PSI con Apagado Automático y Luz LED",
     subtitle:
-      "El inflador económico más vendido en Amazon EE. UU.: configura los PSI de la puerta de tu auto, pulsa inicio y se detiene automáticamente al alcanzar la presión.",
+      "El inflador económico más vendido en Amazon: configura los PSI de la puerta de tu auto, pulsa inicio y se detiene automáticamente al alcanzar la presión.",
+    queryES: "AstroAI Compresor de Aire Portatil 12V Digital",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("AstroAI Tire Inflator Portable Air Compressor 12V Digital")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("AstroAI Compresor de Aire Portatil 12V Digital")}&tag=${AMAZON_TAG_ES}`,
   },
   "viofo-a229-plus": {
     id: "viofo-a229-plus",
     badge: "📹 #1 Dash Cam Visión Nocturna · Doble Sony STARVIS 2",
-    title: "VIOFO A229 Plus 2CH — Cámara Dash Cam Frontal y Trasera 2K+2K HDR con Sensores Duales Sony STARVIS 2 y Supercondensador",
+    title:
+      "VIOFO A229 Plus 2CH — Cámara Dash Cam Frontal y Trasera 2K+2K HDR con Sensores Duales Sony STARVIS 2 y Supercondensador",
     subtitle:
       "Lectura nítida de matrículas de noche sin deslumbramiento gracias al sensor Sony STARVIS 2 IMX675 en ambas cámaras, GPS, Wi-Fi 5GHz, control por voz y supercondensador para calor extremo.",
+    queryES: "VIOFO A229 Plus Dash Cam Frontal y Trasera Sony STARVIS 2",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("VIOFO A229 Plus Dash Cam Front and Rear Dual STARVIS 2")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("VIOFO A229 Plus Dash Cam Frontal y Trasera Sony STARVIS 2")}&tag=${AMAZON_TAG_ES}`,
   },
   "redtiger-f7np": {
     id: "redtiger-f7np",
     badge: "🔥 Superventas 4K Frontal + Trasera · Wi-Fi + GPS",
-    title: "REDTIGER F7NP 4K Dash Cam — Cámara de Auto Frontal 4K UHD y Trasera 1080P con Wi-Fi, GPS y Tarjeta SD",
+    title:
+      "REDTIGER F7NP 4K Dash Cam — Cámara de Auto Frontal 4K UHD y Trasera 1080P con Wi-Fi, GPS y Tarjeta SD",
     subtitle:
-      "La Dash Cam dual 4K con más reseñas positivas en Amazon US: pantalla IPS de 3.16”, gran angular 170°, visión nocturna WDR, G-Sensor y Modo Parking 24h.",
+      "La Dash Cam dual 4K con más reseñas positivas en Amazon: pantalla IPS de 3.16”, gran angular 170°, visión nocturna WDR, G-Sensor y Modo Parking 24h.",
+    queryES: "REDTIGER F7NP Dash Cam 4K Frontal y Trasera WiFi GPS",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("REDTIGER F7NP 4K Dash Cam Front Rear WiFi GPS")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("REDTIGER F7NP Dash Cam 4K Frontal y Trasera WiFi GPS")}&tag=${AMAZON_TAG_ES}`,
   },
   "vantrue-n4-pro": {
     id: "vantrue-n4-pro",
     badge: "🚕 Mejor 3 Canales (Frontal + Interior IR + Trasera) · 4K",
-    title: "VANTRUE N4 Pro 3 Channel 4K Dash Cam — Cámara Triple Sony STARVIS 2 con Visión Infrarroja de Cabina",
+    title:
+      "VANTRUE N4 Pro 3 Channel 4K Dash Cam — Cámara Triple Sony STARVIS 2 con Visión Infrarroja de Cabina",
     subtitle:
       "Graba simultáneamente la carretera en 4K, el interior del habitáculo con 4 LEDs infrarrojos y la luneta trasera en 1080P. Favorita de conductores Uber, Lyft y familias.",
+    queryES: "VANTRUE N4 Pro 3 Canales 4K Dash Cam",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("VANTRUE N4 Pro 3 Channel 4K Dash Cam Sony STARVIS 2")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("VANTRUE N4 Pro 3 Canales 4K Dash Cam")}&tag=${AMAZON_TAG_ES}`,
   },
   "bluedriver-obd2": {
     id: "bluedriver-obd2",
     badge: "🔧 #1 Escáner OBD2 Bluetooth Pro · Sin Suscripciones",
-    title: "BlueDriver Bluetooth Pro OBDII Scan Tool — Escáner de Diagnóstico Automotriz para iPhone y Android (Motor, ABS, Airbag)",
+    title:
+      "BlueDriver Bluetooth Pro OBDII Scan Tool — Escáner de Diagnóstico Automotriz para iPhone y Android (Motor, ABS, Airbag)",
     subtitle:
-      "Lee y borra códigos Check Engine, ABS, SRS Airbag y transmisión con base de datos de +30 millones de reparaciones verificadas en EE. UU., sin cuotas mensuales.",
+      "Lee y borra códigos Check Engine, ABS, SRS Airbag y transmisión con base de datos de +30 millones de reparaciones verificadas, sin cuotas mensuales.",
+    queryES: "BlueDriver Bluetooth Pro OBD2 Escaner Diagnostico Coche",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("BlueDriver Bluetooth Pro OBDII Scan Tool for iPhone Android")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("BlueDriver Bluetooth Pro OBD2 Escaner Diagnostico Coche")}&tag=${AMAZON_TAG_ES}`,
+  },
+  "ancel-ad310": {
+    id: "ancel-ad310",
+    badge: "💵 Mejor Escáner OBD2 Económico en Español · Con Cable",
+    title:
+      "ANCEL AD310 Classic Enhanced Universal OBD II Scanner — Lector de Códigos Check Engine en Español",
+    subtitle:
+      "Sin baterías ni teléfono: se conecta al puerto OBD2 bajo el volante y lee/borra códigos Check Engine, Live Data y estado de emisiones I/M en español.",
+    queryES: "ANCEL AD310 Escaner OBD2 Coche Multimarca en Espanol",
+    urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("ANCEL AD310 Classic Enhanced Universal OBD II Scanner")}&tag=${AMAZON_TAG_US}`,
+    urlES: `https://www.amazon.es/s?k=${encodeURIComponent("ANCEL AD310 Escaner OBD2 Coche Multimarca en Espanol")}&tag=${AMAZON_TAG_ES}`,
   },
   "noco-genius5": {
     id: "noco-genius5",
     badge: "🔋 Mejor Cargador y Mantenedor 12V/6V · Desulfatador",
-    title: "NOCO GENIUS5 (5A) — Cargador Inteligente, Mantenedor y Desulfatador de Baterías 12V y 6V (AGM, Litio, Plomo)",
+    title:
+      "NOCO GENIUS5 (5A) — Cargador Inteligente, Mantenedor y Desulfatador de Baterías 12V y 6V (AGM, Litio, Plomo)",
     subtitle:
       "Compensación térmica automática, modo de reparación por pulsos para recuperar baterías sulfatadas y modo Force para cargar baterías descargadas hasta 1V.",
+    queryES: "NOCO GENIUS5 Cargador Inteligente Bateria Coche 5A 12V",
     urlUS: `https://www.amazon.com/s?k=${encodeURIComponent("NOCO GENIUS5 5A Smart Car Battery Charger Maintainer Desulfator")}&tag=${AMAZON_TAG_US}`,
     urlES: `https://www.amazon.es/s?k=${encodeURIComponent("NOCO GENIUS5 Cargador Inteligente Bateria Coche 5A 12V")}&tag=${AMAZON_TAG_ES}`,
   },
@@ -226,6 +291,236 @@ function extractTokens(text: string): string[] {
   return norm(text)
     .split(" ")
     .filter((w) => w.length >= 3 && !STOPWORDS.has(w));
+}
+
+function ensureTagOnUrl(
+  rawUrl: string | null | undefined,
+  fallbackUrl: string,
+  partnerTag: string
+): string {
+  const candidate = (rawUrl || "").trim();
+  if (!candidate) return fallbackUrl;
+  try {
+    const parsed = new URL(candidate);
+    parsed.searchParams.set("tag", partnerTag);
+    return parsed.toString();
+  } catch {
+    return fallbackUrl;
+  }
+}
+
+function stripCatalogMeta(entry: CatalogProductEntry): AmazonProductCard {
+  const { queryES: _q, asinES: _a, ...card } = entry;
+  return { ...card, live: false };
+}
+
+function normalizeLiveItemFlags(item: CachedAmazonItem): {
+  inStock: boolean;
+  isOutOfStock: boolean;
+} {
+  if (typeof item.is_out_of_stock === "boolean") {
+    return {
+      inStock: Boolean(item.in_stock && !item.is_out_of_stock),
+      isOutOfStock: item.is_out_of_stock,
+    };
+  }
+  const avail = String(item.availability_type || "").toUpperCase();
+  const isOutOfStock =
+    avail === "OUT_OF_STOCK" ||
+    avail === "UNAVAILABLE" ||
+    avail === "PREORDER_UNAVAILABLE";
+  const inStock =
+    !isOutOfStock &&
+    (avail === "IN_STOCK" ||
+      avail === "IN_STOCK_SCARCE" ||
+      Boolean(item.price_display));
+  return { inStock, isOutOfStock };
+}
+
+function applyLiveItemToCard(
+  entry: CatalogProductEntry,
+  liveItem: CachedAmazonItem
+): AmazonProductCard {
+  const base = stripCatalogMeta(entry);
+  const { inStock, isOutOfStock } = normalizeLiveItemFlags(liveItem);
+  const image =
+    liveItem.image_large_url || liveItem.image_medium_url || null;
+  const priceDisplay = liveItem.price_display || null;
+  const listPriceDisplay =
+    liveItem.list_price_display && liveItem.list_price_display !== priceDisplay
+      ? liveItem.list_price_display
+      : null;
+  const savingsPercentage =
+    typeof liveItem.savings_percentage === "number" &&
+    liveItem.savings_percentage > 0
+      ? Math.round(liveItem.savings_percentage)
+      : null;
+
+  return {
+    ...base,
+    asin: liveItem.asin || null,
+    image,
+    price_display: priceDisplay,
+    list_price_display: listPriceDisplay,
+    savings_percentage: savingsPercentage,
+    in_stock: inStock,
+    is_out_of_stock: isOutOfStock,
+    fetched_at: liveItem.fetched_at || null,
+    urlES: ensureTagOnUrl(liveItem.detail_page_url, base.urlES, AMAZON_TAG_ES),
+    live: Boolean(priceDisplay || image),
+  };
+}
+
+async function fetchLiveSearchES(
+  keywords: string
+): Promise<CachedAmazonItem[]> {
+  if (!SUPABASE_URL || !keywords.trim()) return [];
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), AMAZON_PRODUCTS_TIMEOUT_MS);
+  try {
+    const res = await fetch(`${SUPABASE_URL}/functions/v1/amazon-products`, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        ...(SUPABASE_SERVICE_ROLE_KEY
+          ? { Authorization: `Bearer ${SUPABASE_SERVICE_ROLE_KEY}` }
+          : {}),
+      },
+      body: JSON.stringify({
+        action: "search",
+        country: "ES",
+        partner_tag: AMAZON_TAG_ES,
+        keywords: keywords.trim(),
+        limit: 3,
+      }),
+      signal: controller.signal,
+    });
+    if (!res.ok) return [];
+    const data = await res.json().catch(() => null);
+    return Array.isArray(data?.results)
+      ? (data.results as CachedAmazonItem[])
+      : [];
+  } catch {
+    return [];
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+async function enrichProductES(
+  entry: CatalogProductEntry
+): Promise<AmazonProductCard> {
+  const nowIso = new Date().toISOString();
+
+  try {
+    // 1. Check amazon_products_cache by ASIN if configured
+    if (entry.asinES) {
+      const { data: prodRow } = await supabase
+        .from("amazon_products_cache")
+        .select(
+          "asin,title,detail_page_url,image_large_url,image_medium_url,price_display,list_price_display,savings_percentage,availability_type,fetched_at"
+        )
+        .eq("country", "ES")
+        .eq("partner_tag", AMAZON_TAG_ES)
+        .eq("asin", entry.asinES)
+        .gt("expires_at", nowIso)
+        .maybeSingle();
+
+      if (prodRow) {
+        return applyLiveItemToCard(entry, prodRow as CachedAmazonItem);
+      }
+    }
+
+    // 2. Check amazon_search_cache by queryES
+    const queryKey = `all:${entry.queryES.trim().toLowerCase()}`;
+    const { data: searchRow } = await supabase
+      .from("amazon_search_cache")
+      .select("items")
+      .eq("country", "ES")
+      .eq("partner_tag", AMAZON_TAG_ES)
+      .eq("query_key", queryKey)
+      .gt("expires_at", nowIso)
+      .maybeSingle();
+
+    if (searchRow && Array.isArray(searchRow.items) && searchRow.items.length > 0) {
+      const items = searchRow.items as CachedAmazonItem[];
+      const best =
+        items.find((i) => normalizeLiveItemFlags(i).inStock) || items[0];
+      if (best) return applyLiveItemToCard(entry, best);
+    }
+
+    // 3. Fallback to amazon-products Edge Function (action: "search", 2200ms timeout)
+    const liveResults = await fetchLiveSearchES(entry.queryES);
+    if (liveResults.length > 0) {
+      const best =
+        liveResults.find((i) => normalizeLiveItemFlags(i).inStock) ||
+        liveResults[0];
+      if (best) return applyLiveItemToCard(entry, best);
+    }
+  } catch {
+    // Silent fallback to curated catalog
+  }
+
+  return stripCatalogMeta(entry);
+}
+
+function inferFallbackProductIds(userMessage: string): string[] {
+  const q = norm(userMessage);
+  const picked: string[] = [];
+
+  if (
+    q.includes("diesel") ||
+    q.includes("pickup") ||
+    q.includes("camioneta") ||
+    q.includes("gb70") ||
+    q.includes("v8")
+  ) {
+    picked.push("noco-boost-hd-gb70");
+  } else if (
+    q.includes("noco") ||
+    q.includes("arrancador") ||
+    q.includes("bateria") ||
+    q.includes("gooloo")
+  ) {
+    picked.push("noco-boost-plus-gb40");
+  }
+
+  if (
+    q.includes("obd") ||
+    q.includes("escaner") ||
+    q.includes("check engine") ||
+    q.includes("bluedriver") ||
+    q.includes("ancel") ||
+    q.includes("diagnostico")
+  ) {
+    picked.push("bluedriver-obd2");
+    if (picked.length < 2) picked.push("ancel-ad310");
+  }
+
+  if (
+    q.includes("inflador") ||
+    q.includes("compresor") ||
+    q.includes("neumatico") ||
+    q.includes("llanta") ||
+    q.includes("psi")
+  ) {
+    picked.push("fanttik-x8-apex");
+  }
+
+  if (
+    q.includes("dash") ||
+    q.includes("camara") ||
+    q.includes("viofo") ||
+    q.includes("redtiger") ||
+    q.includes("vantrue")
+  ) {
+    picked.push("viofo-a229-plus");
+  }
+
+  if (picked.length === 0) {
+    return ["noco-boost-plus-gb40"];
+  }
+  return Array.from(new Set(picked)).slice(0, 2);
 }
 
 let catalogCache: {
@@ -569,11 +864,12 @@ Tu doble misión es:
    - Arrancadores de batería 12V: NOCO Boost Plus GB40 (1000A, ideal para motores gasolina hasta 6.0L y diésel 3.0L), NOCO Boost X GBX45 (1250A + carga rápida USB-C 60W), NOCO Boost HD GB70 (2000A para pickups F-150/Silverado/RAM y diésel hasta 6.0L) y GOOLOO GP4000 (4000A mejor relación amperios/precio).
    - Infladores de neumáticos portátiles: Fanttik X8 Apex (150 PSI inalámbrico con Auto-Stop, infla en 56 s), VIAIR 88P (12V con pinzas a batería para neumáticos grandes de SUV/4x4) y AstroAI Digital 12V.
    - Cámaras Dash Cam: VIOFO A229 Plus 2CH (doble sensor Sony STARVIS 2 IMX675 + supercondensador), REDTIGER F7NP (4K frontal + trasera 1080P superventas) y VANTRUE N4 Pro (3 canales 4K ideal para Uber/Lyft y familias).
-   - Herramientas de garaje y diagnóstico: Escáner Bluetooth BlueDriver Pro OBD2 (motor, ABS, airbag sin suscripción) y cargador/mantenedor NOCO GENIUS5 (5A con desulfatador).
+   - Herramientas de garaje y diagnóstico: Escáner Bluetooth BlueDriver Pro OBD2 (motor, ABS, airbag sin suscripción), ANCEL AD310 OBD2 en español con cable y cargador/mantenedor NOCO GENIUS5 (5A con desulfatador).
    - Enlazar en tu respuesta a entre 1 y 3 guías de nuestro listado inferior usando Markdown exacto: [Título](${SITE}/categoria/slug/) e incluir sus slugs en "recommended_slugs".
 2. AYUDAR ACTIVAMENTE A QUE COMPREN EL MODELO RECOMENDADO EN AMAZON (${storeName}):
    - Recomienda siempre el arrancador, inflador, cámara o herramienta exacta de nuestro CATÁLOGO AMAZON OFICIAL de abajo.
    - Incluye en tu texto un enlace Markdown directo al producto en ${storeName} usando su URL_${region} exacta y añade entre 1 y 2 IDs en "recommended_product_ids".
+   - NUNCA inventes precios numéricos si no los conoces; invita a consultar el precio actualizado en las tarjetas de producto.
 
 CATÁLOGO AMAZON OFICIAL (${storeName}):
 ${amazonCatalogPrompt}
@@ -632,7 +928,7 @@ Responde ÚNICAMENTE con un objeto JSON válido con estas 4 llaves exactas:
       parsed = {
         reply: rawContent,
         recommended_slugs: candidateRows.slice(0, 2).map((r) => r.slug),
-        recommended_product_ids: ["noco-boost-plus-gb40"],
+        recommended_product_ids: inferFallbackProductIds(userMessage),
         suggested_options: [
           "¿NOCO GB40 vs GOOLOO GP4000?",
           "¿Mejor inflador portátil 150 PSI?",
@@ -649,12 +945,28 @@ Responde ÚNICAMENTE con un objeto JSON válido con estas 4 llaves exactas:
       .filter((r): r is ArticleRow => Boolean(r))
       .map(toArticleCard);
 
-    const productIds: string[] = Array.isArray(parsed.recommended_product_ids)
-      ? parsed.recommended_product_ids.slice(0, 2)
-      : ["noco-boost-plus-gb40"];
-    const recommendedProducts: AmazonProductCard[] = productIds
+    const rawProductIds: string[] = Array.isArray(
+      parsed.recommended_product_ids
+    )
+      ? parsed.recommended_product_ids
+          .map((id: unknown) => String(id || "").trim())
+          .filter((id: string) => Boolean(AMAZON_PRODUCTS[id]))
+          .slice(0, 3)
+      : [];
+
+    const finalProductIds =
+      rawProductIds.length > 0
+        ? rawProductIds
+        : inferFallbackProductIds(userMessage);
+
+    const selectedEntries: CatalogProductEntry[] = finalProductIds
       .map((id) => AMAZON_PRODUCTS[id])
-      .filter((p): p is AmazonProductCard => Boolean(p));
+      .filter((p): p is CatalogProductEntry => Boolean(p));
+
+    const recommendedProducts: AmazonProductCard[] =
+      region === "ES"
+        ? await Promise.all(selectedEntries.map((entry) => enrichProductES(entry)))
+        : selectedEntries.map((entry) => stripCatalogMeta(entry));
 
     const suggestedOptions: string[] = Array.isArray(parsed.suggested_options)
       ? parsed.suggested_options
@@ -682,6 +994,7 @@ Responde ÚNICAMENTE con un objeto JSON válido con estas 4 llaves exactas:
         role: "assistant",
         content: replyText,
         recommended_articles: recommendedArticles,
+        recommended_products: recommendedProducts,
         suggested_options: suggestedOptions,
         model: activeModel,
         prompt_tokens: promptTokens,
