@@ -82,7 +82,7 @@ export default function GarajeChatWidget() {
   const [messages, setMessages] = useState<ChatMessage[]>([]);
   const [input, setInput] = useState("");
   const [isLoading, setIsLoading] = useState(false);
-  const [region, setRegion] = useState<AmazonStoreRegion>("US");
+  const [region, setRegion] = useState<AmazonStoreRegion>("ES");
   const [failedImages, setFailedImages] = useState<Record<string, boolean>>({});
 
   const messagesEndRef = useRef<HTMLDivElement>(null);
@@ -148,7 +148,7 @@ export default function GarajeChatWidget() {
   const changeRegion = (next: AmazonStoreRegion) => {
     setRegion(next);
     try {
-      localStorage.setItem("gl_amazon_region", next);
+      localStorage.setItem("gl_amazon_region_v2", next);
     } catch {
       // ignore
     }
